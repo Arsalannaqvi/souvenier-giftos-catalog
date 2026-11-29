@@ -1,33 +1,10 @@
 {
-  "checkedAt": "2026-11-28T10:57:09.244763+00:00",
+  "checkedAt": "2026-11-29T11:01:10.139916+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1270,
-  "applied": [
-    {
-      "id": "electronics-432",
-      "name": "boAt Storm Call 3",
-      "domain": "boat-lifestyle.com",
-      "storedPrice": 8999,
-      "livePrice": 1099,
-      "liveMrp": 8499,
-      "sourceUrl": "https://boat-lifestyle.com/products/storm-call-3-smartwatch",
-      "deltaPct": 5.6,
-      "action": "applied"
-    },
-    {
-      "id": "electronics-652",
-      "name": "boAt Lunar Orbit",
-      "domain": "boat-lifestyle.com",
-      "storedPrice": 8999,
-      "livePrice": 1299,
-      "liveMrp": 8499,
-      "sourceUrl": "https://boat-lifestyle.com/products/boat-lunar-orbit-premium-smartwatch",
-      "deltaPct": 5.6,
-      "action": "applied"
-    }
-  ],
+  "unchanged": 1271,
+  "applied": [],
   "flagged": [
     {
       "id": "healthPersonalCare-51",
@@ -2612,37 +2589,37 @@
       "id": "apparel-112",
       "name": "M&S Tipping Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "apparel-113",
       "name": "M&S Sweatshirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "apparel-117",
       "name": "Puma Woven Track Jacket",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "apparel-122",
       "name": "M&S Plain Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "apparel-131",
       "name": "M&S Plain Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "apparel-150",
       "name": "M&S Plain Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "drinkware-16",
@@ -2756,11 +2733,17 @@
       "id": "bagsLuggageTravel-168",
       "name": "Puma Gym duffle Bag",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "electronics-119",
       "name": "Portronics Ravn",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-120",
+      "name": "Portronics Muffs A3 Environmental Noise Cancellation (Enc) Wireless Headphone",
       "domain": "www.portronics.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
