@@ -32,12 +32,13 @@
       "2026-11-07T03:27:20.684441+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056054+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410890+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713091+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713091+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963763+00:00 still unresolved at yellow: HTTP Error 403: Forbidden"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713089+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963762+00:00",
     "level": "yellow",
     "name": "M&S Tipping Polo T-shirt",
-    "reason": "HTTP Error 404: Not Found",
+    "reason": "HTTP Error 403: Forbidden",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -48,9 +49,10 @@
       "2026-11-07T03:27:20.684443+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056057+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410893+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713095+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713095+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963766+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713093+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963765+00:00",
     "level": "yellow",
     "name": "M&S Sweatshirt",
     "reason": "HTTP Error 404: Not Found",
@@ -76,9 +78,10 @@
       "2026-11-07T03:27:20.684446+00:00 green->yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056059+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410937+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713098+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713098+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963769+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713097+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963768+00:00",
     "level": "yellow",
     "name": "Puma Woven Track Jacket",
     "reason": "HTTP Error 404: Not Found",
@@ -130,9 +133,10 @@
       "2026-11-07T03:27:20.684449+00:00 green->yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056061+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410939+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713101+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713101+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963772+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713100+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963771+00:00",
     "level": "yellow",
     "name": "M&S Plain Polo T-shirt",
     "reason": "HTTP Error 404: Not Found",
@@ -145,9 +149,10 @@
       "2026-11-07T03:27:20.684453+00:00 green->yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056063+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410942+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713104+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713104+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963775+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713103+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963774+00:00",
     "level": "yellow",
     "name": "M&S Plain Polo T-shirt",
     "reason": "HTTP Error 404: Not Found",
@@ -173,9 +178,10 @@
       "2026-11-07T03:27:20.684456+00:00 green->yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056065+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410944+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713107+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713107+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963777+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713106+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963776+00:00",
     "level": "yellow",
     "name": "M&S Plain Polo T-shirt",
     "reason": "HTTP Error 404: Not Found",
@@ -188,9 +194,10 @@
       "2026-11-07T03:27:20.684389+00:00 green->yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056007+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410846+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713026+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713026+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963702+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713025+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963701+00:00",
     "level": "yellow",
     "name": "Campus Promote",
     "reason": "compare_at_price disagrees across variants",
@@ -203,9 +210,10 @@
       "2026-11-07T03:27:20.684392+00:00 green->yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056009+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410848+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713029+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713029+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963705+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713028+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963704+00:00",
     "level": "yellow",
     "name": "Campus Level",
     "reason": "compare_at_price disagrees across variants",
@@ -218,9 +226,10 @@
       "2026-11-07T03:27:20.684395+00:00 green->yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056011+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410851+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713032+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713032+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963708+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713031+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963707+00:00",
     "level": "yellow",
     "name": "Campus Bonus",
     "reason": "compare_at_price disagrees across variants",
@@ -351,9 +360,10 @@
       "2026-11-07T03:27:20.684435+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
       "2026-11-07T03:35:03.056047+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
       "2026-11-07T03:42:39.410884+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
-      "2026-11-09T15:58:39.713081+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)"
+      "2026-11-09T15:58:39.713081+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
+      "2026-12-01T16:23:46.963755+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713080+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963754+00:00",
     "level": "yellow",
     "name": "Scott Organic Polo T-shirt",
     "reason": "not JSON (content-type=text/html; charset=UTF-8)",
@@ -419,9 +429,10 @@
       "2026-11-07T03:27:20.684437+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
       "2026-11-07T03:35:03.056050+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
       "2026-11-07T03:42:39.410886+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
-      "2026-11-09T15:58:39.713085+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)"
+      "2026-11-09T15:58:39.713085+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
+      "2026-12-01T16:23:46.963758+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713083+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963757+00:00",
     "level": "yellow",
     "name": "Scott -Organic Polo T-shirt Women",
     "reason": "not JSON (content-type=text/html; charset=UTF-8)",
@@ -435,9 +446,10 @@
       "2026-11-07T03:27:20.684439+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
       "2026-11-07T03:35:03.056052+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
       "2026-11-07T03:42:39.410888+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
-      "2026-11-09T15:58:39.713088+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)"
+      "2026-11-09T15:58:39.713088+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)",
+      "2026-12-01T16:23:46.963761+00:00 still unresolved at yellow: not JSON (content-type=text/html; charset=UTF-8)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713086+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963760+00:00",
     "level": "yellow",
     "name": "Scott Basic Round Neck T-shirt",
     "reason": "not JSON (content-type=text/html; charset=UTF-8)",
@@ -470,6 +482,18 @@
     "source": "tier_b_jsonld",
     "tier": "B"
   },
+  "bagsLuggageTravel-101": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963841+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963843+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963842+00:00",
+    "level": "yellow",
+    "name": "Fur Jaden BM185 The Explorer",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
   "bagsLuggageTravel-120": {
     "firstFlaggedAt": "2026-10-20T09:07:06.779518+00:00",
     "history": [
@@ -477,9 +501,10 @@
       "2026-11-07T03:27:20.684284+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055890+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410748+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712865+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712865+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963589+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712863+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963587+00:00",
     "level": "yellow",
     "name": "Fur Jaden SC07 The Wayfarer",
     "reason": "compare_at_price disagrees across variants",
@@ -622,9 +647,10 @@
       "2026-11-07T03:27:20.684472+00:00 green->yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056074+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410955+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713119+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713119+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963847+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713117+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963845+00:00",
     "level": "yellow",
     "name": "Puma Gym duffle Bag",
     "reason": "HTTP Error 404: Not Found",
@@ -924,9 +950,10 @@
       "2026-11-07T03:27:20.684272+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055875+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410734+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712847+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712847+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963570+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712845+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963569+00:00",
     "level": "yellow",
     "name": "Fur Jaden The Voyager SC05 Small",
     "reason": "compare_at_price disagrees across variants",
@@ -940,9 +967,10 @@
       "2026-11-07T03:27:20.684274+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055877+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410737+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712850+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712850+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963573+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712849+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963572+00:00",
     "level": "yellow",
     "name": "Fur Jaden SC05 The Voyager Medium",
     "reason": "compare_at_price disagrees across variants",
@@ -956,9 +984,10 @@
       "2026-11-07T03:27:20.684275+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055880+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410739+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712853+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712853+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963576+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712852+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963575+00:00",
     "level": "yellow",
     "name": "Fur Jaden SC14 The Puffer Pop",
     "reason": "compare_at_price disagrees across variants",
@@ -972,9 +1001,10 @@
       "2026-11-07T03:27:20.684277+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055882+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410741+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712856+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712856+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963578+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712854+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963577+00:00",
     "level": "yellow",
     "name": "Fur Jaden SC09 Pro Laptop Trolley Bag",
     "reason": "compare_at_price disagrees across variants",
@@ -988,9 +1018,10 @@
       "2026-11-07T03:27:20.684279+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055884+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410744+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712859+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712859+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963581+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712857+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963579+00:00",
     "level": "yellow",
     "name": "Fur Jaden SC09 The Aviator",
     "reason": "compare_at_price disagrees across variants",
@@ -1004,12 +1035,25 @@
       "2026-11-07T03:27:20.684282+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055888+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410746+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712862+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712862+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963585+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712860+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963584+00:00",
     "level": "yellow",
     "name": "Fur Jaden SC07 Laptop",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "bagsLuggageTravel-53": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963829+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963831+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963830+00:00",
+    "level": "yellow",
+    "name": "Fur Jaden MW66 Crossbody",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1078,6 +1122,138 @@
     "source": "tier_b_jsonld",
     "tier": "B"
   },
+  "bagsLuggageTravel-85": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963834+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963836+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963835+00:00",
+    "level": "yellow",
+    "name": "Fur Jaden MW65 Crossbody Sling Bag",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "bagsLuggageTravel-87": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963838+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963840+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963839+00:00",
+    "level": "yellow",
+    "name": "Fur Jaden MW54 Cruelty Free Vegan Leather Crossbody",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-11": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963851+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963853+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963852+00:00",
+    "level": "yellow",
+    "name": "C31 USB to Type C Cable 1M (100W)",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-112": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963898+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963900+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963899+00:00",
+    "level": "yellow",
+    "name": "Aria Soundbar 40W",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-118": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.964026+00:00",
+    "history": [
+      "2026-12-01T16:23:46.964029+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.964028+00:00",
+    "level": "yellow",
+    "name": "22HDA LED Monitor",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-122": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963902+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963903+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963902+00:00",
+    "level": "yellow",
+    "name": "EB03 Extension Board",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-129": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963905+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963907+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963906+00:00",
+    "level": "yellow",
+    "name": "Scanny 1 Wireless Barcode Scanner",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-136": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963909+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963911+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963910+00:00",
+    "level": "yellow",
+    "name": "NOVA 330 Gaming Cabinet",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-139": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963914+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963916+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963915+00:00",
+    "level": "yellow",
+    "name": "Sapphire Multi Device Combo",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-141": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963918+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963921+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963920+00:00",
+    "level": "yellow",
+    "name": "Sound Magic Lifestyle Speaker",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-150": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963925+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963927+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963926+00:00",
+    "level": "yellow",
+    "name": "Topaz Wireless Combo",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
   "coconut-153": {
     "firstFlaggedAt": "2026-10-20T09:07:06.780202+00:00",
     "history": [
@@ -1085,12 +1261,61 @@
       "2026-11-07T03:27:20.684400+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056017+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410855+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713038+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713038+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963715+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713037+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963713+00:00",
     "level": "yellow",
     "name": "Troy Laptop Sleeve (14 / 16 inch)",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-158": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963929+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963930+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963930+00:00",
+    "level": "yellow",
+    "name": "Desire 2.0 Wireless Combo",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-159": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963932+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963934+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963933+00:00",
+    "level": "yellow",
+    "name": "Sandy Bluetooth Karaoke Speaker with Mic",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-16": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963855+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963857+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963856+00:00",
+    "level": "yellow",
+    "name": "EB01 Extension Board",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-160": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963936+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963938+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963937+00:00",
+    "level": "yellow",
+    "name": "MP01 RGB Gaming Mouse Pad",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1101,12 +1326,61 @@
       "2026-11-07T03:27:20.684402+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056019+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410857+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713041+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713041+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963717+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713040+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963716+00:00",
     "level": "yellow",
     "name": "WA03 USB Bluetooth Adapter (BT 5.0)",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-167": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963939+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963943+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963940+00:00",
+    "level": "yellow",
+    "name": "Billy Bluetooth Karaoke Speaker with Mic",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-170": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963945+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963947+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963946+00:00",
+    "level": "yellow",
+    "name": "24HDE R1500 Curved LED Monitor",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-175": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963948+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963950+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963949+00:00",
+    "level": "yellow",
+    "name": "Drum Lifestyle Speaker",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-186": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963952+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963954+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963953+00:00",
+    "level": "yellow",
+    "name": "Scanny 4 Wired 2D Barcode & QR Scanner",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1116,9 +1390,10 @@
       "2026-11-07T03:27:20.684212+00:00 green->yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:35:03.055780+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:42:39.410694+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712767+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
+      "2026-11-09T15:58:39.712767+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-01T16:23:46.963521+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712765+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963520+00:00",
     "level": "yellow",
     "name": "HDMI to VGA 2M Cable with Chipset",
     "reason": "flagged (exceeds threshold, not applied)",
@@ -1132,12 +1407,61 @@
       "2026-11-07T03:27:20.684404+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056021+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410859+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713044+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713044+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963719+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713043+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963718+00:00",
     "level": "yellow",
     "name": "AC02 Lightning to AUX Adapter",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-20": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963859+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963860+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963859+00:00",
+    "level": "yellow",
+    "name": "27QHD LED Monitor (2K)",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-201": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963956+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963958+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963957+00:00",
+    "level": "yellow",
+    "name": "27HDXC+ R1500 Curved LED Monitor",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-203": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963959+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963961+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963960+00:00",
+    "level": "yellow",
+    "name": "Scanny 3 Wireless + BT Barcode Scanner with Dock",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-209": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963963+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963964+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963964+00:00",
+    "level": "yellow",
+    "name": "Force Gaming Combo (RGB Series)",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1148,9 +1472,10 @@
       "2026-11-07T03:27:20.684406+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056023+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410861+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713047+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713047+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963722+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713046+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963721+00:00",
     "level": "yellow",
     "name": "Vista Laptop Bag (14 / 16 inch)",
     "reason": "compare_at_price disagrees across variants",
@@ -1164,12 +1489,61 @@
       "2026-11-07T03:27:20.684408+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056025+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410863+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713050+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713050+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963724+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713049+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963723+00:00",
     "level": "yellow",
     "name": "Armour Laptop Bag (14 / 16 inch)",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-226": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963966+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963968+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963967+00:00",
+    "level": "yellow",
+    "name": "Sound Plus Lifestyle Speaker",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-227": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963969+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963971+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963970+00:00",
+    "level": "yellow",
+    "name": "27HDG LED Monitor",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-23": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963862+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963864+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963863+00:00",
+    "level": "yellow",
+    "name": "24HDA LED Monitor",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-230": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963973+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963975+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963974+00:00",
+    "level": "yellow",
+    "name": "Quartz Wireless Combo",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1179,12 +1553,25 @@
       "2026-11-07T03:27:20.684411+00:00 green->yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056027+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410865+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713053+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713053+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963727+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713052+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963726+00:00",
     "level": "yellow",
     "name": "Elvis Bluetooth Speaker",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-234": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963976+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963978+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963977+00:00",
+    "level": "yellow",
+    "name": "Marvel Wireless Combo",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1195,12 +1582,25 @@
       "2026-11-07T03:27:20.684414+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056029+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410867+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713056+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713056+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963729+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713055+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963728+00:00",
     "level": "yellow",
     "name": "AC01 Type C to AUX Adapter",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-269": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963980+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963982+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963981+00:00",
+    "level": "yellow",
+    "name": "NOVA 110 Gaming Cabinet",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1211,12 +1611,121 @@
       "2026-11-07T03:27:20.684202+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:35:03.055773+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:42:39.410691+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712762+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
+      "2026-11-09T15:58:39.712762+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-01T16:23:46.963518+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712760+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963516+00:00",
     "level": "yellow",
     "name": "C32 Type C to Type C Cable (Nylon Braided)",
     "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-283": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963983+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963985+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963984+00:00",
+    "level": "yellow",
+    "name": "27XCG R1500 Curved LED Monitor",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-285": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963987+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963989+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963988+00:00",
+    "level": "yellow",
+    "name": "NOVA 660 Gaming Cabinet",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-29": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963871+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963872+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963872+00:00",
+    "level": "yellow",
+    "name": "32XC R1500 Curved LED Monitor",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-296": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963992+00:00",
+    "history": [
+      "2026-12-01T16:23:46.964022+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963993+00:00",
+    "level": "yellow",
+    "name": "ATOM V100 Gaming Cabinet",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-32": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963874+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963876+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963875+00:00",
+    "level": "yellow",
+    "name": "MP02 Mouse Pad (4 Designs)",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-37": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963877+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963879+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963878+00:00",
+    "level": "yellow",
+    "name": "NOVA 220 Gaming Cabinet",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-43": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963881+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963883+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963882+00:00",
+    "level": "yellow",
+    "name": "EB02 Extension Board",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-48": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963884+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963886+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963885+00:00",
+    "level": "yellow",
+    "name": "Scanny 2 Wired Barcode Scanner",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-49": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963888+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963889+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963889+00:00",
+    "level": "yellow",
+    "name": "Carol Soundbar 80W",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1227,12 +1736,37 @@
       "2026-11-07T03:27:20.684398+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056013+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410853+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713035+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713035+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963710+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713034+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963709+00:00",
     "level": "yellow",
     "name": "WA04 USB WiFi Adapter (150 Mbps)",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-73": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963891+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963893+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963892+00:00",
+    "level": "yellow",
+    "name": "27HDX LED Monitor",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "coconut-92": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963894+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963896+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963895+00:00",
+    "level": "yellow",
+    "name": "Matrix Multi Purpose Backpack",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1248,6 +1782,30 @@
     "reason": "flagged (exceeds threshold, not applied)",
     "source": "tier_b_jsonld",
     "tier": "B"
+  },
+  "drinkware-100": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963818+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963820+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963819+00:00",
+    "level": "yellow",
+    "name": "Tamta Tanmaya #C003 950ml Bottle Set",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-108": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963467+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963469+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963468+00:00",
+    "level": "yellow",
+    "name": "Tamta Tavya #A005 Copper 900ml Bottle",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
   },
   "drinkware-114": {
     "firstFlaggedAt": "2026-10-30T21:16:49.912615+00:00",
@@ -1321,9 +1879,10 @@
       "2026-11-07T03:27:20.684263+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055866+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410723+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712833+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712833+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963559+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712831+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963558+00:00",
     "level": "yellow",
     "name": "Tintbox Borosilicate Glass Brew Cup with Silicon Lid & Grip 350ml",
     "reason": "compare_at_price disagrees across variants",
@@ -1337,9 +1896,10 @@
       "2026-11-07T03:27:20.684168+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:35:03.055748+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:42:39.410666+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712726+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
+      "2026-11-09T15:58:39.712726+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-01T16:23:46.963474+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712708+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963471+00:00",
     "level": "yellow",
     "name": "TintBox Glass Sipper 1ltr Bottle",
     "reason": "flagged (exceeds threshold, not applied)",
@@ -1353,9 +1913,10 @@
       "2026-11-07T03:27:20.684173+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:35:03.055753+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:42:39.410671+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712732+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
+      "2026-11-09T15:58:39.712732+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-01T16:23:46.963478+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712730+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963476+00:00",
     "level": "yellow",
     "name": "TintBox Borosilicate 750 ml Bottle",
     "reason": "flagged (exceeds threshold, not applied)",
@@ -1421,12 +1982,25 @@
       "2026-11-07T03:27:20.684265+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055868+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410725+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712837+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712837+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963562+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712835+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963561+00:00",
     "level": "yellow",
     "name": "Solara Insulated water bottles",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-16": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963779+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963781+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963780+00:00",
+    "level": "yellow",
+    "name": "Tamta Tivra #T017 950ml Glass",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1437,12 +2011,25 @@
       "2026-11-07T03:27:20.684268+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055870+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410729+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712840+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712840+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963565+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712839+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963564+00:00",
     "level": "yellow",
     "name": "Solara Insulated water bottles 1 Ltr",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-197": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963822+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963824+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963823+00:00",
+    "level": "yellow",
+    "name": "Borosil Trek 700ml Bottle",
+    "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1466,12 +2053,37 @@
       "2026-11-07T03:27:20.684270+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055872+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410732+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712843+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712843+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963568+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712842+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963567+00:00",
     "level": "yellow",
     "name": "Milton Thermosteel Insulated Coffee Mug",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-202": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963826+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963827+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963826+00:00",
+    "level": "yellow",
+    "name": "Borosil Hydra Trek Black 500ml Bottle",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-24": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963424+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963429+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963427+00:00",
+    "level": "yellow",
+    "name": "Tamta Tivra #T009 950ml Bottle",
+    "reason": "flagged (exceeds threshold, not applied)",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1488,15 +2100,64 @@
     "source": "tier_b_jsonld",
     "tier": "B"
   },
+  "drinkware-41": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963431+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963433+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963432+00:00",
+    "level": "yellow",
+    "name": "Tamta Surai #S007 300ml Vessel",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-46": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963783+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963785+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963784+00:00",
+    "level": "yellow",
+    "name": "Tamta Surai #S002 250ml Vessel",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-47": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963435+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963437+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963436+00:00",
+    "level": "yellow",
+    "name": "Tamta Surai #S001 300ml Vessel",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-48": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963439+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963441+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963440+00:00",
+    "level": "yellow",
+    "name": "Tamta Tamra #P007 950ml Bottle",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
   "drinkware-49": {
     "firstFlaggedAt": "2026-11-07T03:27:20.684457+00:00",
     "history": [
       "2026-11-07T03:27:20.684459+00:00 green->yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056067+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410946+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713110+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713110+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963789+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713109+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963787+00:00",
     "level": "yellow",
     "name": "Tamta Tamra #P006  950ml Bottle",
     "reason": "HTTP Error 404: Not Found",
@@ -1509,12 +2170,97 @@
       "2026-11-07T03:27:20.684464+00:00 green->yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056069+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410948+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713113+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713113+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963793+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713112+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963792+00:00",
     "level": "yellow",
     "name": "Tamta Tamra #P001 950ml Bottle",
     "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-59": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963795+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963797+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963796+00:00",
+    "level": "yellow",
+    "name": "Tamta Tatva #H016 950ml Glass",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-60": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963799+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963800+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963800+00:00",
+    "level": "yellow",
+    "name": "Tamta Tatva #H015 950ml Glass",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-61": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963443+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963445+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963444+00:00",
+    "level": "yellow",
+    "name": "Tamta Tatva #H013  950ml Bottle",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-63": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963452+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963454+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963453+00:00",
+    "level": "yellow",
+    "name": "Tamta Tatva #H011 950ml Bottle",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-65": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963456+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963459+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963458+00:00",
+    "level": "yellow",
+    "name": "Tamta Tatva #H009 950ml Bottle",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-66": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963802+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963804+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963803+00:00",
+    "level": "yellow",
+    "name": "Tamta Tatva #H008 950ml Bottle",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-72": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963461+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963463+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963462+00:00",
+    "level": "yellow",
+    "name": "Tamta Tatva #H002 950ml Bottle",
+    "reason": "flagged (exceeds threshold, not applied)",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -1524,11 +2270,48 @@
       "2026-11-07T03:27:20.684468+00:00 green->yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056072+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410950+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713116+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713116+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963807+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713115+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963805+00:00",
     "level": "yellow",
     "name": "Tamta Tatva #H001 950ml Bottle",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-89": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963808+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963810+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963809+00:00",
+    "level": "yellow",
+    "name": "Tamta Tanmaya #C014 950ml Bottle Set",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-95": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963812+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963813+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963813+00:00",
+    "level": "yellow",
+    "name": "Tamta Tanmaya #C008 950ml Bottle Set",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "drinkware-96": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963815+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963817+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963816+00:00",
+    "level": "yellow",
+    "name": "Tamta Tanmaya #C007 500ml Bottle Set",
     "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
@@ -1539,9 +2322,10 @@
       "2026-11-07T03:27:20.684431+00:00 green->yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056045+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410882+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713078+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713078+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963752+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713076+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963751+00:00",
     "level": "yellow",
     "name": "Loyka Royal Peach Darwaza Box",
     "reason": "HTTP Error 404: Not Found",
@@ -1632,9 +2416,10 @@
       "2026-11-07T03:27:20.684222+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055785+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410700+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712776+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712776+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963529+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712774+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963527+00:00",
     "level": "yellow",
     "name": "Notty Nuts Assorted Mixed Nuts 200g",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1647,9 +2432,10 @@
       "2026-11-07T03:27:20.684226+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055842+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410702+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712779+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712779+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963532+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712778+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963530+00:00",
     "level": "yellow",
     "name": "Notty Nuts Cashews Roasted and Salted",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1662,9 +2448,10 @@
       "2026-11-07T03:27:20.684229+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055845+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410704+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712782+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712782+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963535+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712781+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963533+00:00",
     "level": "yellow",
     "name": "Notty Nuts Almond Roasted and Salted 250gms",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1677,9 +2464,10 @@
       "2026-11-07T03:27:20.684233+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055847+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410707+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712785+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712785+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963537+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712784+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963536+00:00",
     "level": "yellow",
     "name": "Notty Nuts Classic Cashew Nuts 250g",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1692,9 +2480,10 @@
       "2026-11-07T03:27:20.684236+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055850+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410708+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712789+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712789+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963540+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712787+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963539+00:00",
     "level": "yellow",
     "name": "Notty Nuts Classic American Almond 250g",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1707,9 +2496,10 @@
       "2026-11-07T03:27:20.684240+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055852+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410710+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712791+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712791+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963543+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712790+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963542+00:00",
     "level": "yellow",
     "name": "Notty Nuts Dried Strawberry 250gms",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1722,9 +2512,10 @@
       "2026-11-07T03:27:20.684244+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055855+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410712+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712794+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712794+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963545+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712793+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963544+00:00",
     "level": "yellow",
     "name": "Notty Nuts Dried Cranberry Slice 250gms",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1737,9 +2528,10 @@
       "2026-11-07T03:27:20.684249+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055857+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410714+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712797+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712797+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963548+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712796+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963547+00:00",
     "level": "yellow",
     "name": "Notty Nuts Dried Blueberries 250gms",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1752,9 +2544,10 @@
       "2026-11-07T03:27:20.684253+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055859+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410717+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712800+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712800+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963551+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712799+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963550+00:00",
     "level": "yellow",
     "name": "Notty Nuts Dried Mixed Fruit 250g",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1767,9 +2560,10 @@
       "2026-11-07T03:27:20.684256+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055861+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410718+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712804+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712804+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963554+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712802+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963552+00:00",
     "level": "yellow",
     "name": "Notty Nuts Dried Kiwi 250gms",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1782,9 +2576,10 @@
       "2026-11-07T03:27:20.684260+00:00 green->yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:35:03.055863+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
       "2026-11-07T03:42:39.410721+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
-      "2026-11-09T15:58:39.712807+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
+      "2026-11-09T15:58:39.712807+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees",
+      "2026-12-01T16:23:46.963557+00:00 still unresolved at yellow: no compare_at_price on any variant and selling price disagrees"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712805+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963555+00:00",
     "level": "yellow",
     "name": "Notty Nuts Peri Peri Cashews 100g",
     "reason": "no compare_at_price on any variant and selling price disagrees",
@@ -1798,9 +2593,10 @@
       "2026-11-07T03:27:20.684286+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055892+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410750+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712870+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712870+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963591+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712867+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963590+00:00",
     "level": "yellow",
     "name": "Noise ColorFit Pro 5 Max Smart Watch",
     "reason": "compare_at_price disagrees across variants",
@@ -1857,6 +2653,18 @@
     "reason": "no JSON-LD offers.price found",
     "source": "tier_b_jsonld",
     "tier": "B"
+  },
+  "electronics-209": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963485+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963487+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963486+00:00",
+    "level": "yellow",
+    "name": "Lifelong LLUSBCF03 Portable Mini USB Fan with 3 Speeds",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
   },
   "electronics-210": {
     "firstFlaggedAt": "2026-10-30T21:16:49.913743+00:00",
@@ -2242,9 +3050,10 @@
       "2026-11-07T03:27:20.684288+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055894+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410753+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712874+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712874+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963594+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712872+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963593+00:00",
     "level": "yellow",
     "name": "Xech iSoothe Eye Massager With Wireless Speaker",
     "reason": "compare_at_price disagrees across variants",
@@ -2258,9 +3067,10 @@
       "2026-11-07T03:27:20.684290+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055911+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410755+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712877+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712877+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963596+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712875+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963595+00:00",
     "level": "yellow",
     "name": "Xech iSoothe (Chrome) Eye Massager With Wireless Speaker",
     "reason": "compare_at_price disagrees across variants",
@@ -2274,9 +3084,10 @@
       "2026-11-07T03:27:20.684176+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:35:03.055757+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:42:39.410673+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712736+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
+      "2026-11-09T15:58:39.712736+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-01T16:23:46.963490+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712734+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963488+00:00",
     "level": "yellow",
     "name": "Xech Mini Chef Electronic Multi Cooker",
     "reason": "flagged (exceeds threshold, not applied)",
@@ -2290,9 +3101,10 @@
       "2026-11-07T03:27:20.684188+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:35:03.055763+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:42:39.410681+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712747+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
+      "2026-11-09T15:58:39.712747+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-01T16:23:46.963503+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712745+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963502+00:00",
     "level": "yellow",
     "name": "boAt Rockerz 255 Pro+",
     "reason": "flagged (exceeds threshold, not applied)",
@@ -2306,9 +3118,10 @@
       "2026-11-07T03:27:20.684322+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055944+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410781+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712915+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712915+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963627+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712913+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963626+00:00",
     "level": "yellow",
     "name": "Noise ColorFit Pro 5 Max Smartwatch",
     "reason": "compare_at_price disagrees across variants",
@@ -2322,9 +3135,10 @@
       "2026-11-07T03:27:20.684190+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:35:03.055766+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:42:39.410683+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712751+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
+      "2026-11-09T15:58:39.712751+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-01T16:23:46.963507+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712749+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963505+00:00",
     "level": "yellow",
     "name": "NoiseFit Halo 2 Smartwatch",
     "reason": "flagged (exceeds threshold, not applied)",
@@ -2338,9 +3152,10 @@
       "2026-11-07T03:27:20.684324+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055946+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410784+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712918+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712918+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963630+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712917+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963629+00:00",
     "level": "yellow",
     "name": "boAt Storm Call 3",
     "reason": "compare_at_price disagrees across variants",
@@ -2354,9 +3169,10 @@
       "2026-11-07T03:27:20.684326+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055949+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410788+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712921+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712921+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963633+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712920+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963632+00:00",
     "level": "yellow",
     "name": "boAt Ultima Aeris",
     "reason": "compare_at_price disagrees across variants",
@@ -2370,9 +3186,10 @@
       "2026-11-07T03:27:20.684328+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055951+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410790+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712924+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712924+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963635+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712923+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963634+00:00",
     "level": "yellow",
     "name": "boAt Lunar Vista",
     "reason": "compare_at_price disagrees across variants",
@@ -2386,9 +3203,10 @@
       "2026-11-07T03:27:20.684330+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055953+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410792+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712927+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712927+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963637+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712926+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963636+00:00",
     "level": "yellow",
     "name": "boAt Wave Call 3",
     "reason": "compare_at_price disagrees across variants",
@@ -2402,9 +3220,10 @@
       "2026-11-07T03:27:20.684333+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055956+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410794+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712930+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712930+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963640+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712929+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963639+00:00",
     "level": "yellow",
     "name": "boAt Chrome Iris",
     "reason": "compare_at_price disagrees across variants",
@@ -2418,9 +3237,10 @@
       "2026-11-07T03:27:20.684335+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055958+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410797+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712933+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712933+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963643+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712931+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963642+00:00",
     "level": "yellow",
     "name": "boAt Valour Watch 1 GPS",
     "reason": "compare_at_price disagrees across variants",
@@ -2434,9 +3254,10 @@
       "2026-11-07T03:27:20.684337+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055960+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410799+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712936+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712936+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963645+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712935+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963644+00:00",
     "level": "yellow",
     "name": "boAt Wave Astra 4",
     "reason": "compare_at_price disagrees across variants",
@@ -2450,12 +3271,25 @@
       "2026-11-07T03:27:20.684339+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055962+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410801+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712939+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712939+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963649+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712938+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963648+00:00",
     "level": "yellow",
     "name": "boAt Wave Sigma 3",
     "reason": "compare_at_price disagrees across variants",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "electronics-535": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963508+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963511+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963509+00:00",
+    "level": "yellow",
+    "name": "boAt Airdopes Ace Gen 2",
+    "reason": "flagged (exceeds threshold, not applied)",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -2466,9 +3300,10 @@
       "2026-11-07T03:27:20.684341+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055965+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410803+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712942+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712942+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963652+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712941+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963651+00:00",
     "level": "yellow",
     "name": "boAt Ultima Ember 2",
     "reason": "compare_at_price disagrees across variants",
@@ -2482,9 +3317,10 @@
       "2026-11-07T03:27:20.684343+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055968+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410805+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712945+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712945+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963654+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712943+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963653+00:00",
     "level": "yellow",
     "name": "boAt Storm Call 4",
     "reason": "compare_at_price disagrees across variants",
@@ -2498,9 +3334,10 @@
       "2026-11-07T03:27:20.684346+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055970+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410807+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712948+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712948+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963657+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712946+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963656+00:00",
     "level": "yellow",
     "name": "boAt Wave Sigma 3 Curv",
     "reason": "compare_at_price disagrees across variants",
@@ -2514,9 +3351,10 @@
       "2026-11-07T03:27:20.684348+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055972+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410809+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712950+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712950+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963659+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712949+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963658+00:00",
     "level": "yellow",
     "name": "boAt Lunar Orbit 2",
     "reason": "compare_at_price disagrees across variants",
@@ -2530,9 +3368,10 @@
       "2026-11-07T03:27:20.684350+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055974+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410811+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712953+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712953+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963662+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712952+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963660+00:00",
     "level": "yellow",
     "name": "boAt Valour Watch 1R",
     "reason": "compare_at_price disagrees across variants",
@@ -2546,9 +3385,10 @@
       "2026-11-07T03:27:20.684354+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055976+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410813+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712956+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712956+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963664+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712955+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963663+00:00",
     "level": "yellow",
     "name": "boAt Chrome Ivory",
     "reason": "compare_at_price disagrees across variants",
@@ -2562,9 +3402,10 @@
       "2026-11-07T03:27:20.684356+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055978+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410815+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712959+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712959+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963666+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712958+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963665+00:00",
     "level": "yellow",
     "name": "boAt Storm Verge",
     "reason": "compare_at_price disagrees across variants",
@@ -2578,9 +3419,10 @@
       "2026-11-07T03:27:20.684359+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055980+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410817+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712981+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712981+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963668+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712961+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963667+00:00",
     "level": "yellow",
     "name": "boAt Ultima Summit",
     "reason": "compare_at_price disagrees across variants",
@@ -2594,9 +3436,10 @@
       "2026-11-07T03:27:20.684361+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055982+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410819+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712985+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712985+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963670+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712984+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963669+00:00",
     "level": "yellow",
     "name": "boAt Lunar Discovery Neo",
     "reason": "compare_at_price disagrees across variants",
@@ -2610,9 +3453,10 @@
       "2026-11-07T03:27:20.684363+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055984+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410821+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712988+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712988+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963673+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712987+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963672+00:00",
     "level": "yellow",
     "name": "boAt Chrome Eon",
     "reason": "compare_at_price disagrees across variants",
@@ -2626,9 +3470,10 @@
       "2026-11-07T03:27:20.684365+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055986+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410823+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712991+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712991+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963676+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712990+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963674+00:00",
     "level": "yellow",
     "name": "boAt Chrome Endeavour",
     "reason": "compare_at_price disagrees across variants",
@@ -2642,9 +3487,10 @@
       "2026-11-07T03:27:20.684367+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055987+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410825+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712994+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712994+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963678+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712993+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963677+00:00",
     "level": "yellow",
     "name": "boAt Lunar Discovery Pro",
     "reason": "compare_at_price disagrees across variants",
@@ -2658,9 +3504,10 @@
       "2026-11-07T03:27:20.684370+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055989+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410827+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712997+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712997+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963680+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712996+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963679+00:00",
     "level": "yellow",
     "name": "boAt Storm Infinity Max",
     "reason": "compare_at_price disagrees across variants",
@@ -2674,9 +3521,10 @@
       "2026-11-07T03:27:20.684372+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055991+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410829+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713000+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713000+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963683+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712999+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963682+00:00",
     "level": "yellow",
     "name": "boAt Storm Infinity Plus",
     "reason": "compare_at_price disagrees across variants",
@@ -2690,9 +3538,10 @@
       "2026-11-07T03:27:20.684374+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055993+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410831+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713003+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713003+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963685+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713002+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963684+00:00",
     "level": "yellow",
     "name": "boAt Chrome Horizon",
     "reason": "compare_at_price disagrees across variants",
@@ -2706,9 +3555,10 @@
       "2026-11-07T03:27:20.684376+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055995+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410833+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713008+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713008+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963687+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713006+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963686+00:00",
     "level": "yellow",
     "name": "boAt Storm Infinity",
     "reason": "compare_at_price disagrees across variants",
@@ -2722,9 +3572,10 @@
       "2026-11-07T03:27:20.684378+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055997+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410835+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713011+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713011+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963690+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713010+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963689+00:00",
     "level": "yellow",
     "name": "boAt Ultima Prime",
     "reason": "compare_at_price disagrees across variants",
@@ -2738,9 +3589,10 @@
       "2026-11-07T03:27:20.684380+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055999+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410837+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713014+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713014+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963692+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713013+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963691+00:00",
     "level": "yellow",
     "name": "boAt Ultima Ember",
     "reason": "compare_at_price disagrees across variants",
@@ -2754,9 +3606,10 @@
       "2026-11-07T03:27:20.684382+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056001+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410840+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713017+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713017+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963695+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713016+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963694+00:00",
     "level": "yellow",
     "name": "boAt Lunar Orbit",
     "reason": "compare_at_price disagrees across variants",
@@ -2770,9 +3623,10 @@
       "2026-11-07T03:27:20.684384+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056002+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410842+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713020+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713020+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963697+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713019+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963696+00:00",
     "level": "yellow",
     "name": "boAt Storm Call 3 Plus",
     "reason": "compare_at_price disagrees across variants",
@@ -2786,9 +3640,10 @@
       "2026-11-07T03:27:20.684386+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056005+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410844+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713023+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713023+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963700+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713022+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963699+00:00",
     "level": "yellow",
     "name": "boAt Wave Fury",
     "reason": "compare_at_price disagrees across variants",
@@ -2801,9 +3656,10 @@
       "2026-11-07T03:27:20.684197+00:00 green->yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:35:03.055768+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:42:39.410686+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712755+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
+      "2026-11-09T15:58:39.712755+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-01T16:23:46.963514+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712753+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963513+00:00",
     "level": "yellow",
     "name": "Mag Mount",
     "reason": "flagged (exceeds threshold, not applied)",
@@ -2960,9 +3816,10 @@
       "2026-11-07T03:27:20.684215+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055782+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410697+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712772+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712772+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963525+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712771+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963523+00:00",
     "level": "yellow",
     "name": "Xech X-Board Pro A3 Size Led Backlit Board",
     "reason": "compare_at_price disagrees across variants",
@@ -2981,6 +3838,30 @@
     "reason": "no JSON-LD offers.price found",
     "source": "tier_b_jsonld",
     "tier": "B"
+  },
+  "healthPersonalCare-51": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963399+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963415+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963413+00:00",
+    "level": "yellow",
+    "name": "Lifelong LLM225 Rechargeable Full Body Pain Relief Massager",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "healthPersonalCare-57": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963419+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963422+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963420+00:00",
+    "level": "yellow",
+    "name": "Lifelong LLWS27 Digital Weighing Scale",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
   },
   "healthPersonalCare-6": {
     "firstFlaggedAt": "2026-10-30T21:16:49.913129+00:00",
@@ -3015,9 +3896,10 @@
       "2026-11-07T03:27:20.684416+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056031+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410869+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713059+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713059+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963732+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713058+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963730+00:00",
     "level": "yellow",
     "name": "Godfather Beard Oil",
     "reason": "compare_at_price disagrees across variants",
@@ -3031,9 +3913,10 @@
       "2026-11-07T03:27:20.684418+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056033+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410871+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713062+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713062+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963734+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713061+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963733+00:00",
     "level": "yellow",
     "name": "Ultraglow Face Cream (SPF-30)",
     "reason": "compare_at_price disagrees across variants",
@@ -3047,9 +3930,10 @@
       "2026-11-07T03:27:20.684421+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056036+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410873+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713065+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713065+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963737+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713064+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963735+00:00",
     "level": "yellow",
     "name": "Dandruff Control Sulphate Free Shampoo",
     "reason": "compare_at_price disagrees across variants",
@@ -3063,9 +3947,10 @@
       "2026-11-07T03:27:20.684423+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.056038+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410875+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713068+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.713068+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963740+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713067+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963738+00:00",
     "level": "yellow",
     "name": "Activated Charcoal Face Scrub",
     "reason": "compare_at_price disagrees across variants",
@@ -3753,9 +4638,10 @@
       "2026-11-07T03:27:20.684474+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056076+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410958+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713122+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713122+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963849+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713120+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963848+00:00",
     "level": "yellow",
     "name": "Franke Faber FCM 0.6L SS BK Coffee Machine",
     "reason": "HTTP Error 404: Not Found",
@@ -3775,6 +4661,18 @@
     "source": "tier_b_jsonld",
     "tier": "B"
   },
+  "homeKitchenAppliances-514": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963497+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963500+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963499+00:00",
+    "level": "yellow",
+    "name": "Lifelong LLEPB02 Portable Blender 650ml Portable Juicer Mixer for Smoothies & Juice",
+    "reason": "flagged (exceeds threshold, not applied)",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
   "homeKitchenAppliances-538": {
     "firstFlaggedAt": "2026-10-20T09:07:06.779533+00:00",
     "history": [
@@ -3782,9 +4680,10 @@
       "2026-11-07T03:27:20.684292+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055916+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410757+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712879+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712879+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963599+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712878+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963598+00:00",
     "level": "yellow",
     "name": "Solara Hand Blender Portable (Blend Kwik Pro)",
     "reason": "compare_at_price disagrees across variants",
@@ -3798,9 +4697,10 @@
       "2026-11-07T03:27:20.684296+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055919+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410759+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712882+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712882+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963601+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712881+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963600+00:00",
     "level": "yellow",
     "name": "Solara Sterra - Triply Cookware Fry Pan",
     "reason": "compare_at_price disagrees across variants",
@@ -3814,9 +4714,10 @@
       "2026-11-07T03:27:20.684298+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055922+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410761+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712885+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712885+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963604+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712884+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963603+00:00",
     "level": "yellow",
     "name": "Solara Montclaire Fry Pan",
     "reason": "compare_at_price disagrees across variants",
@@ -3830,9 +4731,10 @@
       "2026-11-07T03:27:20.684300+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055924+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410764+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712888+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712888+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963606+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712887+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963605+00:00",
     "level": "yellow",
     "name": "Solara Montclaire Kadai",
     "reason": "compare_at_price disagrees across variants",
@@ -3846,9 +4748,10 @@
       "2026-11-07T03:27:20.684303+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055927+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410765+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712891+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712891+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963608+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712890+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963607+00:00",
     "level": "yellow",
     "name": "Solara Ceremic Cookware - Fry Pan",
     "reason": "compare_at_price disagrees across variants",
@@ -3862,9 +4765,10 @@
       "2026-11-07T03:27:20.684305+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055929+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410767+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712894+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712894+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963611+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712893+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963610+00:00",
     "level": "yellow",
     "name": "Solara Ceremic Cookware - Kadai with Lid",
     "reason": "compare_at_price disagrees across variants",
@@ -3878,9 +4782,10 @@
       "2026-11-07T03:27:20.684307+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055931+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410769+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712897+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712897+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963613+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712895+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963612+00:00",
     "level": "yellow",
     "name": "Solara Cast Iron-Paniyaram Pan",
     "reason": "compare_at_price disagrees across variants",
@@ -3894,9 +4799,10 @@
       "2026-11-07T03:27:20.684309+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055933+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410771+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712899+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712899+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963615+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712898+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963614+00:00",
     "level": "yellow",
     "name": "Solara Cast Iron Kadhai- 10 Inch",
     "reason": "compare_at_price disagrees across variants",
@@ -3910,9 +4816,10 @@
       "2026-11-07T03:27:20.684312+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055935+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410773+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712902+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712902+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963618+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712901+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963617+00:00",
     "level": "yellow",
     "name": "Solara Crownstone Cast Iron Dosa Tawa 12 inch",
     "reason": "compare_at_price disagrees across variants",
@@ -3926,9 +4833,10 @@
       "2026-11-07T03:27:20.684315+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055938+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410775+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712904+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712904+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963620+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712903+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963619+00:00",
     "level": "yellow",
     "name": "Solara Airfryer Oven 12 L",
     "reason": "compare_at_price disagrees across variants",
@@ -3942,9 +4850,10 @@
       "2026-11-07T03:27:20.684317+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055940+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410777+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712909+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712909+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963622+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712907+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963621+00:00",
     "level": "yellow",
     "name": "Solara Airfryer Oven 4.5 L",
     "reason": "compare_at_price disagrees across variants",
@@ -3958,9 +4867,10 @@
       "2026-11-07T03:27:20.684319+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:35:03.055942+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
       "2026-11-07T03:42:39.410779+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.712912+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
+      "2026-11-09T15:58:39.712912+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
+      "2026-12-01T16:23:46.963625+00:00 still unresolved at yellow: compare_at_price disagrees across variants"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712910+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963624+00:00",
     "level": "yellow",
     "name": "Solara Cold Press Juicer",
     "reason": "compare_at_price disagrees across variants",
@@ -3987,9 +4897,10 @@
       "2026-11-07T03:27:20.684185+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:35:03.055760+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
       "2026-11-07T03:42:39.410678+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712742+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
+      "2026-11-09T15:58:39.712742+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-01T16:23:46.963495+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.712739+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963493+00:00",
     "level": "yellow",
     "name": "Sunflame Genial 75cm Wall Mounted Chimney",
     "reason": "flagged (exceeds threshold, not applied)",
@@ -4185,9 +5096,10 @@
       "2026-11-07T03:27:20.684426+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056040+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410877+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713071+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713071+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963742+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713070+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963741+00:00",
     "level": "yellow",
     "name": "Lifelong LLTM183 Fit Pro Manual Incline Walking Machine",
     "reason": "HTTP Error 404: Not Found",
@@ -4201,11 +5113,24 @@
       "2026-11-07T03:27:20.684428+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:35:03.056042+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
       "2026-11-07T03:42:39.410879+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
-      "2026-11-09T15:58:39.713074+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
+      "2026-11-09T15:58:39.713074+00:00 still unresolved at yellow: HTTP Error 404: Not Found",
+      "2026-12-01T16:23:46.963745+00:00 still unresolved at yellow: HTTP Error 404: Not Found"
     ],
-    "lastSeenAt": "2026-11-09T15:58:39.713073+00:00",
+    "lastSeenAt": "2026-12-01T16:23:46.963744+00:00",
     "level": "yellow",
     "name": "Lifelong LLPB02 Pull Up Bar",
+    "reason": "HTTP Error 404: Not Found",
+    "source": "tier_a_shopify",
+    "tier": "A"
+  },
+  "sportsFitnessOutdoor-47": {
+    "firstFlaggedAt": "2026-12-01T16:23:46.963747+00:00",
+    "history": [
+      "2026-12-01T16:23:46.963748+00:00 green->yellow: HTTP Error 404: Not Found"
+    ],
+    "lastSeenAt": "2026-12-01T16:23:46.963748+00:00",
+    "level": "yellow",
+    "name": "Lifelong LLPVCHD01 PVC Hex Fixed Dumbbells",
     "reason": "HTTP Error 404: Not Found",
     "source": "tier_a_shopify",
     "tier": "A"
