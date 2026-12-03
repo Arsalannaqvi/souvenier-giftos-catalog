@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-01T19:56:10.861567+00:00",
+  "checkedAt": "2026-12-03T01:03:10.473569+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1351,
+  "unchanged": 1353,
   "applied": [],
   "flagged": [
     {
@@ -1839,18 +1839,6 @@
     {
       "id": "electronics-119",
       "name": "Portronics Ravn",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "electronics-120",
-      "name": "Portronics Muffs A3 Environmental Noise Cancellation (Enc) Wireless Headphone",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "electronics-121",
-      "name": "Portronics Muffs M8 Active Noise Cancellation (Anc) Wireless Headphone",
       "domain": "www.portronics.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
