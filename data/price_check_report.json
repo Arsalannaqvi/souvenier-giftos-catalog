@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-03T01:03:10.473569+00:00",
+  "checkedAt": "2026-12-04T03:40:09.656226+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1353,
+  "unchanged": 1334,
   "applied": [],
   "flagged": [
     {
@@ -187,7 +187,7 @@
       "name": "boAt Rockerz 255 Pro+",
       "domain": "boat-lifestyle.com",
       "storedPrice": 2999,
-      "livePrice": 1099,
+      "livePrice": 999,
       "liveMrp": 3990,
       "sourceUrl": "https://boat-lifestyle.com/products/boat-rockerz-255-pro-plus",
       "deltaPct": 33.0,
@@ -209,7 +209,7 @@
       "name": "boAt Airdopes Ace Gen 2",
       "domain": "boat-lifestyle.com",
       "storedPrice": 6090,
-      "livePrice": 3890,
+      "livePrice": 2899,
       "liveMrp": 3990,
       "sourceUrl": "https://boat-lifestyle.com/products/airdopes-ace-gen-2-true-wireless-earbuds",
       "deltaPct": 34.5,
@@ -974,8 +974,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1399,
-        1599
+        1199,
+        1399
       ],
       "variantCompareAts": [
         8999,
@@ -990,8 +990,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        3799,
-        4099
+        3599,
+        3799
       ],
       "variantCompareAts": [
         5999,
@@ -1057,8 +1057,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        2099,
-        2399
+        1799,
+        2099
       ],
       "variantCompareAts": [
         6999,
@@ -1073,8 +1073,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1599,
-        1799
+        1499,
+        1699
       ],
       "variantCompareAts": [
         6499,
@@ -1089,8 +1089,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1499,
-        1699
+        1399,
+        1599
       ],
       "variantCompareAts": [
         5999,
@@ -1188,8 +1188,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1499,
-        1699
+        1299,
+        1499
       ],
       "variantCompareAts": [
         6999,
@@ -1220,8 +1220,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
-        3799,
-        4299
+        3499,
+        3999
       ],
       "variantCompareAts": [
         10499,
@@ -1236,6 +1236,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 7,
       "variantPrices": [
+        1599,
         1699,
         1899
       ],
@@ -1285,8 +1286,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        3299,
-        3599
+        2999,
+        3299
       ],
       "variantCompareAts": [
         8999,
@@ -1369,7 +1370,7 @@
       "variantPrices": [
         1299,
         1449,
-        1599
+        1499
       ],
       "variantCompareAts": [
         7499,
@@ -1384,8 +1385,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1399,
-        1549
+        1199,
+        1349
       ],
       "variantCompareAts": [
         6999,
@@ -1416,7 +1417,7 @@
       "variantCount": 9,
       "variantPrices": [
         1799,
-        1899
+        1819
       ],
       "variantCompareAts": [
         1799,
@@ -1663,6 +1664,18 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "id": "healthPersonalCare-20",
+      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "healthPersonalCare-21",
+      "name": "Lifelong LLM180 Electric Body Massager Machine",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "id": "edible-33",
       "name": "Loyka Royal Peach Darwaza Box",
       "domain": "loyka.co",
@@ -1843,6 +1856,60 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "id": "electronics-250",
+      "name": "Blaupunkt Twinz Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-251",
+      "name": "Blaupunkt Automik Grab Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-252",
+      "name": "Blaupunkt BT03 Live Bluetooth Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-254",
+      "name": "Blaupunkt SBA50 Standalone Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-255",
+      "name": "Blaupunkt SBA20 Pro Standalone Soundbar Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-256",
+      "name": "Blaupunkt  SBA22 Pro Standalone Soundbar Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-257",
+      "name": "Blaupunkt SBA10 Kolors Standalone Soundbar Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-259",
+      "name": "Blaupunkt Rock & Roll Rave Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-260",
+      "name": "Blaupunkt BH41 Prime over Ear Headphone",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
       "id": "electronics-337",
       "name": "Xech V Gun Pro Cordless Vacuum With Blower",
       "domain": "xech.com",
@@ -1853,6 +1920,54 @@
       "name": "Xech Mini Chef Electronic Multi Cooker",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-359",
+      "name": "Blaupunkt Rock & Roll Ibiza Party Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-361",
+      "name": "Blaupunkt Atomik Kolors Boombox Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-362",
+      "name": "Blaupunkt Atomik BB20 Boombox Speaker",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-363",
+      "name": "Blaupunkt BH61 Hybrid ANC Over Ear Headphone",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-364",
+      "name": "Blaupunkt BH31 AudioX Over Ear Headphone",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-365",
+      "name": "Blaupunkt BTW300 Maxbuds Moksha ANC Earbuds",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-367",
+      "name": "Blaupunkt SBW New York 550, 5.1 Home Theatre",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "id": "electronics-368",
+      "name": "Blaupunkt SBW 120, 2.1 Sound Bar",
+      "domain": "www.blaupunktaudio.in",
+      "error": "HTTP Error 402: Payment Required"
     },
     {
       "id": "homeKitchenAppliances-486",
