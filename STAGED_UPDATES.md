@@ -14,6 +14,48 @@ Nothing waiting right now — everything approved so far is live.
 
 ## Shipped
 
+_(2026-12-05 note: the four entries below were built and merged directly
+on a separate `gifting-workflow` branch on 2026-10-30, not through the
+Pending preview flow above, and were never logged here until now —
+CLAUDE.md flagged this as an unreconciled gap between this file and the
+branch's own git history. `gifting-workflow` is already merged into
+`main`, so these are backfilled as Shipped, not Pending.)_
+
+- **2026-10-30** — 8 auto-generated "Shop by Kit" bundles added alongside
+  the 3 hand-curated ones. Picked algorithmically from catalog categories
+  and price bands (8 occasion/budget themes: Desk Essentials, Work From
+  Home, Wellness, Travel Ready, Tech Starter, Festive Sweets Hamper,
+  Budget Starter, Recognition Plus), excluding hidden/imageless/priceless
+  products and anything already used in another kit. Every algorithmic
+  pick was reviewed by hand before shipping — 3 were swapped out where
+  the pure price-nearest heuristic picked a poor category fit (a shaver
+  instead of a wellness gift, a bare "Elevate" laptop stand with no
+  description to disambiguate it). `data/kits.json` schema unchanged, so
+  the existing kit-card renderer needed no code changes — `35002a94`
+- **2026-10-30** — 2 real mobile bugs fixed from a Playwright screenshot
+  pass (iPhone 13 viewport): the filter sheet's "Max" price input was
+  rendering 120px past the right edge of the viewport (flexbox
+  `min-width: 0` missing), and the quote form's six "(optional)" field
+  labels were sharing the required-field asterisk's red/danger color,
+  undermining the required/optional distinction. Two other suspected
+  issues (blank-image flash, a floating shape mid-animation) were
+  investigated and confirmed as deliberate existing behavior, not bugs
+  — `e5120ebf`
+- **2026-10-30** — Enquiry source tagging — share a link like
+  `/?src=instagram-bio` or `/brand/coconut/?src=email-newsletter` and
+  that label rides along into the eventual WhatsApp enquiry message, so
+  replies can be traced back to the channel that drove them. Captured
+  independently in all three page types (`index.html`/`product/*`/
+  `brand/*`), 7-day freshness window, last-tagged-click wins — `26a18c07`
+- **2026-10-30** — `hideFromCatalog` flag added and applied to 83 products
+  — bare PC-building/IT-ops hardware (gaming cases, CPU fans, PSUs,
+  barcode scanners, bulk cable packs) with no business being in a
+  corporate-gifting catalog. Data-only flag, nothing deleted; filtered in
+  both `js/app.js` (client-side state) and `generate_brand_pages.py`
+  (since brand pages are static and bypass the client-side JS) — missing
+  either one would've left products visible somewhere. Individual
+  product pages still generate for hidden products on purpose (harmless,
+  no risk of indexing) — `0a1148f5`
 - **2026-10-10** — Desktop gets a real home page — no sidebar at all while
   on it. Desktop used to skip straight to a flat "All Products" grid on
   landing (and whenever you clicked back/home), with no equivalent of the
