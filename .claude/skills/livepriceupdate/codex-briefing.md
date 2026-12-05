@@ -9,6 +9,27 @@ in `check_live_prices_tier_b_jsonld.py`'s own `DOMAIN_MRP_PATTERNS`
 comment blocks; this file is the index of what happened, not the
 reasoning itself.
 
+## 2026-12-05 (follow-up) — electronics-645 tie resolved via image verification, not forced
+
+The one item left unresolved from the batch below (2-vs-2 compare_at tie,
+8999 x2 vs 9499 x2 across colours). Re-checked rather than averaging or
+picking arbitrarily: this product's live Shopify data (unlike the other
+28 in the same batch) binds each variant to its own `image_id`, and our
+catalog's own stored hero `image` URL for electronics-645 is an *exact*
+match (including the version query string) to the "Midnight Black"
+variant's image. Midnight Black's live compare_at_price is 8999, not
+9499 — so the tie wasn't actually unresolvable, just needed the
+per-variant image binding the earlier majority-rule pass didn't have
+available for this product. Corrected 9499 -> 8999, resolved in the
+escalation queue, regenerated pages. Branch
+`followups/645-tie-and-staged-updates`.
+
+Note for next time: worth checking whether any of the 28 already-applied
+majority-rule corrections in the batch below also had a usable
+`image_id`-to-colour binding that could confirm or override the
+majority pick — not re-checked here (out of scope for this follow-up),
+flagging in case a future session wants to verify.
+
 ## 2026-12-05 — 30 flagged/multiVariant boAt items, resolved on branch `price-fix/30-flagged-multivariant`
 
 Owner handed over a specific 30-product worklist (1 `flagged` +

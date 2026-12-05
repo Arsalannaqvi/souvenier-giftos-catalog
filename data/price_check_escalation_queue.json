@@ -3140,24 +3140,6 @@
     "source": "tier_a_shopify",
     "tier": "A"
   },
-  "electronics-645": {
-    "firstFlaggedAt": "2026-10-20T09:07:06.780031+00:00",
-    "history": [
-      "2026-10-20T09:07:06.780033+00:00 green->yellow: unresolved",
-      "2026-11-07T03:27:20.684374+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-07T03:35:03.055993+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-07T03:42:39.410831+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-11-09T15:58:39.713003+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-12-01T16:23:46.963685+00:00 still unresolved at yellow: compare_at_price disagrees across variants",
-      "2026-12-05T19:22:45.575130+00:00 yellow->red: Genuine 2-vs-2 colour-variant MRP tie on boat-lifestyle.com (Midnight Black/Onyx-style colours at 9499, two others at 8999, no majority) - catalog has no per-colour price field so no non-arbitrary single value can be chosen from the report alone; needs a human call on which colour this catalog's single price should represent, or an owner decision to average/pick one. Not forced in the 2026-12-05 30-product price-correction pass."
-    ],
-    "lastSeenAt": "2026-12-05T19:22:45.575119+00:00",
-    "level": "red",
-    "name": "boAt Chrome Horizon",
-    "reason": "Genuine 2-vs-2 colour-variant MRP tie on boat-lifestyle.com (Midnight Black/Onyx-style colours at 9499, two others at 8999, no majority) - catalog has no per-colour price field so no non-arbitrary single value can be chosen from the report alone; needs a human call on which colour this catalog's single price should represent, or an owner decision to average/pick one. Not forced in the 2026-12-05 30-product price-correction pass.",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
   "electronics-780": {
     "firstFlaggedAt": "2026-11-07T03:27:20.684195+00:00",
     "history": [
