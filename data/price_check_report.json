@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-04T03:40:09.656226+00:00",
+  "checkedAt": "2026-12-05T11:14:09.841556+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1334,
+  "unchanged": 1351,
   "applied": [],
   "flagged": [
     {
@@ -209,7 +209,7 @@
       "name": "boAt Airdopes Ace Gen 2",
       "domain": "boat-lifestyle.com",
       "storedPrice": 6090,
-      "livePrice": 2899,
+      "livePrice": 2799,
       "liveMrp": 3990,
       "sourceUrl": "https://boat-lifestyle.com/products/airdopes-ace-gen-2-true-wireless-earbuds",
       "deltaPct": 34.5,
@@ -853,9 +853,9 @@
       "domain": "www.solara.in",
       "variantCount": 4,
       "variantPrices": [
-        8199,
         8299,
         8999,
+        9499,
         13499
       ],
       "variantCompareAts": [
@@ -873,7 +873,7 @@
       "domain": "www.solara.in",
       "variantCount": 3,
       "variantPrices": [
-        3999,
+        3599,
         4499,
         9499
       ],
@@ -958,8 +958,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1899,
-        2049
+        1699,
+        1849
       ],
       "variantCompareAts": [
         7999,
@@ -974,8 +974,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1399
+        1099
       ],
       "variantCompareAts": [
         8999,
@@ -990,8 +989,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        3599,
-        3799
+        3299
       ],
       "variantCompareAts": [
         5999,
@@ -1057,8 +1055,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1799,
-        2099
+        1999,
+        2299
       ],
       "variantCompareAts": [
         6999,
@@ -1073,8 +1071,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1499,
-        1699
+        1399,
+        1599
       ],
       "variantCompareAts": [
         6499,
@@ -1089,8 +1087,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1399,
-        1599
+        1299,
+        1499
       ],
       "variantCompareAts": [
         5999,
@@ -1121,8 +1119,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        4899,
-        5399
+        4399,
+        4899
       ],
       "variantCompareAts": [
         7999,
@@ -1188,8 +1186,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1299,
-        1499
+        1099
       ],
       "variantCompareAts": [
         6999,
@@ -1220,8 +1217,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
-        3499,
-        3999
+        3299,
+        3799
       ],
       "variantCompareAts": [
         10499,
@@ -1236,7 +1233,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 7,
       "variantPrices": [
-        1599,
+        1499,
         1699,
         1899
       ],
@@ -1286,8 +1283,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        2999,
-        3299
+        2899,
+        3199
       ],
       "variantCompareAts": [
         8999,
@@ -1369,8 +1366,8 @@
       "variantCount": 7,
       "variantPrices": [
         1299,
-        1449,
-        1499
+        1399,
+        1449
       ],
       "variantCompareAts": [
         7499,
@@ -1385,8 +1382,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1349
+        1099
       ],
       "variantCompareAts": [
         6999,
@@ -1401,7 +1397,8 @@
       "domain": "www.campusshoes.com",
       "variantCount": 7,
       "variantPrices": [
-        1489
+        1499,
+        1899
       ],
       "variantCompareAts": [
         1799,
@@ -1417,7 +1414,7 @@
       "variantCount": 9,
       "variantPrices": [
         1799,
-        1819
+        1899
       ],
       "variantCompareAts": [
         1799,
@@ -1856,60 +1853,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "electronics-250",
-      "name": "Blaupunkt Twinz Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-251",
-      "name": "Blaupunkt Automik Grab Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-252",
-      "name": "Blaupunkt BT03 Live Bluetooth Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-254",
-      "name": "Blaupunkt SBA50 Standalone Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-255",
-      "name": "Blaupunkt SBA20 Pro Standalone Soundbar Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-256",
-      "name": "Blaupunkt  SBA22 Pro Standalone Soundbar Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-257",
-      "name": "Blaupunkt SBA10 Kolors Standalone Soundbar Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-259",
-      "name": "Blaupunkt Rock & Roll Rave Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-260",
-      "name": "Blaupunkt BH41 Prime over Ear Headphone",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
       "id": "electronics-337",
       "name": "Xech V Gun Pro Cordless Vacuum With Blower",
       "domain": "xech.com",
@@ -1920,54 +1863,6 @@
       "name": "Xech Mini Chef Electronic Multi Cooker",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "electronics-359",
-      "name": "Blaupunkt Rock & Roll Ibiza Party Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-361",
-      "name": "Blaupunkt Atomik Kolors Boombox Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-362",
-      "name": "Blaupunkt Atomik BB20 Boombox Speaker",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-363",
-      "name": "Blaupunkt BH61 Hybrid ANC Over Ear Headphone",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-364",
-      "name": "Blaupunkt BH31 AudioX Over Ear Headphone",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-365",
-      "name": "Blaupunkt BTW300 Maxbuds Moksha ANC Earbuds",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-367",
-      "name": "Blaupunkt SBW New York 550, 5.1 Home Theatre",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
-    },
-    {
-      "id": "electronics-368",
-      "name": "Blaupunkt SBW 120, 2.1 Sound Bar",
-      "domain": "www.blaupunktaudio.in",
-      "error": "HTTP Error 402: Payment Required"
     },
     {
       "id": "homeKitchenAppliances-486",
