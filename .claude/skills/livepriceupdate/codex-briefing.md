@@ -9,6 +9,65 @@ in `check_live_prices_tier_b_jsonld.py`'s own `DOMAIN_MRP_PATTERNS`
 comment blocks; this file is the index of what happened, not the
 reasoning itself.
 
+## 2026-12-05 — 30 flagged/multiVariant boAt items, resolved on branch `price-fix/30-flagged-multivariant`
+
+Owner handed over a specific 30-product worklist (1 `flagged` +
+29 `multiVariant`, all boat-lifestyle.com) from that day's Tier A
+report. Note: the handover's own numbers for electronics-404 were
+slightly off (said live sale price ₹1099; the actual report/live fetch
+says ₹999 — MRP ₹3990 was correct) — always re-pull the report rather
+than trust a summary of it.
+
+- **electronics-404 (boAt Rockerz 255 Pro+, flagged)** — unanimous
+  across all 5 colour variants (Black/Cosmic Grey/Teal Green/Moon
+  White/Blue): sale 999, compare_at 3990 on every one. No ambiguity at
+  all; applied 2999→3990.
+- **29 multiVariant items** — fetched each handle's live
+  `/products/<handle>.json` directly (not just the aggregated report)
+  to see compare_at_price per colour, since the report only gives the
+  distinct value set, not which colours hold which value. This
+  catalog's data model has **no per-colour price field** — one scalar
+  `price` for the whole product — so "pick the right variant" really
+  means "pick the one number that best represents the product now."
+  Used the majority/mode compare_at_price across that product's live
+  colour variants as the representative value (same principle the
+  script already applies when variants agree — trust the group, not a
+  single outlier colour). Checked webColours[0]-matches-stored as an
+  alternative hypothesis first; it didn't hold consistently, so
+  rejected it.
+  - 22 corrected (stored value matched a stale/outlier colour, usually
+    1-2 "Metal"/premium-finish SKUs that haven't had their MRP cut
+    while the regular colours' MRP already dropped):
+    electronics-440, 466, 489, 501, 503, 623, 624, 625, 626, 629, 632,
+    634, 636, 639, 640, 644, 646, 647, 648, 656, 660 (21 listed — see
+    git diff for exact old→new values, all on branch above).
+  - 7 confirmed already correct, no change needed: electronics-432,
+    476, 496, 628, 637, 638, 652.
+  - 1 genuinely ambiguous, **not forced**: electronics-645 — exact 2-vs-2
+    tie (two colours at 8999, two at 9499, no majority). Bumped to
+    `red` in the escalation queue with the specific colour/price
+    breakdown; needs an owner call (or a decision to just average/pick
+    one) since the report alone can't resolve a true tie.
+  - electronics-629 is a weaker signal than the others — 3-way split
+    (2/1/1), applied the 2-count value since it's still the unique
+    mode, but flagging here in case anyone wants to double-check.
+- All 29 yellow-queue entries except electronics-645 resolved via
+  `escalation_queue.py resolve`; electronics-645 bumped to red with
+  reason.
+- Regenerated product/brand pages (`generate_product_pages.py` /
+  `generate_brand_pages.py`) — the diff touches ~350 files total
+  because each price change ripples into every neighbouring product's
+  embedded "related products" JSON and the boAt brand page, not a bug.
+- **Did NOT push to `main`.** Work is committed on branch
+  `price-fix/30-flagged-multivariant` and pushed there — this session's
+  attempt to push straight to `main` (for both this and the separately
+  requested `fix/gold-accent-color` merge) was blocked by the harness's
+  own permission layer, consistent with this repo's documented branch-
+  discipline rule for customer-visible changes. Owner needs to merge
+  both branches manually.
+- Did not get to the weekly Tier A/B/C routine this session — the
+  30-item worklist was flagged as priority and took the full session.
+
 ## 2026-11-07 — Tier A multiVariant false-positive fix (reconciled branch, 3 fixes in one script)
 
 Branch `tier-b-offikraft-mrp-fix` (merged `origin/main` and
