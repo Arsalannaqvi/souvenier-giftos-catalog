@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-05T11:14:09.841556+00:00",
+  "checkedAt": "2026-12-06T10:55:00.684183+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1351,
+  "unchanged": 1352,
   "applied": [],
   "flagged": [
     {
@@ -180,17 +180,6 @@
       "liveMrp": 10999,
       "sourceUrl": "https://www.lifelongindiaonline.com/products/lifelong-portable-blender-650ml-portable-juicer-mixer-for-smoothies-juice-4000mah-usb-rechargeable-6-stainless-steel-blades-durable-abs-build-detachable-build-for-easy-clean-carry-handle",
       "deltaPct": 266.8,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "electronics-404",
-      "name": "boAt Rockerz 255 Pro+",
-      "domain": "boat-lifestyle.com",
-      "storedPrice": 2999,
-      "livePrice": 999,
-      "liveMrp": 3990,
-      "sourceUrl": "https://boat-lifestyle.com/products/boat-rockerz-255-pro-plus",
-      "deltaPct": 33.0,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -1186,7 +1175,9 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1099
+        1099,
+        1199,
+        1299
       ],
       "variantCompareAts": [
         6999,
