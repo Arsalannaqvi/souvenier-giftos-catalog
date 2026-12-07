@@ -1,10 +1,22 @@
 {
-  "checkedAt": "2026-12-06T10:55:00.684183+00:00",
+  "checkedAt": "2026-12-07T12:08:10.371865+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1352,
-  "applied": [],
+  "unchanged": 1347,
+  "applied": [
+    {
+      "id": "homeKitchenAppliances-48",
+      "name": "Sunflame Stainless Steel LPG Stove Star 2 Burner",
+      "domain": "www.sunflame.com",
+      "storedPrice": 3110,
+      "livePrice": 3110,
+      "liveMrp": 3655,
+      "sourceUrl": "https://www.sunflame.com/products/lpg-stove-star-2b-ss",
+      "deltaPct": 17.5,
+      "action": "applied"
+    }
+  ],
   "flagged": [
     {
       "id": "healthPersonalCare-51",
@@ -947,8 +959,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1699,
-        1849
+        1799,
+        1949
       ],
       "variantCompareAts": [
         7999,
@@ -963,7 +975,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1099
+        1199,
+        1399
       ],
       "variantCompareAts": [
         8999,
@@ -978,7 +991,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        3299
+        3499,
+        3599
       ],
       "variantCompareAts": [
         5999,
@@ -1044,8 +1058,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1999,
-        2299
+        1899,
+        2199
       ],
       "variantCompareAts": [
         6999,
@@ -1060,8 +1074,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1399,
-        1599
+        1499,
+        1699
       ],
       "variantCompareAts": [
         6499,
@@ -1076,8 +1090,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1299,
-        1499
+        1399,
+        1599
       ],
       "variantCompareAts": [
         5999,
@@ -1108,8 +1122,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        4399,
-        4899
+        4899,
+        5399
       ],
       "variantCompareAts": [
         7999,
@@ -1175,9 +1189,9 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1099,
-        1199,
-        1299
+        1299,
+        1399,
+        1499
       ],
       "variantCompareAts": [
         6999,
@@ -1208,8 +1222,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
-        3299,
-        3799
+        3499,
+        3999
       ],
       "variantCompareAts": [
         10499,
@@ -1224,7 +1238,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 7,
       "variantPrices": [
-        1499,
+        1599,
         1699,
         1899
       ],
@@ -1274,8 +1288,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        2899,
-        3199
+        2999,
+        3299
       ],
       "variantCompareAts": [
         8999,
@@ -1358,7 +1372,8 @@
       "variantPrices": [
         1299,
         1399,
-        1449
+        1499,
+        1549
       ],
       "variantCompareAts": [
         7499,
@@ -1373,7 +1388,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1099
+        1199,
+        1349
       ],
       "variantCompareAts": [
         6999,
@@ -1652,18 +1668,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "id": "healthPersonalCare-20",
-      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
-      "domain": "www.lifelongindiaonline.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "healthPersonalCare-21",
-      "name": "Lifelong LLM180 Electric Body Massager Machine",
-      "domain": "www.lifelongindiaonline.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "id": "edible-33",
       "name": "Loyka Royal Peach Darwaza Box",
       "domain": "loyka.co",
@@ -1673,19 +1677,19 @@
       "id": "apparel-60",
       "name": "Scott Organic Polo T-shirt",
       "domain": "www.globallinker.com",
-      "error": "not JSON (content-type=text/html; charset=UTF-8)"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "apparel-76",
       "name": "Scott -Organic Polo T-shirt Women",
       "domain": "www.globallinker.com",
-      "error": "not JSON (content-type=text/html; charset=UTF-8)"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "apparel-79",
       "name": "Scott Basic Round Neck T-shirt",
       "domain": "www.globallinker.com",
-      "error": "not JSON (content-type=text/html; charset=UTF-8)"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "apparel-112",
@@ -1832,6 +1836,18 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "id": "bagsLuggageTravel-123",
+      "name": "American Tourister Segno Ve Style 1",
+      "domain": "americantourister.in",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "bagsLuggageTravel-151",
+      "name": "American Tourister Brett 4.0 Backpack",
+      "domain": "americantourister.in",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "id": "bagsLuggageTravel-168",
       "name": "Puma Gym duffle Bag",
       "domain": "joytreeglobal.com",
@@ -1840,6 +1856,18 @@
     {
       "id": "electronics-119",
       "name": "Portronics Ravn",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-120",
+      "name": "Portronics Muffs A3 Environmental Noise Cancellation (Enc) Wireless Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-121",
+      "name": "Portronics Muffs M8 Active Noise Cancellation (Anc) Wireless Headphone",
       "domain": "www.portronics.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -1872,6 +1900,18 @@
       "name": "boAt Aavante Bar Joy",
       "domain": "boat-lifestyle.com",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "apparel-172",
+      "name": "Campus Xperia-2",
+      "domain": "www.campusshoes.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "apparel-174",
+      "name": "Campus GC-1084",
+      "domain": "www.campusshoes.com",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "coconut-11",
