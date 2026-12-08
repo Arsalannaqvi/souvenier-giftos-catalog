@@ -1,19 +1,41 @@
 {
-  "checkedAt": "2026-12-07T12:08:10.371865+00:00",
+  "checkedAt": "2026-12-08T13:46:09.387231+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1347,
+  "unchanged": 1344,
   "applied": [
     {
-      "id": "homeKitchenAppliances-48",
-      "name": "Sunflame Stainless Steel LPG Stove Star 2 Burner",
+      "id": "homeKitchenAppliances-42",
+      "name": "Sunflame Orchid Pressure Cooker 5 Litre Triply Belly",
       "domain": "www.sunflame.com",
-      "storedPrice": 3110,
-      "livePrice": 3110,
-      "liveMrp": 3655,
-      "sourceUrl": "https://www.sunflame.com/products/lpg-stove-star-2b-ss",
-      "deltaPct": 17.5,
+      "storedPrice": 4245,
+      "livePrice": 4881,
+      "liveMrp": 5125,
+      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-orchid-5l-tri-ply-belly-1",
+      "deltaPct": 20.7,
+      "action": "applied"
+    },
+    {
+      "id": "homeKitchenAppliances-43",
+      "name": "Sunflame Orchid Pressure Cooker 3 Litre Triply Bellly",
+      "domain": "www.sunflame.com",
+      "storedPrice": 3599,
+      "livePrice": 4095,
+      "liveMrp": 4300,
+      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-orchid-3l-triply-belly-1",
+      "deltaPct": 19.5,
+      "action": "applied"
+    },
+    {
+      "id": "homeKitchenAppliances-83",
+      "name": "Sunflame Iris Stainless Steel Pressure Cooker 5 Litre Inner Lid",
+      "domain": "www.sunflame.com",
+      "storedPrice": 4600,
+      "livePrice": 5181,
+      "liveMrp": 5440,
+      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-iris-5l-ss-ib-il",
+      "deltaPct": 18.3,
       "action": "applied"
     }
   ],
@@ -170,6 +192,28 @@
       "liveMrp": 1149,
       "sourceUrl": "https://www.lifelongindiaonline.com/products/lifelong-portable-usb-fan-with-3-speeds-up-to-5-hours-battery-backup",
       "deltaPct": 43.8,
+      "action": "flagged (exceeds threshold, not applied)"
+    },
+    {
+      "id": "homeKitchenAppliances-46",
+      "name": "Sunflame Lilly Pressure Cooker 2 Litre Hard Anodized IB",
+      "domain": "www.sunflame.com",
+      "storedPrice": 2205,
+      "livePrice": 3371,
+      "liveMrp": 3540,
+      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-lilly-2l-ha-ib",
+      "deltaPct": 60.5,
+      "action": "flagged (exceeds threshold, not applied)"
+    },
+    {
+      "id": "homeKitchenAppliances-78",
+      "name": "Sunflame Alluminium Lotus Pressure Cooker 2 Litre IB",
+      "domain": "www.sunflame.com",
+      "storedPrice": 1575,
+      "livePrice": 2286,
+      "liveMrp": 2400,
+      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-lotus-2l-ib-1",
+      "deltaPct": 52.4,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -874,7 +918,7 @@
       "domain": "www.solara.in",
       "variantCount": 3,
       "variantPrices": [
-        3599,
+        3699,
         4499,
         9499
       ],
@@ -1389,7 +1433,8 @@
       "variantCount": 5,
       "variantPrices": [
         1199,
-        1349
+        1349,
+        2199
       ],
       "variantCompareAts": [
         6999,
@@ -1668,6 +1713,12 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "id": "healthPersonalCare-20",
+      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "id": "edible-33",
       "name": "Loyka Royal Peach Darwaza Box",
       "domain": "loyka.co",
@@ -1856,18 +1907,6 @@
     {
       "id": "electronics-119",
       "name": "Portronics Ravn",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "electronics-120",
-      "name": "Portronics Muffs A3 Environmental Noise Cancellation (Enc) Wireless Headphone",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "electronics-121",
-      "name": "Portronics Muffs M8 Active Noise Cancellation (Anc) Wireless Headphone",
       "domain": "www.portronics.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
