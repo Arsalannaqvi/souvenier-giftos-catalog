@@ -1,44 +1,10 @@
 {
-  "checkedAt": "2026-12-08T13:46:09.387231+00:00",
+  "checkedAt": "2026-12-09T15:27:10.173502+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1344,
-  "applied": [
-    {
-      "id": "homeKitchenAppliances-42",
-      "name": "Sunflame Orchid Pressure Cooker 5 Litre Triply Belly",
-      "domain": "www.sunflame.com",
-      "storedPrice": 4245,
-      "livePrice": 4881,
-      "liveMrp": 5125,
-      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-orchid-5l-tri-ply-belly-1",
-      "deltaPct": 20.7,
-      "action": "applied"
-    },
-    {
-      "id": "homeKitchenAppliances-43",
-      "name": "Sunflame Orchid Pressure Cooker 3 Litre Triply Bellly",
-      "domain": "www.sunflame.com",
-      "storedPrice": 3599,
-      "livePrice": 4095,
-      "liveMrp": 4300,
-      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-orchid-3l-triply-belly-1",
-      "deltaPct": 19.5,
-      "action": "applied"
-    },
-    {
-      "id": "homeKitchenAppliances-83",
-      "name": "Sunflame Iris Stainless Steel Pressure Cooker 5 Litre Inner Lid",
-      "domain": "www.sunflame.com",
-      "storedPrice": 4600,
-      "livePrice": 5181,
-      "liveMrp": 5440,
-      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-iris-5l-ss-ib-il",
-      "deltaPct": 18.3,
-      "action": "applied"
-    }
-  ],
+  "unchanged": 1347,
+  "applied": [],
   "flagged": [
     {
       "id": "healthPersonalCare-51",
@@ -280,6 +246,17 @@
       "liveMrp": 999,
       "sourceUrl": "https://coconutlife.in/products/c32-1-type-c-to-type-c-1m-cable-nylon-braided-fast-charging",
       "deltaPct": 356.2,
+      "action": "flagged (exceeds threshold, not applied)"
+    },
+    {
+      "id": "coconut-55",
+      "name": "Gold Wireless Gaming Mouse",
+      "domain": "www.coconutlife.in",
+      "storedPrice": 799,
+      "livePrice": 799,
+      "liveMrp": 1499,
+      "sourceUrl": "https://www.coconutlife.in/products/gold-wireless-gaming-mouse",
+      "deltaPct": 87.6,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -1234,7 +1211,6 @@
       "variantCount": 5,
       "variantPrices": [
         1299,
-        1399,
         1499
       ],
       "variantCompareAts": [
@@ -1711,12 +1687,6 @@
       "name": "Lifelong LLPVCHD01 PVC Hex Fixed Dumbbells",
       "domain": "www.lifelongindiaonline.com",
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "id": "healthPersonalCare-20",
-      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
-      "domain": "www.lifelongindiaonline.com",
-      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "edible-33",
