@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-09T15:27:10.173502+00:00",
+  "checkedAt": "2026-12-10T17:18:09.748144+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1347,
+  "unchanged": 1346,
   "applied": [],
   "flagged": [
     {
@@ -875,7 +875,7 @@
       "domain": "www.solara.in",
       "variantCount": 4,
       "variantPrices": [
-        8299,
+        8799,
         8999,
         9499,
         13499
@@ -1687,6 +1687,12 @@
       "name": "Lifelong LLPVCHD01 PVC Hex Fixed Dumbbells",
       "domain": "www.lifelongindiaonline.com",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "healthPersonalCare-20",
+      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "edible-33",
