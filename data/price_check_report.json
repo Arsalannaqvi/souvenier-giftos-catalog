@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-10T17:18:09.748144+00:00",
+  "checkedAt": "2026-12-11T18:51:12.381801+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1346,
+  "unchanged": 1349,
   "applied": [],
   "flagged": [
     {
@@ -220,7 +220,7 @@
       "name": "boAt Airdopes Ace Gen 2",
       "domain": "boat-lifestyle.com",
       "storedPrice": 6090,
-      "livePrice": 2799,
+      "livePrice": 3099,
       "liveMrp": 3990,
       "sourceUrl": "https://boat-lifestyle.com/products/airdopes-ace-gen-2-true-wireless-earbuds",
       "deltaPct": 34.5,
@@ -980,8 +980,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1799,
-        1949
+        1899,
+        2049
       ],
       "variantCompareAts": [
         7999,
@@ -996,8 +996,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1399
+        1399,
+        1599
       ],
       "variantCompareAts": [
         8999,
@@ -1012,8 +1012,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        3499,
-        3599
+        3799,
+        4299
       ],
       "variantCompareAts": [
         5999,
@@ -1028,8 +1028,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 3,
       "variantPrices": [
-        5999,
-        6499
+        6499,
+        6999
       ],
       "variantCompareAts": [
         10999,
@@ -1079,8 +1079,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1899,
-        2199
+        2099,
+        2399
       ],
       "variantCompareAts": [
         6999,
@@ -1095,8 +1095,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1499,
-        1699
+        1599,
+        1799
       ],
       "variantCompareAts": [
         6499,
@@ -1111,8 +1111,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1399,
-        1599
+        1499,
+        1699
       ],
       "variantCompareAts": [
         5999,
@@ -1143,8 +1143,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        4899,
-        5399
+        4999,
+        5499
       ],
       "variantCompareAts": [
         7999,
@@ -1210,8 +1210,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1299,
-        1499
+        1499,
+        1699
       ],
       "variantCompareAts": [
         6999,
@@ -1226,6 +1226,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
+        2999,
         3999,
         4499
       ],
@@ -1242,8 +1243,9 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
-        3499,
-        3999
+        2999,
+        3799,
+        4299
       ],
       "variantCompareAts": [
         10499,
@@ -1258,7 +1260,6 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 7,
       "variantPrices": [
-        1599,
         1699,
         1899
       ],
@@ -1275,6 +1276,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
+        1299,
         1599,
         1799
       ],
@@ -1291,6 +1293,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
+        1199,
         1299,
         1499,
         1699
@@ -1308,8 +1311,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        2999,
-        3299
+        3299,
+        3599
       ],
       "variantCompareAts": [
         8999,
@@ -1324,6 +1327,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 8,
       "variantPrices": [
+        1199,
         1499,
         1699
       ],
@@ -1373,6 +1377,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
+        1199,
         1299,
         2899,
         3199
@@ -1392,8 +1397,8 @@
       "variantPrices": [
         1299,
         1399,
-        1499,
-        1549
+        1549,
+        1599
       ],
       "variantCompareAts": [
         7499,
@@ -1408,9 +1413,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1349,
-        2199
+        1399,
+        1549
       ],
       "variantCompareAts": [
         6999,
@@ -1425,8 +1429,7 @@
       "domain": "www.campusshoes.com",
       "variantCount": 7,
       "variantPrices": [
-        1499,
-        1899
+        1489
       ],
       "variantCompareAts": [
         1799,
@@ -1442,7 +1445,7 @@
       "variantCount": 9,
       "variantPrices": [
         1799,
-        1899
+        1849
       ],
       "variantCompareAts": [
         1799,
@@ -1457,8 +1460,7 @@
       "domain": "www.campusshoes.com",
       "variantCount": 7,
       "variantPrices": [
-        1649,
-        1899
+        1489
       ],
       "variantCompareAts": [
         1649,
@@ -1689,12 +1691,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "id": "healthPersonalCare-20",
-      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
-      "domain": "www.lifelongindiaonline.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "id": "edible-33",
       "name": "Loyka Royal Peach Darwaza Box",
       "domain": "loyka.co",
@@ -1704,55 +1700,55 @@
       "id": "apparel-60",
       "name": "Scott Organic Polo T-shirt",
       "domain": "www.globallinker.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "apparel-76",
       "name": "Scott -Organic Polo T-shirt Women",
       "domain": "www.globallinker.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "apparel-79",
       "name": "Scott Basic Round Neck T-shirt",
       "domain": "www.globallinker.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "apparel-112",
       "name": "M&S Tipping Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "apparel-113",
       "name": "M&S Sweatshirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "apparel-117",
       "name": "Puma Woven Track Jacket",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "apparel-122",
       "name": "M&S Plain Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "apparel-131",
       "name": "M&S Plain Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "apparel-150",
       "name": "M&S Plain Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "drinkware-16",
@@ -1878,23 +1874,17 @@
       "id": "bagsLuggageTravel-168",
       "name": "Puma Gym duffle Bag",
       "domain": "joytreeglobal.com",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "id": "electronics-119",
-      "name": "Portronics Ravn",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "electronics-337",
-      "name": "Xech V Gun Pro Cordless Vacuum With Blower",
-      "domain": "xech.com",
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "electronics-338",
       "name": "Xech Mini Chef Electronic Multi Cooker",
+      "domain": "xech.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-339",
+      "name": "Xech Hydroboil Pro Portable Electric Kettle",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -1991,12 +1981,6 @@
     {
       "id": "coconut-73",
       "name": "27HDX LED Monitor",
-      "domain": "coconutlife.in",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "coconut-74",
-      "name": "Walton Soundbar with Woofer 160W",
       "domain": "coconutlife.in",
       "error": "HTTP Error 429: Too Many Requests"
     },
