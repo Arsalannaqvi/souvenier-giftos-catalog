@@ -9,6 +9,55 @@ in `check_live_prices_tier_b_jsonld.py`'s own `DOMAIN_MRP_PATTERNS`
 comment blocks; this file is the index of what happened, not the
 reasoning itself.
 
+## 2026-12-12 — weekly scheduled run, 13 flagged Tier A items resolved + 3 held, branch `price-fix/weekly-flagged-2026-12-12`
+
+Ran the standard red/yellow/stale triage first. Red: just `electronics-645`
+(the 2-vs-2 boAt tie from 2026-12-05) — **not re-researched**, it's already
+fixed on an unmerged branch `followups/645-tie-and-staged-updates` pending
+owner merge approval (separate open question this session, see chat).
+Yellow: 346 items — too large to hand-process in full this session; worked
+the "flagged (exceeds threshold, not applied)" bucket from this week's fresh
+Tier A report (24 items) instead, since that's exactly the bucket SKILL.md
+calls a per-item human call. `list-stale --days 60` on `product-price-log.json`:
+nothing stale, no action.
+
+For each of the 24 flagged items, re-fetched the supplier's own live
+`/products/<handle>.json` directly (never trusted the report's numbers alone):
+
+- **13 applied** (verified correct product match, live compare_at_price
+  trustworthy): healthPersonalCare-51/57 (Lifelong — these two look like
+  they missed the 2026-10-20 "store MRP not sale price" fix entirely, hence
+  the huge 400%/376% deltas; live MRP re-confirmed by direct fetch, not a
+  parsing fluke), electronics-209 (Lifelong fan), drinkware-124/125
+  (TintBox), homeKitchenAppliances-46/78 (Sunflame), drinkware-24/61/63/65/
+  72/108 (Tamtaware, no active discount so live price itself is the target).
+- **3 held, bumped yellow->red instead**: drinkware-41/47/48 (Tamtaware
+  "Surai"/"Tamra" bottles) — live page capacity at the stored `sourceUrl`
+  doesn't match the catalog's stated capacity (300ml vs 800ml, 300ml vs
+  950ml, 950ml vs 500ml) — likely the wrong SKU on tamtaware.co.in. Needs
+  re-discovery of the right listing, not a price apply on a possibly-wrong
+  product.
+
+Remaining 346-13-3=330 yellow items are mostly: large accumulated backlog
+of `tier_b_jsonld` "no JSON-LD offers.price found" (64, the known
+~190-unverified-domain gap) and `tier_a_shopify` 404/403 (90 combined,
+broken-sourceUrl re-discovery, 🔴 territory) and genuine
+multiVariant/no-MRP-concept ambiguity that's correctly staying flagged (54,
+not a bug). Left for a future session — did not attempt a full sweep this
+week given the 🔴 batch budget below.
+
+Did not get to a full Tier C/B 🔴 batch this week — spent the session's 🔴
+budget on the flagged-item triage above (which is itself 🟡, per the cost
+ladder) plus the still-unresolved branch-merge question from earlier in
+this session (`followups/645-tie-and-staged-updates`). Next session: either
+continue the yellow backlog (404 re-discovery is probably the next highest-
+value chunk) or pick up a Tier B domain-verification batch from the ~190
+unchecked domains list in SKILL.md's "Known gaps (Tier B)".
+
+Not pushed to `main` — all of the above is customer-visible price data;
+committed to `price-fix/weekly-flagged-2026-12-12` only, owner needs to
+merge.
+
 ## 2026-12-05 — 30 flagged/multiVariant boAt items, resolved on branch `price-fix/30-flagged-multivariant`
 
 Owner handed over a specific 30-product worklist (1 `flagged` +
