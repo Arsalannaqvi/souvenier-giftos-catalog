@@ -1,33 +1,10 @@
 {
-  "checkedAt": "2026-12-13T16:36:09.673559+00:00",
+  "checkedAt": "2026-12-14T18:03:10.994799+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1344,
-  "applied": [
-    {
-      "id": "electronics-212",
-      "name": "RICO Rechargeable Torch (Model-RT1526)",
-      "domain": "www.rico.in",
-      "storedPrice": 700,
-      "livePrice": 675,
-      "liveMrp": 675,
-      "sourceUrl": "https://www.rico.in/products/rechargeable-led-torch-flashlight-3-watts-rt1526-red-black",
-      "deltaPct": 3.6,
-      "action": "applied"
-    },
-    {
-      "id": "electronics-213",
-      "name": "RICO Rechargeable Torch (Model-RT1525)",
-      "domain": "www.rico.in",
-      "storedPrice": 400,
-      "livePrice": 375,
-      "liveMrp": 375,
-      "sourceUrl": "https://www.rico.in/products/rechargeable-portable-pocket-size-led-torch-0-5-watts-rt1525-red-black",
-      "deltaPct": 6.2,
-      "action": "applied"
-    }
-  ],
+  "unchanged": 1345,
+  "applied": [],
   "flagged": [
     {
       "id": "healthPersonalCare-51",
@@ -1019,8 +996,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1399
+        1399,
+        1599
       ],
       "variantCompareAts": [
         8999,
@@ -1036,7 +1013,7 @@
       "variantCount": 5,
       "variantPrices": [
         3799,
-        3899
+        4299
       ],
       "variantCompareAts": [
         5999,
@@ -1051,8 +1028,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 3,
       "variantPrices": [
-        5999,
-        6499
+        6499,
+        6999
       ],
       "variantCompareAts": [
         10999,
@@ -1102,8 +1079,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1799,
-        2099
+        2099,
+        2399
       ],
       "variantCompareAts": [
         6999,
@@ -1118,8 +1095,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1499,
-        1699
+        1599,
+        1799
       ],
       "variantCompareAts": [
         6499,
@@ -1134,8 +1111,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1399,
-        1599
+        1499,
+        1699
       ],
       "variantCompareAts": [
         5999,
@@ -1233,8 +1210,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1299,
-        1499
+        1499,
+        1699
       ],
       "variantCompareAts": [
         6999,
@@ -1267,8 +1244,8 @@
       "variantCount": 6,
       "variantPrices": [
         2999,
-        3499,
-        3999
+        3799,
+        4299
       ],
       "variantCompareAts": [
         10499,
@@ -1283,7 +1260,6 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 7,
       "variantPrices": [
-        1599,
         1699,
         1899
       ],
@@ -1335,8 +1311,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        2999,
-        3299
+        3299,
+        3599
       ],
       "variantCompareAts": [
         8999,
@@ -1421,8 +1397,8 @@
       "variantPrices": [
         1299,
         1399,
-        1499,
-        1549
+        1549,
+        1599
       ],
       "variantCompareAts": [
         7499,
@@ -1437,8 +1413,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1349
+        1399,
+        1549
       ],
       "variantCompareAts": [
         6999,
@@ -1721,6 +1697,18 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "id": "healthPersonalCare-20",
+      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "healthPersonalCare-21",
+      "name": "Lifelong LLM180 Electric Body Massager Machine",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "id": "edible-33",
       "name": "Loyka Royal Peach Darwaza Box",
       "domain": "loyka.co",
@@ -1913,14 +1901,14 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "electronics-338",
-      "name": "Xech Mini Chef Electronic Multi Cooker",
+      "id": "electronics-337",
+      "name": "Xech V Gun Pro Cordless Vacuum With Blower",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "electronics-339",
-      "name": "Xech Hydroboil Pro Portable Electric Kettle",
+      "id": "electronics-338",
+      "name": "Xech Mini Chef Electronic Multi Cooker",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -2017,12 +2005,6 @@
     {
       "id": "coconut-73",
       "name": "27HDX LED Monitor",
-      "domain": "coconutlife.in",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "coconut-74",
-      "name": "Walton Soundbar with Woofer 160W",
       "domain": "coconutlife.in",
       "error": "HTTP Error 429: Too Many Requests"
     },
