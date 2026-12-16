@@ -1,22 +1,10 @@
 {
-  "checkedAt": "2026-12-15T22:12:07.795353+00:00",
+  "checkedAt": "2026-12-16T13:53:11.236615+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1344,
-  "applied": [
-    {
-      "id": "electronics-536",
-      "name": "boAt Airdopes Pulse",
-      "domain": "boat-lifestyle.com",
-      "storedPrice": 5990,
-      "livePrice": 5999,
-      "liveMrp": 5990,
-      "sourceUrl": "https://boat-lifestyle.com/products/boat-airdopes-pulse-wireless-earbuds",
-      "deltaPct": 0.2,
-      "action": "applied"
-    }
-  ],
+  "unchanged": 1348,
+  "applied": [],
   "flagged": [
     {
       "id": "healthPersonalCare-51",
@@ -1895,18 +1883,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "id": "electronics-119",
-      "name": "Portronics Ravn",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "electronics-120",
-      "name": "Portronics Muffs A3 Environmental Noise Cancellation (Enc) Wireless Headphone",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "id": "electronics-337",
       "name": "Xech V Gun Pro Cordless Vacuum With Blower",
       "domain": "xech.com",
@@ -2011,12 +1987,6 @@
     {
       "id": "coconut-73",
       "name": "27HDX LED Monitor",
-      "domain": "coconutlife.in",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "coconut-74",
-      "name": "Walton Soundbar with Woofer 160W",
       "domain": "coconutlife.in",
       "error": "HTTP Error 429: Too Many Requests"
     },
