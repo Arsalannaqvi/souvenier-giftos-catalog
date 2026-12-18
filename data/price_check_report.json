@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-17T08:56:11.624063+00:00",
+  "checkedAt": "2026-12-18T08:50:10.108145+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1347,
+  "unchanged": 1346,
   "applied": [],
   "flagged": [
     {
@@ -1348,8 +1348,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
-        1799,
-        2099
+        2199,
+        2399
       ],
       "variantCompareAts": [
         8999,
@@ -1683,6 +1683,12 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "id": "sportsFitnessOutdoor-21",
+      "name": "Lifelong LLTM185 Walking Pad Treadmill",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "id": "sportsFitnessOutdoor-25",
       "name": "Lifelong LLTM183 Fit Pro Manual Incline Walking Machine",
       "domain": "www.lifelongindiaonline.com",
@@ -1887,14 +1893,14 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "id": "electronics-338",
-      "name": "Xech Mini Chef Electronic Multi Cooker",
+      "id": "electronics-337",
+      "name": "Xech V Gun Pro Cordless Vacuum With Blower",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "electronics-339",
-      "name": "Xech Hydroboil Pro Portable Electric Kettle",
+      "id": "electronics-338",
+      "name": "Xech Mini Chef Electronic Multi Cooker",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
