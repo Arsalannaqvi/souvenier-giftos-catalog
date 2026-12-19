@@ -1,10 +1,22 @@
 {
-  "checkedAt": "2026-12-18T08:50:10.108145+00:00",
+  "checkedAt": "2026-12-19T08:31:11.336109+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1346,
-  "applied": [],
+  "unchanged": 1343,
+  "applied": [
+    {
+      "id": "electronics-536",
+      "name": "boAt Airdopes Pulse",
+      "domain": "boat-lifestyle.com",
+      "storedPrice": 5999,
+      "livePrice": 5899,
+      "liveMrp": 5990,
+      "sourceUrl": "https://boat-lifestyle.com/products/boat-airdopes-pulse-wireless-earbuds",
+      "deltaPct": 0.2,
+      "action": "applied"
+    }
+  ],
   "flagged": [
     {
       "id": "healthPersonalCare-51",
@@ -220,7 +232,7 @@
       "name": "boAt Airdopes Ace Gen 2",
       "domain": "boat-lifestyle.com",
       "storedPrice": 6090,
-      "livePrice": 2999,
+      "livePrice": 3099,
       "liveMrp": 3990,
       "sourceUrl": "https://boat-lifestyle.com/products/airdopes-ace-gen-2-true-wireless-earbuds",
       "deltaPct": 34.5,
@@ -1000,8 +1012,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1399,
-        1599
+        1199,
+        1399
       ],
       "variantCompareAts": [
         8999,
@@ -1017,7 +1029,7 @@
       "variantCount": 5,
       "variantPrices": [
         3799,
-        4299
+        3899
       ],
       "variantCompareAts": [
         5999,
@@ -1032,8 +1044,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 3,
       "variantPrices": [
-        6499,
-        6999
+        5999,
+        6499
       ],
       "variantCompareAts": [
         10999,
@@ -1083,8 +1095,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        2099,
-        2399
+        1799,
+        2099
       ],
       "variantCompareAts": [
         6999,
@@ -1099,8 +1111,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1599,
-        1799
+        1499,
+        1699
       ],
       "variantCompareAts": [
         6499,
@@ -1115,8 +1127,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1499,
-        1699
+        1399,
+        1599
       ],
       "variantCompareAts": [
         5999,
@@ -1214,8 +1226,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1499,
-        1699
+        1299,
+        1499
       ],
       "variantCompareAts": [
         6999,
@@ -1248,8 +1260,8 @@
       "variantCount": 6,
       "variantPrices": [
         2999,
-        3799,
-        4299
+        3499,
+        3999
       ],
       "variantCompareAts": [
         10499,
@@ -1264,6 +1276,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 7,
       "variantPrices": [
+        1599,
         1699,
         1899
       ],
@@ -1315,8 +1328,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        3299,
-        3599
+        2999,
+        3299
       ],
       "variantCompareAts": [
         8999,
@@ -1348,8 +1361,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
-        2199,
-        2399
+        1999,
+        2199
       ],
       "variantCompareAts": [
         8999,
@@ -1401,8 +1414,8 @@
       "variantPrices": [
         1299,
         1399,
-        1549,
-        1599
+        1499,
+        1549
       ],
       "variantCompareAts": [
         7499,
@@ -1417,8 +1430,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1399,
-        1549
+        1199,
+        1349
       ],
       "variantCompareAts": [
         6999,
@@ -1891,6 +1904,18 @@
       "name": "Puma Gym duffle Bag",
       "domain": "joytreeglobal.com",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-119",
+      "name": "Portronics Ravn",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-120",
+      "name": "Portronics Muffs A3 Environmental Noise Cancellation (Enc) Wireless Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "electronics-337",
