@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-11T18:51:12.381801+00:00",
+  "checkedAt": "2026-12-18T08:50:10.108145+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1349,
+  "unchanged": 1346,
   "applied": [],
   "flagged": [
     {
@@ -220,7 +220,7 @@
       "name": "boAt Airdopes Ace Gen 2",
       "domain": "boat-lifestyle.com",
       "storedPrice": 6090,
-      "livePrice": 3099,
+      "livePrice": 2999,
       "liveMrp": 3990,
       "sourceUrl": "https://boat-lifestyle.com/products/airdopes-ace-gen-2-true-wireless-earbuds",
       "deltaPct": 34.5,
@@ -797,7 +797,7 @@
       "domain": "www.solara.in",
       "variantCount": 7,
       "variantPrices": [
-        1749,
+        1499,
         1899,
         2699,
         2799,
@@ -855,14 +855,18 @@
       "id": "homeKitchenAppliances-548",
       "name": "Solara Crownstone Cast Iron Dosa Tawa 12 inch",
       "domain": "www.solara.in",
-      "variantCount": 3,
+      "variantCount": 5,
       "variantPrices": [
-        1649,
+        1499,
+        1899,
         2799,
+        2899,
         3499
       ],
       "variantCompareAts": [
         2499,
+        4999,
+        6999,
         7497,
         7499
       ],
@@ -895,7 +899,7 @@
       "domain": "www.solara.in",
       "variantCount": 3,
       "variantPrices": [
-        3699,
+        3899,
         4499,
         9499
       ],
@@ -1344,8 +1348,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
-        1799,
-        2099
+        2199,
+        2399
       ],
       "variantCompareAts": [
         8999,
@@ -1673,6 +1677,18 @@
   ],
   "unreachable": [
     {
+      "id": "kitchenAppliances-3",
+      "name": "RICO Mixer Grinder (Model-MG2304)",
+      "domain": "www.rico.in",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "sportsFitnessOutdoor-21",
+      "name": "Lifelong LLTM185 Walking Pad Treadmill",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "id": "sportsFitnessOutdoor-25",
       "name": "Lifelong LLTM183 Fit Pro Manual Incline Walking Machine",
       "domain": "www.lifelongindiaonline.com",
@@ -1718,37 +1734,37 @@
       "id": "apparel-112",
       "name": "M&S Tipping Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "apparel-113",
       "name": "M&S Sweatshirt",
       "domain": "joytreeglobal.com",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "apparel-117",
       "name": "Puma Woven Track Jacket",
       "domain": "joytreeglobal.com",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "apparel-122",
       "name": "M&S Plain Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "apparel-131",
       "name": "M&S Plain Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "apparel-150",
       "name": "M&S Plain Polo T-shirt",
       "domain": "joytreeglobal.com",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "drinkware-16",
@@ -1874,17 +1890,17 @@
       "id": "bagsLuggageTravel-168",
       "name": "Puma Gym duffle Bag",
       "domain": "joytreeglobal.com",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
-      "id": "electronics-338",
-      "name": "Xech Mini Chef Electronic Multi Cooker",
+      "id": "electronics-337",
+      "name": "Xech V Gun Pro Cordless Vacuum With Blower",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "electronics-339",
-      "name": "Xech Hydroboil Pro Portable Electric Kettle",
+      "id": "electronics-338",
+      "name": "Xech Mini Chef Electronic Multi Cooker",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -1981,6 +1997,12 @@
     {
       "id": "coconut-73",
       "name": "27HDX LED Monitor",
+      "domain": "coconutlife.in",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "coconut-74",
+      "name": "Walton Soundbar with Woofer 160W",
       "domain": "coconutlife.in",
       "error": "HTTP Error 429: Too Many Requests"
     },
