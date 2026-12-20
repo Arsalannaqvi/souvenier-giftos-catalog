@@ -59,19 +59,6 @@
     "source": "tier_a_shopify",
     "tier": "A"
   },
-  "apparel-114": {
-    "firstFlaggedAt": "2026-10-30T21:16:49.912586+00:00",
-    "history": [
-      "2026-10-30T21:16:49.912589+00:00 green->yellow: flagged (exceeds threshold, not applied)",
-      "2026-10-31T03:48:38.706380+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-10-31T03:48:38.706379+00:00",
-    "level": "yellow",
-    "name": "Puma Jacquard Polo Tshirts",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_b_jsonld",
-    "tier": "B"
-  },
   "apparel-117": {
     "firstFlaggedAt": "2026-11-07T03:27:20.684445+00:00",
     "history": [
@@ -1384,22 +1371,6 @@
     "source": "tier_a_shopify",
     "tier": "A"
   },
-  "coconut-194": {
-    "firstFlaggedAt": "2026-11-07T03:27:20.684209+00:00",
-    "history": [
-      "2026-11-07T03:27:20.684212+00:00 green->yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:35:03.055780+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:42:39.410694+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712767+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-12-01T16:23:46.963521+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963520+00:00",
-    "level": "yellow",
-    "name": "HDMI to VGA 2M Cable with Chipset",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
   "coconut-197": {
     "firstFlaggedAt": "2026-10-20T09:07:06.780209+00:00",
     "history": [
@@ -1604,23 +1575,6 @@
     "source": "tier_a_shopify",
     "tier": "A"
   },
-  "coconut-27": {
-    "firstFlaggedAt": "2026-10-20T09:07:06.780194+00:00",
-    "history": [
-      "2026-10-20T09:07:06.780196+00:00 green->yellow: unresolved",
-      "2026-11-07T03:27:20.684202+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:35:03.055773+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:42:39.410691+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712762+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-12-01T16:23:46.963518+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963516+00:00",
-    "level": "yellow",
-    "name": "C32 Type C to Type C Cable (Nylon Braided)",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
   "coconut-283": {
     "firstFlaggedAt": "2026-12-01T16:23:46.963983+00:00",
     "history": [
@@ -1795,18 +1749,6 @@
     "source": "tier_a_shopify",
     "tier": "A"
   },
-  "drinkware-108": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963467+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963469+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963468+00:00",
-    "level": "yellow",
-    "name": "Tamta Tavya #A005 Copper 900ml Bottle",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
   "drinkware-114": {
     "firstFlaggedAt": "2026-10-30T21:16:49.912615+00:00",
     "history": [
@@ -1886,40 +1828,6 @@
     "level": "yellow",
     "name": "Tintbox Borosilicate Glass Brew Cup with Silicon Lid & Grip 350ml",
     "reason": "compare_at_price disagrees across variants",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
-  "drinkware-124": {
-    "firstFlaggedAt": "2026-10-20T09:07:06.779473+00:00",
-    "history": [
-      "2026-10-20T09:07:06.779476+00:00 green->yellow: unresolved",
-      "2026-11-07T03:27:20.684168+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:35:03.055748+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:42:39.410666+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712726+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-12-01T16:23:46.963474+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963471+00:00",
-    "level": "yellow",
-    "name": "TintBox Glass Sipper 1ltr Bottle",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
-  "drinkware-125": {
-    "firstFlaggedAt": "2026-10-20T09:07:06.779477+00:00",
-    "history": [
-      "2026-10-20T09:07:06.779480+00:00 green->yellow: unresolved",
-      "2026-11-07T03:27:20.684173+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:35:03.055753+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:42:39.410671+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712732+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-12-01T16:23:46.963478+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963476+00:00",
-    "level": "yellow",
-    "name": "TintBox Borosilicate 750 ml Bottle",
-    "reason": "flagged (exceeds threshold, not applied)",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -2075,18 +1983,6 @@
     "source": "tier_a_shopify",
     "tier": "A"
   },
-  "drinkware-24": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963424+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963429+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963427+00:00",
-    "level": "yellow",
-    "name": "Tamta Tivra #T009 950ml Bottle",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
   "drinkware-3": {
     "firstFlaggedAt": "2026-10-30T21:16:49.913236+00:00",
     "history": [
@@ -2103,12 +1999,13 @@
   "drinkware-41": {
     "firstFlaggedAt": "2026-12-01T16:23:46.963431+00:00",
     "history": [
-      "2026-12-01T16:23:46.963433+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+      "2026-12-01T16:23:46.963433+00:00 green->yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-12T03:20:16.324984+00:00 yellow->red: Catalog name says Surai #S007 300ml, but sourceUrl's live Shopify page (handle surai-handcrafted-matka-s003) is titled 'Pure Copper Water Bottle 800 ml - Handcrafted Antique Finish Matka Bottle' - capacity mismatch (300ml vs 800ml), likely wrong SKU match. Held, not auto-applied (would have been 2049 vs stored 3398, 39.7% delta). Needs re-discovery of the correct tamtaware.co.in listing for this exact SKU, not a blind apply."
     ],
-    "lastSeenAt": "2026-12-01T16:23:46.963432+00:00",
-    "level": "yellow",
+    "lastSeenAt": "2026-12-12T03:20:16.324966+00:00",
+    "level": "red",
     "name": "Tamta Surai #S007 300ml Vessel",
-    "reason": "flagged (exceeds threshold, not applied)",
+    "reason": "Catalog name says Surai #S007 300ml, but sourceUrl's live Shopify page (handle surai-handcrafted-matka-s003) is titled 'Pure Copper Water Bottle 800 ml - Handcrafted Antique Finish Matka Bottle' - capacity mismatch (300ml vs 800ml), likely wrong SKU match. Held, not auto-applied (would have been 2049 vs stored 3398, 39.7% delta). Needs re-discovery of the correct tamtaware.co.in listing for this exact SKU, not a blind apply.",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -2127,24 +2024,26 @@
   "drinkware-47": {
     "firstFlaggedAt": "2026-12-01T16:23:46.963435+00:00",
     "history": [
-      "2026-12-01T16:23:46.963437+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+      "2026-12-01T16:23:46.963437+00:00 green->yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-12T03:20:16.360368+00:00 yellow->red: Catalog name says Surai #S001 300ml, but sourceUrl's live Shopify page (handle surai-handcrafted-matka) is titled 'Handcrafted Pure Copper Water Bottle 950 ml - Half Hammered Surai Bottle' - capacity mismatch (300ml vs 950ml), likely wrong SKU match. Held, not auto-applied (would have been 1749 vs stored 3198, 45.3% delta). Needs re-discovery of the correct tamtaware.co.in listing for this exact SKU, not a blind apply."
     ],
-    "lastSeenAt": "2026-12-01T16:23:46.963436+00:00",
-    "level": "yellow",
+    "lastSeenAt": "2026-12-12T03:20:16.360328+00:00",
+    "level": "red",
     "name": "Tamta Surai #S001 300ml Vessel",
-    "reason": "flagged (exceeds threshold, not applied)",
+    "reason": "Catalog name says Surai #S001 300ml, but sourceUrl's live Shopify page (handle surai-handcrafted-matka) is titled 'Handcrafted Pure Copper Water Bottle 950 ml - Half Hammered Surai Bottle' - capacity mismatch (300ml vs 950ml), likely wrong SKU match. Held, not auto-applied (would have been 1749 vs stored 3198, 45.3% delta). Needs re-discovery of the correct tamtaware.co.in listing for this exact SKU, not a blind apply.",
     "source": "tier_a_shopify",
     "tier": "A"
   },
   "drinkware-48": {
     "firstFlaggedAt": "2026-12-01T16:23:46.963439+00:00",
     "history": [
-      "2026-12-01T16:23:46.963441+00:00 green->yellow: flagged (exceeds threshold, not applied)"
+      "2026-12-01T16:23:46.963441+00:00 green->yellow: flagged (exceeds threshold, not applied)",
+      "2026-12-12T03:20:16.406608+00:00 yellow->red: Catalog name says Tamra #P007 950ml, but sourceUrl's live Shopify page (handle tamra-compact-copper-bottle-matte-finish) is titled 'Compact Pure Copper Water Bottle 500 ml - Brushed Matte Flask' - capacity mismatch (950ml vs 500ml), likely wrong SKU match. Held, not auto-applied (would have been 1323 vs stored 2798, 52.7% delta). Needs re-discovery of the correct tamtaware.co.in listing for this exact SKU, not a blind apply."
     ],
-    "lastSeenAt": "2026-12-01T16:23:46.963440+00:00",
-    "level": "yellow",
+    "lastSeenAt": "2026-12-12T03:20:16.406587+00:00",
+    "level": "red",
     "name": "Tamta Tamra #P007 950ml Bottle",
-    "reason": "flagged (exceeds threshold, not applied)",
+    "reason": "Catalog name says Tamra #P007 950ml, but sourceUrl's live Shopify page (handle tamra-compact-copper-bottle-matte-finish) is titled 'Compact Pure Copper Water Bottle 500 ml - Brushed Matte Flask' - capacity mismatch (950ml vs 500ml), likely wrong SKU match. Held, not auto-applied (would have been 1323 vs stored 2798, 52.7% delta). Needs re-discovery of the correct tamtaware.co.in listing for this exact SKU, not a blind apply.",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -2204,42 +2103,6 @@
     "source": "tier_a_shopify",
     "tier": "A"
   },
-  "drinkware-61": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963443+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963445+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963444+00:00",
-    "level": "yellow",
-    "name": "Tamta Tatva #H013  950ml Bottle",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
-  "drinkware-63": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963452+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963454+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963453+00:00",
-    "level": "yellow",
-    "name": "Tamta Tatva #H011 950ml Bottle",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
-  "drinkware-65": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963456+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963459+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963458+00:00",
-    "level": "yellow",
-    "name": "Tamta Tatva #H009 950ml Bottle",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
   "drinkware-66": {
     "firstFlaggedAt": "2026-12-01T16:23:46.963802+00:00",
     "history": [
@@ -2249,18 +2112,6 @@
     "level": "yellow",
     "name": "Tamta Tatva #H008 950ml Bottle",
     "reason": "HTTP Error 404: Not Found",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
-  "drinkware-72": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963461+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963463+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963462+00:00",
-    "level": "yellow",
-    "name": "Tamta Tatva #H002 950ml Bottle",
-    "reason": "flagged (exceeds threshold, not applied)",
     "source": "tier_a_shopify",
     "tier": "A"
   },
@@ -2653,18 +2504,6 @@
     "reason": "no JSON-LD offers.price found",
     "source": "tier_b_jsonld",
     "tier": "B"
-  },
-  "electronics-209": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963485+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963487+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963486+00:00",
-    "level": "yellow",
-    "name": "Lifelong LLUSBCF03 Portable Mini USB Fan with 3 Speeds",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
   },
   "electronics-210": {
     "firstFlaggedAt": "2026-10-30T21:16:49.913743+00:00",
@@ -3111,51 +2950,6 @@
     "source": "tier_a_shopify",
     "tier": "A"
   },
-  "electronics-411": {
-    "firstFlaggedAt": "2026-10-20T09:07:06.779628+00:00",
-    "history": [
-      "2026-10-20T09:07:06.779630+00:00 green->yellow: unresolved",
-      "2026-11-07T03:27:20.684190+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:35:03.055766+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:42:39.410683+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712751+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-12-01T16:23:46.963507+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963505+00:00",
-    "level": "yellow",
-    "name": "NoiseFit Halo 2 Smartwatch",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
-  "electronics-535": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963508+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963511+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963509+00:00",
-    "level": "yellow",
-    "name": "boAt Airdopes Ace Gen 2",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
-  "electronics-780": {
-    "firstFlaggedAt": "2026-11-07T03:27:20.684195+00:00",
-    "history": [
-      "2026-11-07T03:27:20.684197+00:00 green->yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:35:03.055768+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:42:39.410686+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712755+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-12-01T16:23:46.963514+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963513+00:00",
-    "level": "yellow",
-    "name": "Mag Mount",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
   "electronics-806": {
     "firstFlaggedAt": "2026-10-30T21:16:49.913994+00:00",
     "history": [
@@ -3328,30 +3122,6 @@
     "reason": "no JSON-LD offers.price found",
     "source": "tier_b_jsonld",
     "tier": "B"
-  },
-  "healthPersonalCare-51": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963399+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963415+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963413+00:00",
-    "level": "yellow",
-    "name": "Lifelong LLM225 Rechargeable Full Body Pain Relief Massager",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
-  "healthPersonalCare-57": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963419+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963422+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963420+00:00",
-    "level": "yellow",
-    "name": "Lifelong LLWS27 Digital Weighing Scale",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
   },
   "healthPersonalCare-6": {
     "firstFlaggedAt": "2026-10-30T21:16:49.913129+00:00",
@@ -4151,18 +3921,6 @@
     "source": "tier_b_jsonld",
     "tier": "B"
   },
-  "homeKitchenAppliances-514": {
-    "firstFlaggedAt": "2026-12-01T16:23:46.963497+00:00",
-    "history": [
-      "2026-12-01T16:23:46.963500+00:00 green->yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963499+00:00",
-    "level": "yellow",
-    "name": "Lifelong LLEPB02 Portable Blender 650ml Portable Juicer Mixer for Smoothies & Juice",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
   "homeKitchenAppliances-538": {
     "firstFlaggedAt": "2026-10-20T09:07:06.779533+00:00",
     "history": [
@@ -4380,23 +4138,6 @@
     "source": "tier_b_jsonld",
     "tier": "B"
   },
-  "homeKitchenAppliances-85": {
-    "firstFlaggedAt": "2026-10-20T09:07:06.777904+00:00",
-    "history": [
-      "2026-10-20T09:07:06.777906+00:00 green->yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:27:20.684185+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:35:03.055760+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-07T03:42:39.410678+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-11-09T15:58:39.712742+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)",
-      "2026-12-01T16:23:46.963495+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-12-01T16:23:46.963493+00:00",
-    "level": "yellow",
-    "name": "Sunflame Genial 75cm Wall Mounted Chimney",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_a_shopify",
-    "tier": "A"
-  },
   "kitchenAppliances-611": {
     "firstFlaggedAt": "2026-10-30T21:16:49.912952+00:00",
     "history": [
@@ -4497,32 +4238,6 @@
     "lastSeenAt": "2026-10-31T03:48:38.706267+00:00",
     "level": "yellow",
     "name": "Wayona MagHold MagSafe Wallet",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_b_jsonld",
-    "tier": "B"
-  },
-  "personalLifestyle-1": {
-    "firstFlaggedAt": "2026-10-30T21:16:49.912349+00:00",
-    "history": [
-      "2026-10-30T21:16:49.912354+00:00 green->yellow: flagged (exceeds threshold, not applied)",
-      "2026-10-31T03:48:38.706299+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-10-31T03:48:38.706297+00:00",
-    "level": "yellow",
-    "name": "Decathlon DE-65 | Micro-Fibre Towel",
-    "reason": "flagged (exceeds threshold, not applied)",
-    "source": "tier_b_jsonld",
-    "tier": "B"
-  },
-  "personalLifestyle-2": {
-    "firstFlaggedAt": "2026-10-30T21:16:49.912358+00:00",
-    "history": [
-      "2026-10-30T21:16:49.912364+00:00 green->yellow: flagged (exceeds threshold, not applied)",
-      "2026-10-31T03:48:38.706303+00:00 still unresolved at yellow: flagged (exceeds threshold, not applied)"
-    ],
-    "lastSeenAt": "2026-10-31T03:48:38.706301+00:00",
-    "level": "yellow",
-    "name": "Decathlon DE-64 | Micro-Fibre Towel",
     "reason": "flagged (exceeds threshold, not applied)",
     "source": "tier_b_jsonld",
     "tier": "B"

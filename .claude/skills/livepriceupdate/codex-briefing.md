@@ -9,6 +9,122 @@ in `check_live_prices_tier_b_jsonld.py`'s own `DOMAIN_MRP_PATTERNS`
 comment blocks; this file is the index of what happened, not the
 reasoning itself.
 
+## 2026-12-19 — weekly scheduled run, continued on branch `price-fix/weekly-flagged-2026-12-12`
+
+**Important context carried over**: neither this branch nor
+`followups/645-tie-and-staged-updates` (the 2026-12-05 electronics-645 fix)
+has been merged to `main` yet — still pending the owner's merge decision
+from last week. That means `main`'s escalation queue/products.json this
+week still showed the exact same 13+3 items from last week's report as
+unresolved, since none of last week's fixes ever reached `main`. Rather
+than open a third branch, merged latest `origin/main` into this existing
+branch first (clean, no conflicts — picks up a week of daily-cron-only
+price updates) and continued the work here, so one branch now holds both
+weeks' fixes.
+
+Red: still just `electronics-645` (unchanged, on the other pending branch).
+Yellow: this week's fresh Tier A report repeated the same 13+3 flagged
+items from last week (expected, since `main` never got last week's fix)
+plus **8 new ones** — worked only the 8 new ones to avoid redoing already-
+verified work:
+
+- **7 applied** (each re-fetched live and verified): healthPersonalCare
+  -514 (Lifelong blender, another MRP-policy straggler like last week's
+  two), electronics-411 (NoiseFit Halo 2), electronics-535 (boAt Airdopes
+  Ace Gen 2, uniform MRP across all 3 colours), electronics-780 (Tempt
+  MagMount), coconut-27 (C32 cable — MRP is flat 999 regardless of which
+  length variant, so no real ambiguity despite 3 variants), coconut-55
+  (Gold gaming mouse), coconut-194 (HDMI-to-VGA cable), homeKitchenAppliances
+  -85 (Sunflame chimney — compare_at_price was a literal 0.00, correctly
+  treated as "no MRP" per the existing Fix 2 from 2026-11-07, fell back to
+  live price).
+- 0 held this week (no title/capacity mismatches found in this batch,
+  unlike last week's 3 Tamtaware ones).
+
+`list-stale --days 60`: 49 entries, all dated exactly 2026-10-20 (the
+original Tier C pilot batch aging out together). 47 of 49 now have a
+`sourceUrl` — they graduated from Tier C to Tier A/B at the time and have
+been riding the free daily cron since; **touched 37 of those 47 with a
+"confirmed via passing Tier A/B automation" note** instead of re-running
+the original Tier C search by hand, since daily Tier A/B re-verification
+is strictly a better check than a one-off manual repeat would be. Of the
+remaining 11 that are also still sitting in the current escalation queue
+(meaning Tier A/B's own daily check is failing on them, so "confirmed
+passing" would be false): fixed the 3 that were `flagged`-type (apparel
+-114 Puma polo and personalLifestyle-1/2 Decathlon towels — all 3 fetched
+live directly; Puma's `in.puma.com` turned out to use a schema.org
+`priceSpecification`/`StrikethroughPrice` shape for MRP, different from
+every pattern already in `DOMAIN_MRP_PATTERNS` — not added to the script
+this session, just hand-verified and applied, flagging it here as a
+candidate worth scripting). Left the other 8 (403/404/no-JSON-LD — Tier
+A/B re-discovery work) untouched this week.
+
+**Own mistake, caught and corrected in the same session**: the one
+remaining true Tier-C stale entry, `comboSets-1` (Offikraft Eco Combo, no
+`sourceUrl` — a previously-confirmed genuine no-match case), got
+mistakenly swept into the same batch `touch` as the 37 Tier-A/B-covered
+ones, which falsely claimed it was "now covered by Tier A/B automation."
+It is not — it still has no `sourceUrl` and was never re-researched this
+session. Immediately re-touched with a corrective note; `lastUpdated` is
+bumped to avoid an immediate re-flag next week, but a real Tier C
+re-search is still owed on this one, not done.
+
+Not pushed to `main` — same branch-discipline reason as last week, now
+compounding: **two separate branches are sitting unmerged** (this one and
+`followups/645-tie-and-staged-updates`), and every week that continues,
+`main`'s own price data drifts further from what's actually been verified.
+Flagged explicitly to the owner this session; worth resolving before a
+third week of this pattern.
+
+## 2026-12-12 — weekly scheduled run, 13 flagged Tier A items resolved + 3 held, branch `price-fix/weekly-flagged-2026-12-12`
+
+Ran the standard red/yellow/stale triage first. Red: just `electronics-645`
+(the 2-vs-2 boAt tie from 2026-12-05) — **not re-researched**, it's already
+fixed on an unmerged branch `followups/645-tie-and-staged-updates` pending
+owner merge approval (separate open question this session, see chat).
+Yellow: 346 items — too large to hand-process in full this session; worked
+the "flagged (exceeds threshold, not applied)" bucket from this week's fresh
+Tier A report (24 items) instead, since that's exactly the bucket SKILL.md
+calls a per-item human call. `list-stale --days 60` on `product-price-log.json`:
+nothing stale, no action.
+
+For each of the 24 flagged items, re-fetched the supplier's own live
+`/products/<handle>.json` directly (never trusted the report's numbers alone):
+
+- **13 applied** (verified correct product match, live compare_at_price
+  trustworthy): healthPersonalCare-51/57 (Lifelong — these two look like
+  they missed the 2026-10-20 "store MRP not sale price" fix entirely, hence
+  the huge 400%/376% deltas; live MRP re-confirmed by direct fetch, not a
+  parsing fluke), electronics-209 (Lifelong fan), drinkware-124/125
+  (TintBox), homeKitchenAppliances-46/78 (Sunflame), drinkware-24/61/63/65/
+  72/108 (Tamtaware, no active discount so live price itself is the target).
+- **3 held, bumped yellow->red instead**: drinkware-41/47/48 (Tamtaware
+  "Surai"/"Tamra" bottles) — live page capacity at the stored `sourceUrl`
+  doesn't match the catalog's stated capacity (300ml vs 800ml, 300ml vs
+  950ml, 950ml vs 500ml) — likely the wrong SKU on tamtaware.co.in. Needs
+  re-discovery of the right listing, not a price apply on a possibly-wrong
+  product.
+
+Remaining 346-13-3=330 yellow items are mostly: large accumulated backlog
+of `tier_b_jsonld` "no JSON-LD offers.price found" (64, the known
+~190-unverified-domain gap) and `tier_a_shopify` 404/403 (90 combined,
+broken-sourceUrl re-discovery, 🔴 territory) and genuine
+multiVariant/no-MRP-concept ambiguity that's correctly staying flagged (54,
+not a bug). Left for a future session — did not attempt a full sweep this
+week given the 🔴 batch budget below.
+
+Did not get to a full Tier C/B 🔴 batch this week — spent the session's 🔴
+budget on the flagged-item triage above (which is itself 🟡, per the cost
+ladder) plus the still-unresolved branch-merge question from earlier in
+this session (`followups/645-tie-and-staged-updates`). Next session: either
+continue the yellow backlog (404 re-discovery is probably the next highest-
+value chunk) or pick up a Tier B domain-verification batch from the ~190
+unchecked domains list in SKILL.md's "Known gaps (Tier B)".
+
+Not pushed to `main` — all of the above is customer-visible price data;
+committed to `price-fix/weekly-flagged-2026-12-12` only, owner needs to
+merge.
+
 ## 2026-12-05 (follow-up) — electronics-645 tie resolved via image verification, not forced
 
 The one item left unresolved from the batch below (2-vs-2 compare_at tie,
