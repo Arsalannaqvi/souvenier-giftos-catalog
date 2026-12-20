@@ -141,24 +141,27 @@ Saturday 🔴-tier schedule) is documented in
 `.claude/skills/livepriceupdate/SKILL.md` — read that before touching
 anything price-related rather than re-deriving it here.
 
-## Two tracking files with an unreconciled overlap
+## Two tracking files, reconciled 2026-12-05
 
 - **`STAGED_UPDATES.md`** — a Pending/Shipped log, originally assuming all
   work lands directly on `main`.
 - As of 2026-10-30, a block of catalog-UX work (hideFromCatalog, enquiry
   source tagging, 2 mobile-layout bug fixes, 8 auto-generated kits) was
-  built and pushed to a **separate `gifting-workflow` branch**, not
-  merged to `main` and not logged in `STAGED_UPDATES.md`'s Pending
-  section. **These two facts don't currently agree with each other** —
-  whoever merges `gifting-workflow` should decide whether to log those
-  items into `STAGED_UPDATES.md` retroactively or treat git history on
-  that branch as the record instead. Not resolved here; flagging so a
-  future session doesn't assume `STAGED_UPDATES.md` "Pending (0)" means
-  nothing is actually in flight.
+  built on a **separate `gifting-workflow` branch**, which wasn't logged
+  in `STAGED_UPDATES.md`'s Pending section at the time. **Resolved
+  2026-12-05**: `gifting-workflow` was confirmed already merged into
+  `main` (it predates this reconciliation), and its four catalog-UX
+  commits were backfilled into `STAGED_UPDATES.md`'s Shipped section
+  (dated 2026-10-30, with a note on why they arrived out of the normal
+  Pending flow). If another branch's work goes live without passing
+  through the Pending flow in the future, backfill it into Shipped the
+  same way rather than letting the two files disagree again.
 - **Branch discipline**: don't push a customer-visible/live-site-facing
-  change straight to `main` without the owner's explicit OK — this was
-  the standing instruction for the 2026-10-30 work above, not written
-  down anywhere before now.
+  change straight to `main` without the owner's explicit OK — standing
+  instruction since 2026-10-30. Confirmed in practice 2026-12-05: this
+  session's own attempt to push a merge straight to `main` was blocked
+  by the harness's permission layer, and the owner had to explicitly say
+  "merge it" before either of that session's branches went to `main`.
 
 ## Testing
 
