@@ -1,44 +1,56 @@
 {
-  "checkedAt": "2026-12-20T08:47:10.420229+00:00",
+  "checkedAt": "2026-12-21T09:35:10.176961+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1343,
-  "applied": [],
+  "unchanged": 1358,
+  "applied": [
+    {
+      "id": "electronics-100",
+      "name": "Portronics Beem 460 Smart Android Projector",
+      "domain": "www.portronics.com",
+      "storedPrice": 27599,
+      "livePrice": 16299,
+      "liveMrp": 29999,
+      "sourceUrl": "https://www.portronics.com/products/beem-460",
+      "deltaPct": 8.7,
+      "action": "applied"
+    },
+    {
+      "id": "electronics-101",
+      "name": "Portronics Beem 450 4000 Lumens Brightness Smart LED Projector",
+      "domain": "www.portronics.com",
+      "storedPrice": 31999,
+      "livePrice": 9999,
+      "liveMrp": 34999,
+      "sourceUrl": "https://www.portronics.com/products/beem-450",
+      "deltaPct": 9.4,
+      "action": "applied"
+    },
+    {
+      "id": "electronics-142",
+      "name": "Portronics Sound Slick X1 600W Wireless Soundbar with Subwoofer",
+      "domain": "www.portronics.com",
+      "storedPrice": 24499,
+      "livePrice": 20499,
+      "liveMrp": 24999,
+      "sourceUrl": "https://www.portronics.com/products/sound-slick-x1",
+      "deltaPct": 2.0,
+      "action": "applied"
+    },
+    {
+      "id": "electronics-185",
+      "name": "Portronic SOUND DRUM P 20w Portable Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "storedPrice": 3499,
+      "livePrice": 2549,
+      "liveMrp": 3999,
+      "sourceUrl": "https://www.portronics.com/products/sound-drum-p",
+      "deltaPct": 14.3,
+      "action": "applied"
+    }
+  ],
   "flagged": [
-    {
-      "id": "healthPersonalCare-51",
-      "name": "Lifelong LLM225 Rechargeable Full Body Pain Relief Massager",
-      "domain": "www.lifelongindiaonline.com",
-      "storedPrice": 1199,
-      "livePrice": 1449,
-      "liveMrp": 6000,
-      "sourceUrl": "https://www.lifelongindiaonline.com/products/rechargeable-head-and-scalp-massager",
-      "deltaPct": 400.4,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "healthPersonalCare-57",
-      "name": "Lifelong LLWS27 Digital Weighing Scale",
-      "domain": "www.lifelongindiaonline.com",
-      "storedPrice": 399,
-      "livePrice": 549,
-      "liveMrp": 1899,
-      "sourceUrl": "https://www.lifelongindiaonline.com/products/digital-glass-weighing-scale-blue",
-      "deltaPct": 375.9,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "drinkware-24",
-      "name": "Tamta Tivra #T009 950ml Bottle",
-      "domain": "tamtaware.co.in",
-      "storedPrice": 3298,
-      "livePrice": 1819,
-      "liveMrp": 1819,
-      "sourceUrl": "https://tamtaware.co.in/products/tivra-classic-matte-copper-bottle-teal",
-      "deltaPct": 44.8,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
     {
       "id": "drinkware-41",
       "name": "Tamta Surai #S007 300ml Vessel",
@@ -70,204 +82,6 @@
       "liveMrp": 1323,
       "sourceUrl": "https://tamtaware.co.in/products/tamra-compact-copper-bottle-matte-finish",
       "deltaPct": 52.7,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "drinkware-61",
-      "name": "Tamta Tatva #H013  950ml Bottle",
-      "domain": "tamtaware.co.in",
-      "storedPrice": 3998,
-      "livePrice": 2400,
-      "liveMrp": 2400,
-      "sourceUrl": "https://tamtaware.co.in/products/tatva-copper-pot-model-h013-950-ml-matte-finish",
-      "deltaPct": 40.0,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "drinkware-63",
-      "name": "Tamta Tatva #H011 950ml Bottle",
-      "domain": "tamtaware.co.in",
-      "storedPrice": 3498,
-      "livePrice": 2199,
-      "liveMrp": 2199,
-      "sourceUrl": "https://tamtaware.co.in/products/tatva-hammered-copper-bottle-model-h011-950-ml",
-      "deltaPct": 37.1,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "drinkware-65",
-      "name": "Tamta Tatva #H009 950ml Bottle",
-      "domain": "tamtaware.co.in",
-      "storedPrice": 4198,
-      "livePrice": 2609,
-      "liveMrp": 2609,
-      "sourceUrl": "https://tamtaware.co.in/products/tatva-handcrafted-copper-bottle-model-h009-950-ml",
-      "deltaPct": 37.9,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "drinkware-72",
-      "name": "Tamta Tatva #H002 950ml Bottle",
-      "domain": "tamtaware.co.in",
-      "storedPrice": 3798,
-      "livePrice": 1869,
-      "liveMrp": 1869,
-      "sourceUrl": "https://tamtaware.co.in/products/tatva-hand-crafted-copper-bottle-half-hammered",
-      "deltaPct": 50.8,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "drinkware-108",
-      "name": "Tamta Tavya #A005 Copper 900ml Bottle",
-      "domain": "tamtaware.co.in",
-      "storedPrice": 3798,
-      "livePrice": 1839,
-      "liveMrp": 1839,
-      "sourceUrl": "https://tamtaware.co.in/products/tavya-antique-copper-bottle-matte-finish-1",
-      "deltaPct": 51.6,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "drinkware-124",
-      "name": "TintBox Glass Sipper 1ltr Bottle",
-      "domain": "tintbox.in",
-      "storedPrice": 946,
-      "livePrice": 1199,
-      "liveMrp": 1999,
-      "sourceUrl": "https://tintbox.in/products/tintbox-sipper-water-bottle",
-      "deltaPct": 111.3,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "drinkware-125",
-      "name": "TintBox Borosilicate 750 ml Bottle",
-      "domain": "tintbox.in",
-      "storedPrice": 757,
-      "livePrice": 960,
-      "liveMrp": 1599,
-      "sourceUrl": "https://tintbox.in/products/glass-water-bottle-online",
-      "deltaPct": 111.2,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "electronics-209",
-      "name": "Lifelong LLUSBCF03 Portable Mini USB Fan with 3 Speeds",
-      "domain": "www.lifelongindiaonline.com",
-      "storedPrice": 799,
-      "livePrice": 799,
-      "liveMrp": 1149,
-      "sourceUrl": "https://www.lifelongindiaonline.com/products/lifelong-portable-usb-fan-with-3-speeds-up-to-5-hours-battery-backup",
-      "deltaPct": 43.8,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "homeKitchenAppliances-46",
-      "name": "Sunflame Lilly Pressure Cooker 2 Litre Hard Anodized IB",
-      "domain": "www.sunflame.com",
-      "storedPrice": 2205,
-      "livePrice": 3371,
-      "liveMrp": 3540,
-      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-lilly-2l-ha-ib",
-      "deltaPct": 60.5,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "homeKitchenAppliances-78",
-      "name": "Sunflame Alluminium Lotus Pressure Cooker 2 Litre IB",
-      "domain": "www.sunflame.com",
-      "storedPrice": 1575,
-      "livePrice": 2286,
-      "liveMrp": 2400,
-      "sourceUrl": "https://www.sunflame.com/products/pressure-cooker-lotus-2l-ib-1",
-      "deltaPct": 52.4,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "homeKitchenAppliances-85",
-      "name": "Sunflame Genial 75cm Wall Mounted Chimney",
-      "domain": "www.sunflame.com",
-      "storedPrice": 14792,
-      "livePrice": 23990,
-      "liveMrp": null,
-      "sourceUrl": "https://www.sunflame.com/products/ch-genial-75-ac-gc",
-      "deltaPct": 62.2,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "homeKitchenAppliances-514",
-      "name": "Lifelong LLEPB02 Portable Blender 650ml Portable Juicer Mixer for Smoothies & Juice",
-      "domain": "www.lifelongindiaonline.com",
-      "storedPrice": 2999,
-      "livePrice": 2799,
-      "liveMrp": 10999,
-      "sourceUrl": "https://www.lifelongindiaonline.com/products/lifelong-portable-blender-650ml-portable-juicer-mixer-for-smoothies-juice-4000mah-usb-rechargeable-6-stainless-steel-blades-durable-abs-build-detachable-build-for-easy-clean-carry-handle",
-      "deltaPct": 266.8,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "electronics-411",
-      "name": "NoiseFit Halo 2 Smartwatch",
-      "domain": "gonoise.com",
-      "storedPrice": 3999,
-      "livePrice": 4299,
-      "liveMrp": 6999,
-      "sourceUrl": "https://gonoise.com/products/noisefit-halo-2-smart-watch",
-      "deltaPct": 75.0,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "electronics-535",
-      "name": "boAt Airdopes Ace Gen 2",
-      "domain": "boat-lifestyle.com",
-      "storedPrice": 6090,
-      "livePrice": 3099,
-      "liveMrp": 3990,
-      "sourceUrl": "https://boat-lifestyle.com/products/airdopes-ace-gen-2-true-wireless-earbuds",
-      "deltaPct": 34.5,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "electronics-780",
-      "name": "Mag Mount",
-      "domain": "temptindia.com",
-      "storedPrice": 2499,
-      "livePrice": 749,
-      "liveMrp": 1299,
-      "sourceUrl": "https://temptindia.com/products/magmount",
-      "deltaPct": 48.0,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "coconut-27",
-      "name": "C32 Type C to Type C Cable (Nylon Braided)",
-      "domain": "coconutlife.in",
-      "storedPrice": 219,
-      "livePrice": 219,
-      "liveMrp": 999,
-      "sourceUrl": "https://coconutlife.in/products/c32-1-type-c-to-type-c-1m-cable-nylon-braided-fast-charging",
-      "deltaPct": 356.2,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "coconut-55",
-      "name": "Gold Wireless Gaming Mouse",
-      "domain": "www.coconutlife.in",
-      "storedPrice": 799,
-      "livePrice": 799,
-      "liveMrp": 1499,
-      "sourceUrl": "https://www.coconutlife.in/products/gold-wireless-gaming-mouse",
-      "deltaPct": 87.6,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "coconut-194",
-      "name": "HDMI to VGA 2M Cable with Chipset",
-      "domain": "coconutlife.in",
-      "storedPrice": 1049,
-      "livePrice": 1049,
-      "liveMrp": 1499,
-      "sourceUrl": "https://coconutlife.in/products/hdmi-to-vga-with-premium-chipset-2m-cable",
-      "deltaPct": 42.9,
       "action": "flagged (exceeds threshold, not applied)"
     }
   ],
@@ -1000,8 +814,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1399
+        1399,
+        1599
       ],
       "variantCompareAts": [
         8999,
@@ -1017,7 +831,7 @@
       "variantCount": 5,
       "variantPrices": [
         3799,
-        3899
+        4299
       ],
       "variantCompareAts": [
         5999,
@@ -1032,8 +846,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 3,
       "variantPrices": [
-        5999,
-        6499
+        6499,
+        6999
       ],
       "variantCompareAts": [
         10999,
@@ -1083,8 +897,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1799,
-        2099
+        2099,
+        2399
       ],
       "variantCompareAts": [
         6999,
@@ -1099,8 +913,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1499,
-        1699
+        1599,
+        1799
       ],
       "variantCompareAts": [
         6499,
@@ -1115,8 +929,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1399,
-        1599
+        1499,
+        1699
       ],
       "variantCompareAts": [
         5999,
@@ -1214,8 +1028,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1299,
-        1499
+        1499,
+        1699
       ],
       "variantCompareAts": [
         6999,
@@ -1248,8 +1062,8 @@
       "variantCount": 6,
       "variantPrices": [
         2999,
-        3499,
-        3999
+        3799,
+        4299
       ],
       "variantCompareAts": [
         10499,
@@ -1264,7 +1078,6 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 7,
       "variantPrices": [
-        1599,
         1699,
         1899
       ],
@@ -1316,8 +1129,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        2999,
-        3299
+        3299,
+        3599
       ],
       "variantCompareAts": [
         8999,
@@ -1349,7 +1162,7 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
-        1999,
+        1899,
         2199
       ],
       "variantCompareAts": [
@@ -1366,6 +1179,7 @@
       "variantCount": 6,
       "variantPrices": [
         1799,
+        1899,
         2199,
         2499
       ],
@@ -1402,8 +1216,8 @@
       "variantPrices": [
         1299,
         1399,
-        1499,
-        1549
+        1549,
+        1599
       ],
       "variantCompareAts": [
         7499,
@@ -1418,8 +1232,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1349
+        1399,
+        1549
       ],
       "variantCompareAts": [
         6999,
@@ -1708,6 +1522,12 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "id": "healthPersonalCare-20",
+      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "id": "edible-33",
       "name": "Loyka Royal Peach Darwaza Box",
       "domain": "loyka.co",
@@ -1900,18 +1720,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "electronics-120",
-      "name": "Portronics Muffs A3 Environmental Noise Cancellation (Enc) Wireless Headphone",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "electronics-121",
-      "name": "Portronics Muffs M8 Active Noise Cancellation (Anc) Wireless Headphone",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "id": "electronics-337",
       "name": "Xech V Gun Pro Cordless Vacuum With Blower",
       "domain": "xech.com",
@@ -1940,6 +1748,24 @@
       "name": "boAt Aavante Bar Joy",
       "domain": "boat-lifestyle.com",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-553",
+      "name": "boAt Rockerz 113",
+      "domain": "boat-lifestyle.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-562",
+      "name": "boAt Airdopes 118 Wrogn Edition",
+      "domain": "boat-lifestyle.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-578",
+      "name": "boAt Airdopes 800",
+      "domain": "boat-lifestyle.com",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "apparel-172",
