@@ -1,52 +1,19 @@
 {
-  "checkedAt": "2026-12-21T09:35:10.176961+00:00",
+  "checkedAt": "2026-12-22T09:34:08.506203+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1358,
+  "unchanged": 1360,
   "applied": [
     {
-      "id": "electronics-100",
-      "name": "Portronics Beem 460 Smart Android Projector",
-      "domain": "www.portronics.com",
-      "storedPrice": 27599,
-      "livePrice": 16299,
-      "liveMrp": 29999,
-      "sourceUrl": "https://www.portronics.com/products/beem-460",
-      "deltaPct": 8.7,
-      "action": "applied"
-    },
-    {
-      "id": "electronics-101",
-      "name": "Portronics Beem 450 4000 Lumens Brightness Smart LED Projector",
-      "domain": "www.portronics.com",
-      "storedPrice": 31999,
-      "livePrice": 9999,
-      "liveMrp": 34999,
-      "sourceUrl": "https://www.portronics.com/products/beem-450",
-      "deltaPct": 9.4,
-      "action": "applied"
-    },
-    {
-      "id": "electronics-142",
-      "name": "Portronics Sound Slick X1 600W Wireless Soundbar with Subwoofer",
-      "domain": "www.portronics.com",
-      "storedPrice": 24499,
-      "livePrice": 20499,
-      "liveMrp": 24999,
-      "sourceUrl": "https://www.portronics.com/products/sound-slick-x1",
-      "deltaPct": 2.0,
-      "action": "applied"
-    },
-    {
-      "id": "electronics-185",
-      "name": "Portronic SOUND DRUM P 20w Portable Bluetooth Speaker",
-      "domain": "www.portronics.com",
-      "storedPrice": 3499,
-      "livePrice": 2549,
-      "liveMrp": 3999,
-      "sourceUrl": "https://www.portronics.com/products/sound-drum-p",
-      "deltaPct": 14.3,
+      "id": "electronics-536",
+      "name": "boAt Airdopes Pulse",
+      "domain": "boat-lifestyle.com",
+      "storedPrice": 5990,
+      "livePrice": 6099,
+      "liveMrp": 5990,
+      "sourceUrl": "https://boat-lifestyle.com/products/boat-airdopes-pulse-wireless-earbuds",
+      "deltaPct": 1.8,
       "action": "applied"
     }
   ],
@@ -1524,6 +1491,12 @@
     {
       "id": "healthPersonalCare-20",
       "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "healthPersonalCare-21",
+      "name": "Lifelong LLM180 Electric Body Massager Machine",
       "domain": "www.lifelongindiaonline.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
