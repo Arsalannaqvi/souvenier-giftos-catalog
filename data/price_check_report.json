@@ -1,22 +1,10 @@
 {
-  "checkedAt": "2026-12-22T09:34:08.506203+00:00",
+  "checkedAt": "2026-12-23T09:12:10.041364+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1360,
-  "applied": [
-    {
-      "id": "electronics-536",
-      "name": "boAt Airdopes Pulse",
-      "domain": "boat-lifestyle.com",
-      "storedPrice": 5990,
-      "livePrice": 6099,
-      "liveMrp": 5990,
-      "sourceUrl": "https://boat-lifestyle.com/products/boat-airdopes-pulse-wireless-earbuds",
-      "deltaPct": 1.8,
-      "action": "applied"
-    }
-  ],
+  "unchanged": 1362,
+  "applied": [],
   "flagged": [
     {
       "id": "drinkware-41",
@@ -1489,18 +1477,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "id": "healthPersonalCare-20",
-      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
-      "domain": "www.lifelongindiaonline.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "healthPersonalCare-21",
-      "name": "Lifelong LLM180 Electric Body Massager Machine",
-      "domain": "www.lifelongindiaonline.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "id": "edible-33",
       "name": "Loyka Royal Peach Darwaza Box",
       "domain": "loyka.co",
@@ -1687,12 +1663,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "id": "electronics-119",
-      "name": "Portronics Ravn",
-      "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "id": "electronics-337",
       "name": "Xech V Gun Pro Cordless Vacuum With Blower",
       "domain": "xech.com",
@@ -1723,6 +1693,12 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "id": "electronics-507",
+      "name": "boAt Nirvana Zenith Pro SS Edition",
+      "domain": "boat-lifestyle.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "id": "electronics-553",
       "name": "boAt Rockerz 113",
       "domain": "boat-lifestyle.com",
@@ -1737,6 +1713,12 @@
     {
       "id": "electronics-578",
       "name": "boAt Airdopes 800",
+      "domain": "boat-lifestyle.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-662",
+      "name": "boAt PartyPal 700 SS Edition",
       "domain": "boat-lifestyle.com",
       "error": "HTTP Error 404: Not Found"
     },
