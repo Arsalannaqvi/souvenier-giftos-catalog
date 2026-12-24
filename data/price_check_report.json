@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-23T09:12:10.041364+00:00",
+  "checkedAt": "2026-12-24T09:20:11.520075+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1362,
+  "unchanged": 1360,
   "applied": [],
   "flagged": [
     {
@@ -1234,6 +1234,7 @@
       "domain": "www.campusshoes.com",
       "variantCount": 7,
       "variantPrices": [
+        1369,
         1489
       ],
       "variantCompareAts": [
@@ -1453,6 +1454,12 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "id": "homeAppliances-39",
+      "name": "RICO Water Purifire",
+      "domain": "www.rico.in",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "id": "sportsFitnessOutdoor-21",
       "name": "Lifelong LLTM185 Walking Pad Treadmill",
       "domain": "www.lifelongindiaonline.com",
@@ -1660,6 +1667,12 @@
       "id": "bagsLuggageTravel-168",
       "name": "Puma Gym duffle Bag",
       "domain": "joytreeglobal.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-211",
+      "name": "RICO Rechargeable Emergency Light (Model-EL906)",
+      "domain": "www.rico.in",
       "error": "HTTP Error 404: Not Found"
     },
     {
