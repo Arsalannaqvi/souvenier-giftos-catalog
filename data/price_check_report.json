@@ -1,20 +1,43 @@
 {
-  "checkedAt": "2026-12-24T09:20:11.520075+00:00",
+  "checkedAt": "2026-12-25T09:33:11.051265+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1360,
-  "applied": [],
+  "unchanged": 1355,
+  "applied": [
+    {
+      "id": "coconut-22",
+      "name": "Diamond Multi Device Wireless Combo",
+      "domain": "coconutlife.in",
+      "storedPrice": 2999,
+      "livePrice": 1699,
+      "liveMrp": 2699,
+      "sourceUrl": "https://coconutlife.in/products/diamond-rechargeable-multi-device-wireless-combo-100keys-6d-mouse-rugged-body",
+      "deltaPct": 10.0,
+      "action": "applied"
+    },
+    {
+      "id": "coconut-98",
+      "name": "Pearl Multi Device Wireless Combo",
+      "domain": "coconutlife.in",
+      "storedPrice": 2999,
+      "livePrice": 1499,
+      "liveMrp": 2499,
+      "sourceUrl": "https://coconutlife.in/products/pearl-rechargeable-multi-device-wireless-combo-84keys-6d-mouse-rugged-body",
+      "deltaPct": 16.7,
+      "action": "applied"
+    }
+  ],
   "flagged": [
     {
       "id": "drinkware-41",
       "name": "Tamta Surai #S007 300ml Vessel",
       "domain": "tamtaware.co.in",
       "storedPrice": 3398,
-      "livePrice": 2049,
-      "liveMrp": 2049,
+      "livePrice": 1999,
+      "liveMrp": 1999,
       "sourceUrl": "https://tamtaware.co.in/products/surai-handcrafted-matka-s003",
-      "deltaPct": 39.7,
+      "deltaPct": 41.2,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -1668,6 +1691,24 @@
       "name": "Puma Gym duffle Bag",
       "domain": "joytreeglobal.com",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-119",
+      "name": "Portronics Ravn",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-120",
+      "name": "Portronics Muffs A3 Environmental Noise Cancellation (Enc) Wireless Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-121",
+      "name": "Portronics Muffs M8 Active Noise Cancellation (Anc) Wireless Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "electronics-211",
