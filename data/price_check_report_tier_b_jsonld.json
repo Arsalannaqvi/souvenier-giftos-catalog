@@ -1,69 +1,165 @@
 {
-  "checkedAt": "2026-10-31T03:48:38.697013+00:00",
+  "checkedAt": "2026-12-26T03:28:17.243670+00:00",
   "tier": "B (generic JSON-LD, non-stovekraft)",
   "autoApplyThresholdPct": 25.0,
   "marketplaceMarkupPct": 10.0,
   "candidates": 425,
-  "unchanged": 224,
+  "unchanged": 107,
   "applied": [
     {
-      "id": "apparel-66",
-      "name": "Puma Training Cap",
-      "domain": "www.indiamart.com",
-      "storedPrice": 443,
-      "livePrice": 423.50000000000006,
+      "id": "kitchenAppliances-1",
+      "name": "RICO Nutri Pro (Model-MG2203)",
+      "domain": "www.flipkart.com",
+      "storedPrice": 4538.6,
+      "livePrice": 4535.3,
       "priceSource": "offers.price (generic -- unverified MRP vs sale)",
       "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://www.indiamart.com/proddetail/puma-training-cap-2853519597555.html",
-      "deltaPct": 4.4,
+      "sourceUrl": "https://www.flipkart.com/rico-isi-certified-18-monhts-replacement-warranty-400-w-juicer-mixer-grinder/p/itmdaf3d63156449?pid=MIXGVQAGRY5HRHNK",
+      "deltaPct": 0.1,
       "action": "applied"
     },
     {
-      "id": "bagsLuggageTravel-155",
-      "name": "Tommy Hilfiger Grayling Toiletry Case",
-      "domain": "www.nykaa.com",
-      "storedPrice": 1112,
-      "livePrice": 1318.9,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://www.nykaa.com/tommy-hilfiger-unisex-grayling-polyester-toiletry-travel-pouch-black/p/17405645",
-      "deltaPct": 18.6,
+      "id": "apparel-18",
+      "name": "Decathlon Men’s Waterproof Hiking Jacket -10°C NH500",
+      "domain": "www.decathlon.in",
+      "storedPrice": 4299,
+      "livePrice": 4999,
+      "priceSource": "mrp",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://www.decathlon.in/p/8929264/men-s-waterproof-hiking-jacket-10-c-nh500-blue",
+      "deltaPct": 16.3,
       "action": "applied"
     },
     {
-      "id": "bagsLuggageTravel-161",
-      "name": "Tommy Hilfiger Lingon Duffle Bag",
-      "domain": "www.nykaa.com",
-      "storedPrice": 2657,
-      "livePrice": 2638.9,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://www.nykaa.com/tommy-hilfiger-unisex-lingon-polyester-navy-blue-duffle-bag-with-detachable-strap/p/24483757",
-      "deltaPct": 0.7,
+      "id": "drinkware-115",
+      "name": "Power Plus Coffee Mug/ Sipper (Steel)",
+      "domain": "powerpl.us",
+      "storedPrice": 829,
+      "livePrice": 989,
+      "priceSource": "mrp",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://powerpl.us/product/sunset-magic-suction-mug-with-stainless-steel-inside-spill-proof-design-leak-proof-lid-bpa-free-capacity-360-ml-approx/",
+      "deltaPct": 19.3,
       "action": "applied"
     },
     {
-      "id": "bagsLuggageTravel-291",
-      "name": "Tommy Hilfiger Grenada Laptop Sleeve",
-      "domain": "www.nykaa.com",
-      "storedPrice": 1648,
-      "livePrice": 1925.0000000000002,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://www.nykaa.com/tommy-hilfiger-unisex-grenada-polyester-14-inch-laptop-business-case-black/p/17405635",
-      "deltaPct": 16.8,
+      "id": "drinkware-117",
+      "name": "Power Plus Steel Bottle Flast Hot & Cold",
+      "domain": "powerpl.us",
+      "storedPrice": 1789,
+      "livePrice": 1929,
+      "priceSource": "mrp",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://powerpl.us/product/heatvault-infuse-900-ml-vacuum-flask-with-infuser-lid-304-steel-inside-outside-18-hours-hot-cold/",
+      "deltaPct": 7.8,
       "action": "applied"
     },
     {
-      "id": "bagsLuggageTravel-293",
-      "name": "Tommy Hilfiger Grayling Toiletry Case",
-      "domain": "www.nykaa.com",
-      "storedPrice": 1112,
-      "livePrice": 1318.9,
+      "id": "bagsLuggageTravel-138",
+      "name": "HRX Force Cabin Luggage Bag",
+      "domain": "www.myntra.com",
+      "storedPrice": 1918,
+      "livePrice": 1978.9,
       "priceSource": "offers.price (generic -- unverified MRP vs sale)",
       "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://www.nykaa.com/tommy-hilfiger-unisex-grayling-polyester-toiletry-travel-pouch-black/p/17405645",
-      "deltaPct": 18.6,
+      "sourceUrl": "https://www.myntra.com/trolley-bag/hrx/hrx-force-textured-hard-sided-cabin-trolley-suitcase--44-l/46279538/buy",
+      "deltaPct": 3.2,
+      "action": "applied"
+    },
+    {
+      "id": "bagsLuggageTravel-143",
+      "name": "HRX Zanzibar Luggage Bag",
+      "domain": "www.flipkart.com",
+      "storedPrice": 2033.9,
+      "livePrice": 1618.1000000000001,
+      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
+      "marketplaceMarkupApplied": true,
+      "sourceUrl": "https://www.flipkart.com/hrx-hrithik-roshan-zanzibar-cabin-suitcase-8-wheels-22-inch/p/itmb696df82c86bf",
+      "deltaPct": 20.4,
+      "action": "applied"
+    },
+    {
+      "id": "electronics-27",
+      "name": "Artis BT45 Retro BT Speaker",
+      "domain": "www.flipkart.com",
+      "storedPrice": 2090,
+      "livePrice": 2418.9,
+      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
+      "marketplaceMarkupApplied": true,
+      "sourceUrl": "https://www.flipkart.com/artis-bt45-14-w-bluetooth-speaker/p/itmfgswje3bahzps",
+      "deltaPct": 15.7,
+      "action": "applied"
+    },
+    {
+      "id": "electronics-217",
+      "name": "RICO Heavy weight Automatic Dry Iron (Model-AI13)",
+      "domain": "www.pricebefore.com",
+      "storedPrice": 1353,
+      "livePrice": 1581.8000000000002,
+      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
+      "marketplaceMarkupApplied": true,
+      "sourceUrl": "https://www.pricebefore.com/rico-ai13-japanese-technology-3-years-replacement-warranty-heavy-weight-p661365.html",
+      "deltaPct": 16.9,
+      "action": "applied"
+    },
+    {
+      "id": "electronics-375",
+      "name": "Artis MS301 Wireless Bluetooth Speaker",
+      "domain": "pricehistoryapp.com",
+      "storedPrice": 1419,
+      "livePrice": 1499,
+      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://pricehistoryapp.com/product/artis-ms301-wireless-bluetooth-portable-party-speaker-with-rgb-glow-lights-wired-mic-remote-control-fm-radio-aux-in-usb-tf-card-reader-input-20-w-bluetooth-speaker-black-2-0-channel",
+      "deltaPct": 5.6,
+      "action": "applied"
+    },
+    {
+      "id": "electronics-385",
+      "name": "Noise 3",
+      "domain": "pricehistoryapp.com",
+      "storedPrice": 1998,
+      "livePrice": 1799,
+      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://pricehistoryapp.com/product/noise-three-wireless-on-ear-headphones-with-70h-playtime-40mm-driver-low-latency-up-to-45ms-dual-pairing-bt-v5-3-jet-black",
+      "deltaPct": 10.0,
+      "action": "applied"
+    },
+    {
+      "id": "homeKitchenAppliances-324",
+      "name": "Orbit BN 100 Hand Blender",
+      "domain": "www.moglix.com",
+      "storedPrice": 801,
+      "livePrice": 802,
+      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://www.moglix.com/orbit-300w-white-hand-blender-bn-0100/mp/msn2vow4rzdd37",
+      "deltaPct": 0.1,
+      "action": "applied"
+    },
+    {
+      "id": "electronics-795",
+      "name": "Marshall Monitor III A.N.C. (Black)",
+      "domain": "www.marshall.com",
+      "storedPrice": 22999,
+      "livePrice": 24999,
+      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://www.marshall.com/in/en/product/monitor-iii-anc?pid=1006861",
+      "deltaPct": 8.7,
+      "action": "applied"
+    },
+    {
+      "id": "electronics-798",
+      "name": "Marshall Motif II A.N.C. (Black) - True Wireless Earbuds",
+      "domain": "www.marshall.com",
+      "storedPrice": 13999,
+      "livePrice": 14499,
+      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://www.marshall.com/in/en/product/motif-ii-anc?pid=1006450",
+      "deltaPct": 3.6,
       "action": "applied"
     }
   ],
@@ -78,30 +174,6 @@
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://wayona.in/product/wayona-for-magsafe-wallet-with-stand-for-iphone-17-16-15-14-13-12-series-and-samsung-galaxy-phones-vegan-leather-magnetic-card-holder-holds-2-credit-cards/",
       "deltaPct": 192.2,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "personalLifestyle-1",
-      "name": "Decathlon DE-65 | Micro-Fibre Towel",
-      "domain": "www.decathlon.in",
-      "storedPrice": 249,
-      "livePrice": 599,
-      "priceSource": "mrp",
-      "marketplaceMarkupApplied": false,
-      "sourceUrl": "https://www.decathlon.in/p/8584432",
-      "deltaPct": 140.6,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "personalLifestyle-2",
-      "name": "Decathlon DE-64 | Micro-Fibre Towel",
-      "domain": "www.decathlon.in",
-      "storedPrice": 399,
-      "livePrice": 899,
-      "priceSource": "mrp",
-      "marketplaceMarkupApplied": false,
-      "sourceUrl": "https://www.decathlon.in/p/8584433",
-      "deltaPct": 125.3,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -129,18 +201,6 @@
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
-      "id": "homeDecor-2",
-      "name": "Power Plus Backlit Table Clock",
-      "domain": "m.indiamart.com",
-      "storedPrice": 366,
-      "livePrice": 495.00000000000006,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://m.indiamart.com/proddetail/power-plus-white-flip-display-clock-with-touch-light-size-dimension-7-4-x-13-4-x-7-cm-24552389962.html",
-      "deltaPct": 35.2,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
       "id": "homeDecor-3",
       "name": "Power Plus Flag Style Photo Frame - Large Clock with Photo Frame and Tumbler",
       "domain": "powerpl.us",
@@ -150,18 +210,6 @@
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://powerpl.us/product/large-clock-with-photo-frame-and-tumbler/",
       "deltaPct": 66.9,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "comboSets-7",
-      "name": "Offikraft Duo Gift Set",
-      "domain": "offikraft.in",
-      "storedPrice": 282,
-      "livePrice": 449,
-      "priceSource": "mrp",
-      "marketplaceMarkupApplied": false,
-      "sourceUrl": "https://offikraft.in/index.php?product_id=104&route=product%2Fproduct",
-      "deltaPct": 59.2,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -234,18 +282,6 @@
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://www.decathlon.in/p/8970511/fitness-light-resistance-fabric-glute-band-blue",
       "deltaPct": 28.9,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "stationary-23",
-      "name": "Offikraft Stylo Metal Pen",
-      "domain": "offikraft.in",
-      "storedPrice": 103,
-      "livePrice": 149,
-      "priceSource": "mrp",
-      "marketplaceMarkupApplied": false,
-      "sourceUrl": "https://offikraft.in/offikraft-stylo-pen",
-      "deltaPct": 44.7,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -349,11 +385,11 @@
       "name": "Decathlon Womens Waterproof hiking jacket -10°C NH500",
       "domain": "www.decathlon.in",
       "storedPrice": 3964,
-      "livePrice": 5199,
+      "livePrice": 4999,
       "priceSource": "mrp",
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://www.decathlon.in/p/8928767/women-s-waterproof-hiking-jacket-10-c-nh500-beige",
-      "deltaPct": 31.2,
+      "deltaPct": 26.1,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -393,27 +429,15 @@
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
-      "id": "apparel-72",
-      "name": "Scott Formal Shirts",
-      "domain": "www.desidime.com",
-      "storedPrice": 709,
-      "livePrice": 497,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": false,
-      "sourceUrl": "https://www.desidime.com/deals/scott-international-shirt-for-men-solid-full-sleeves-wrinkle-free-mens-shirts-cotton-formal-shirts-for-men-regular-fit-stylish-mens-shirt-plain-shirt-for-man",
-      "deltaPct": 29.9,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
       "id": "apparel-114",
       "name": "Puma Jacquard Polo Tshirts",
       "domain": "in.puma.com",
-      "storedPrice": 996,
-      "livePrice": 1399,
+      "storedPrice": 2799,
+      "livePrice": 1819,
       "priceSource": "offers.price (generic -- unverified MRP vs sale)",
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://in.puma.com/in/en/pd/essentials-mens-jacquard-collar-slim-fit-polo/695647",
-      "deltaPct": 40.5,
+      "deltaPct": 35.0,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -513,18 +537,6 @@
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
-      "id": "drinkware-149",
-      "name": "Puma Sipper",
-      "domain": "in.puma.com",
-      "storedPrice": 402,
-      "livePrice": 559,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": false,
-      "sourceUrl": "https://in.puma.com/in/en/shop/sipper-bottles",
-      "deltaPct": 39.1,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
       "id": "bagsLuggageTravel-3",
       "name": "Fuzo Feather Lite Anti-Theft Laptop Backpack",
       "domain": "fuzo.in",
@@ -541,11 +553,11 @@
       "name": "Decathlon Compact Backpack Travel 10 Litre",
       "domain": "www.decathlon.in",
       "storedPrice": 282,
-      "livePrice": 499,
+      "livePrice": 1999,
       "priceSource": "mrp",
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://www.decathlon.in/p/8560403/compact-backpack-travel-10-l-black",
-      "deltaPct": 77.0,
+      "deltaPct": 608.9,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -597,15 +609,27 @@
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
+      "id": "bagsLuggageTravel-33",
+      "name": "Decathlon Backpack NH Escape 500 (23L)",
+      "domain": "www.decathlon.in",
+      "storedPrice": 3249,
+      "livePrice": 4499,
+      "priceSource": "mrp",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://www.decathlon.in/p/8872538/escape-500-23l-multi-pocket-hiking-backpack-beige",
+      "deltaPct": 38.5,
+      "action": "flagged (exceeds threshold, not applied)"
+    },
+    {
       "id": "bagsLuggageTravel-34",
       "name": "Decathlon Hiking Baqckpack 30 Litre",
       "domain": "www.decathlon.in",
       "storedPrice": 1654,
-      "livePrice": 3999,
+      "livePrice": 3249,
       "priceSource": "mrp",
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://www.decathlon.in/p/8831137/hiking-backpack-30-l-arpenaz-500-brown",
-      "deltaPct": 141.8,
+      "deltaPct": 96.4,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -657,18 +681,6 @@
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
-      "id": "bagsLuggageTravel-159",
-      "name": "Tommy Hilfiger Marshal Hard Luggage",
-      "domain": "www.nykaafashion.com",
-      "storedPrice": 8999,
-      "livePrice": 5445,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://www.nykaafashion.com/tommy-hilfiger-marshall-textured-hard-luggage-cabin/p/8428329",
-      "deltaPct": 39.5,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
       "id": "bagsLuggageTravel-164",
       "name": "Tommy Hilfiger Brockport Belt & Wallet Combo",
       "domain": "luxury.tatacliq.com",
@@ -714,6 +726,18 @@
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://in.puma.com/in/en/pd/stylised-pu-backpack/091115",
       "deltaPct": 51.5,
+      "action": "flagged (exceeds threshold, not applied)"
+    },
+    {
+      "id": "bagsLuggageTravel-256",
+      "name": "Goblin Double Decker Gold Duffle Bag",
+      "domain": "www.goblinindia.com",
+      "storedPrice": 3356.5,
+      "livePrice": 4196.5,
+      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://www.goblinindia.com/product-page/double-decker-gold",
+      "deltaPct": 25.0,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -777,30 +801,6 @@
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
-      "id": "bagsLuggageTravel-288",
-      "name": "Tommy Hilfiger Mikhail Business Case",
-      "domain": "www.nykaafashion.com",
-      "storedPrice": 2413,
-      "livePrice": 3025.0000000000005,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://www.nykaafashion.com/tommy-hilfiger-mikhail-unisex-business-case-black/p/15256529",
-      "deltaPct": 25.4,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "bagsLuggageTravel-289",
-      "name": "Tommy Hilfiger Greenbelt Waist Pouch",
-      "domain": "www.nykaafashion.com",
-      "storedPrice": 1097,
-      "livePrice": 2748.9,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://www.nykaafashion.com/tommy-hilfiger-greenbelt-waist-pouch-olive-black/p/19645449",
-      "deltaPct": 150.6,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
       "id": "bagsLuggageTravel-292",
       "name": "Tommy Hilfiger Livonia Toiletry Case",
       "domain": "luxury.tatacliq.com",
@@ -817,23 +817,11 @@
       "name": "RICO Heavy weight Automatic Dry Iron (Model-AI14)",
       "domain": "www.pricebefore.com",
       "storedPrice": 1353,
-      "livePrice": 1897.5000000000002,
+      "livePrice": 1866.7,
       "priceSource": "offers.price (generic -- unverified MRP vs sale)",
       "marketplaceMarkupApplied": true,
       "sourceUrl": "https://www.pricebefore.com/rico-ai14-heavyweight-japanese-technology-2-p817114.html",
-      "deltaPct": 40.2,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "electronics-217",
-      "name": "RICO Heavy weight Automatic Dry Iron (Model-AI13)",
-      "domain": "www.pricebefore.com",
-      "storedPrice": 1353,
-      "livePrice": 1780.9,
-      "priceSource": "offers.price (generic -- unverified MRP vs sale)",
-      "marketplaceMarkupApplied": true,
-      "sourceUrl": "https://www.pricebefore.com/rico-ai13-japanese-technology-3-years-replacement-warranty-heavy-weight-p661365.html",
-      "deltaPct": 31.6,
+      "deltaPct": 38.0,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -961,11 +949,11 @@
       "name": "Blaupunkt SBA Standalone Soundbar Speaker",
       "domain": "www.myntra.com",
       "storedPrice": 2999,
-      "livePrice": 1192.4,
+      "livePrice": 1190.2,
       "priceSource": "offers.price (generic -- unverified MRP vs sale)",
       "marketplaceMarkupApplied": true,
       "sourceUrl": "https://www.myntra.com/speakers/blaupunkt/blaupunkt-wireless-sba-series-standalone-soundbar/21524888/buy",
-      "deltaPct": 60.2,
+      "deltaPct": 60.3,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -973,11 +961,11 @@
       "name": "Wayona Aura Dock Wireless Charging Induction Speaker Stand",
       "domain": "wayona.in",
       "storedPrice": 789,
-      "livePrice": 2000,
+      "livePrice": 1999,
       "priceSource": "mrp",
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://wayona.in/product/wayona-auradock-magnetic-wireless-bluetooth-speaker-for-iphone-17-16-iphone-15-series-samsung-galaxy-s24-s23-auto-connect-phone-placement-speaker-with-amplified-sound-all-smartphones-black/",
-      "deltaPct": 153.5,
+      "deltaPct": 153.4,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -1077,27 +1065,27 @@
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
+      "id": "bagsLuggageTravel-299",
+      "name": "Ivory - Olive Commute Messenger Bag - Large",
+      "domain": "www.dailyobjects.com",
+      "storedPrice": 6093,
+      "livePrice": 1405,
+      "priceSource": "mrp",
+      "marketplaceMarkupApplied": false,
+      "sourceUrl": "https://www.dailyobjects.com/ivory-olive-commute-messenger-large/dp?f=pid~IVORY-OLIV-CMUTE-MSG-LARGE",
+      "deltaPct": 76.9,
+      "action": "flagged (exceeds threshold, not applied)"
+    },
+    {
       "id": "healthPersonalCare-81",
       "name": "HD5161 3 in 1 Styling Hair Dryer",
       "domain": "havells.com",
       "storedPrice": 1699,
-      "livePrice": 2895,
+      "livePrice": 2995,
       "priceSource": "mrp",
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://havells.com/home-appliances/personal-grooming/hd5161-3-in-1-styling-hair-dryer-ghpddadapk12.html",
-      "deltaPct": 70.4,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "healthPersonalCare-82",
-      "name": "BT4441 Beard Trimmer MII",
-      "domain": "havells.com",
-      "storedPrice": 999,
-      "livePrice": 1995,
-      "priceSource": "mrp",
-      "marketplaceMarkupApplied": false,
-      "sourceUrl": "https://havells.com/home-appliances/personal-grooming/bt4441-beard-trimmer-mii-ghpttacsbk00.html",
-      "deltaPct": 99.7,
+      "deltaPct": 76.3,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -1117,11 +1105,11 @@
       "name": "HS4101V Hair Straightener",
       "domain": "havells.com",
       "storedPrice": 899,
-      "livePrice": 1695,
+      "livePrice": 1795,
       "priceSource": "mrp",
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://havells.com/home-appliances/personal-grooming/hs4101v-hair-straightener-ghphhcbupp00.html",
-      "deltaPct": 88.5,
+      "deltaPct": 99.7,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -1141,11 +1129,11 @@
       "name": "HS4222 Hair Straightener",
       "domain": "havells.com",
       "storedPrice": 1599,
-      "livePrice": 2495,
+      "livePrice": 2755,
       "priceSource": "mrp",
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://havells.com/home-appliances/personal-grooming/hs4222-hair-straightener-ghphhccapp00.html",
-      "deltaPct": 56.0,
+      "deltaPct": 72.3,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -1158,18 +1146,6 @@
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://havells.com/home-appliances/personal-grooming/bt4001-2-in-1-trimmer-ghpttacqbk00.html",
       "deltaPct": 145.8,
-      "action": "flagged (exceeds threshold, not applied)"
-    },
-    {
-      "id": "kitchenAppliances-611",
-      "name": "Prolife Neo Air Fryer",
-      "domain": "havells.com",
-      "storedPrice": 6295,
-      "livePrice": 10695,
-      "priceSource": "mrp",
-      "marketplaceMarkupApplied": false,
-      "sourceUrl": "https://havells.com/home-appliances/appliances/prolife-neo-air-fryer-ghcafsck150.html",
-      "deltaPct": 69.9,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -1189,11 +1165,11 @@
       "name": "Nutri Insta Blend 350 W Mixer Grinder",
       "domain": "havells.com",
       "storedPrice": 3195,
-      "livePrice": 5695,
+      "livePrice": 6195,
       "priceSource": "mrp",
       "marketplaceMarkupApplied": false,
       "sourceUrl": "https://havells.com/home-appliances/appliances/nutri-insta-blend-350-w-mixer-grinder-ghfmgfvk035.html",
-      "deltaPct": 78.2,
+      "deltaPct": 93.9,
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
@@ -1319,10 +1295,206 @@
   ],
   "unreachable": [
     {
+      "id": "personalAccessories-5",
+      "name": "Offikraft Swag Keychain",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=71",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "personalAccessories-6",
+      "name": "Offikraft Ring Keychain",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/offikraft-ring-key-chain",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "personalAccessories-10",
+      "name": "Offikraft Bold Key Chain",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=182",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "travelAccessories-9",
+      "name": "Offikraft Mini Go Kit Toiletry Kit with Cable Organiser",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=184",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
       "id": "kitchenAppliances-7",
       "name": "RICO Food Processor (Model-FP101)",
       "domain": "www.amazon.in",
       "sourceUrl": "https://www.amazon.in/dp/B0GL8BGQ7S",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "homeDecor-2",
+      "name": "Power Plus Backlit Table Clock",
+      "domain": "m.indiamart.com",
+      "sourceUrl": "https://m.indiamart.com/proddetail/power-plus-white-flip-display-clock-with-touch-light-size-dimension-7-4-x-13-4-x-7-cm-24552389962.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "homeDecor-19",
+      "name": "Offikarft Atom Digital Clock",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=365",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-2",
+      "name": "Offikraft Joy Box Pro 3.0",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/offikraft-joy-box-3.0",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-4",
+      "name": "Offikraft Chase Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/offikraft-chase-gift-set",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-5",
+      "name": "Offikraft Quest Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/offikraft-quest-gift-set",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-7",
+      "name": "Offikraft Duo Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?product_id=104&route=product%2Fproduct",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-9",
+      "name": "Offikraft Cove Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=107",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-13",
+      "name": "Offikraft Coral Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=101",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-14",
+      "name": "Offikraft Jade Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/offikraft-jade-gift-set",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-15",
+      "name": "Offikarft Joining Kit 05",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=358",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-16",
+      "name": "Offikarft Joining Kit 04",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=356",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-17",
+      "name": "Offikarft Joining Kit 03",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=355",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-18",
+      "name": "Offikarft Joining Kit 02",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=354",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-19",
+      "name": "Offikarft Joining Kit 01",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=353",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-20",
+      "name": "Offikraft Emerald 4.0 Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=352",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-21",
+      "name": "Offikraft Emerald 3.0 Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=351",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-22",
+      "name": "Offikraft Emerald 2.0 Gift Set Eco Friendly Notebook with Pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=350",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-23",
+      "name": "Offikraft Joy Box 4.0 Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=369",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-24",
+      "name": "Offikraft Joy Pro Box",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/offikraft-joy-pro-box",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-25",
+      "name": "Offikraft Ruby Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=122",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-27",
+      "name": "Offikraft Premium Travel Kit",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=267",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-29",
+      "name": "Offikraft Emerald Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=120",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-30",
+      "name": "Offikraft Maple Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=167",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "comboSets-32",
+      "name": "Offikraft Oscar Gift Set",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=367",
       "error": "no JSON-LD offers.price found"
     },
     {
@@ -1354,25 +1526,172 @@
       "error": "no JSON-LD offers.price found"
     },
     {
+      "id": "stationary-7",
+      "name": "Offikraft Mars Metal Pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=212",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-12",
+      "name": "Offikraft Vega pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=333",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-13",
+      "name": "Offikraft Ignis pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=331",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-14",
+      "name": "Offikraft Aurum Metal Pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=319",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-15",
+      "name": "Offikraft Glowrite Bamboo pen with LED Light",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=330",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-16",
+      "name": "Offikraft Glide Roller Pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=342",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-17",
+      "name": "Offikraft Viro Bamboo Metal pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=329",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-19",
+      "name": "Offikraft Play Metal Pen with Wooden Spinner",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=341",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-20",
+      "name": "Offikraft Point Metal Pen with Stylus Sleek",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=160",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-21",
+      "name": "Offikraft Cling Magnetic Matt Finish Pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=161",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-22",
+      "name": "Offikraft Sleeko Pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/Pens/offikraft-sleeko-pen",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-23",
+      "name": "Offikraft Stylo Metal Pen",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/offikraft-stylo-pen",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-24",
+      "name": "Offikraft Softy Notebook",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=219",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
       "id": "stationary-25",
       "name": "Offikraft Writo Notebook",
       "domain": "m.indiamart.com",
       "sourceUrl": "https://m.indiamart.com/company/91614543",
-      "error": "unparseable price '₹ 699/Piece'"
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "stationary-27",
+      "name": "Offikraft Grand Notebook",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=186",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-28",
+      "name": "Offikarft Opus Diary",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=359",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-29",
+      "name": "Offikraft Writo 2.0 Notebook with Pen Loop",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=306",
+      "error": "no JSON-LD offers.price found"
     },
     {
       "id": "stationary-30",
       "name": "Offikraft Lining Notebook",
       "domain": "m.indiamart.com",
       "sourceUrl": "https://m.indiamart.com/company/91614543",
-      "error": "unparseable price '₹ 699/Piece'"
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "stationary-33",
+      "name": "Offikraft Focus Notebook",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=292",
+      "error": "no JSON-LD offers.price found"
     },
     {
       "id": "stationary-34",
       "name": "Offikraft Grace Notebook",
       "domain": "m.indiamart.com",
       "sourceUrl": "https://m.indiamart.com/company/91614543",
-      "error": "unparseable price '₹ 699/Piece'"
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "stationary-35",
+      "name": "Offikraft Eco Cane Notebook",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=318",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-42",
+      "name": "Offikraft Lark Notebook",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=159",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-43",
+      "name": "Offikraft Treo Notebook with Wooden Hardcover",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=149",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "stationary-44",
+      "name": "Offikraft Dusky Notebook",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=204",
+      "error": "no JSON-LD offers.price found"
     },
     {
       "id": "healthPersonalCare-4",
@@ -1473,6 +1792,20 @@
       "error": "no JSON-LD offers.price found"
     },
     {
+      "id": "apparel-66",
+      "name": "Puma Training Cap",
+      "domain": "www.indiamart.com",
+      "sourceUrl": "https://www.indiamart.com/proddetail/puma-training-cap-2853519597555.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "apparel-72",
+      "name": "Scott Formal Shirts",
+      "domain": "www.desidime.com",
+      "sourceUrl": "https://www.desidime.com/deals/scott-international-shirt-for-men-solid-full-sleeves-wrinkle-free-mens-shirts-cotton-formal-shirts-for-men-regular-fit-stylish-mens-shirt-plain-shirt-for-man",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "id": "apparel-80",
       "name": "Scott-Denim Shirt",
       "domain": "www.gopaisa.com",
@@ -1515,6 +1848,83 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "id": "drinkware-149",
+      "name": "Puma Sipper",
+      "domain": "in.puma.com",
+      "sourceUrl": "https://in.puma.com/in/en/shop/sipper-bottles",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-171",
+      "name": "Offikraft Sporty Stainless-Steel Bottle",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/Drinkware/Bottles/offikraft-sporty-bottle",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-172",
+      "name": "Offikraft Sensor Steel Bottle",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=214",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-173",
+      "name": "Offikraft Brew Mug 2.0",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=254",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-175",
+      "name": "Offikraft Brew Insulated Mug",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=157",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-178",
+      "name": "Offikraft Clark Bottle",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=360",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-181",
+      "name": "Offikraft Stainless Steel Sip",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=247",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-184",
+      "name": "Offikraft Eco Cork",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=241",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-185",
+      "name": "Offikraft Aqua Bottle",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=181",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-186",
+      "name": "Offikraft Blaze 2.0 Vaccum Mug",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=321",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "drinkware-189",
+      "name": "Offikraft Micro Steel Mug",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/mugs-coffee-steel",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
       "id": "bagsLuggageTravel-25",
       "name": "Decathlon Travel Bum Bag 2L",
       "domain": "www.decathlon.ie",
@@ -1522,11 +1932,32 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "id": "bagsLuggageTravel-27",
+      "name": "Decathlon Ultra Light Foldable Washbag",
+      "domain": "www.decathlon.in",
+      "sourceUrl": "https://www.decathlon.in/p/8595305/trekking-foldable-toiletry-bag-ultra-light",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-58",
+      "name": "Samsonite Toiis C Rolling Tote Bag",
+      "domain": "www.samsonite.in",
+      "sourceUrl": "https://www.samsonite.in/samsonite-red/toiis-c/rolling-tote/ss-147683-0540.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "id": "bagsLuggageTravel-61",
       "name": "Samsonite Tech ICT Rolling Tote Bag",
       "domain": "www.nykaaman.com",
       "sourceUrl": "https://www.nykaaman.com/samsonite-office-laptop-trolley-bag-tech-ict-20-cm-laptop-rolling-small-suitcase/p/13014820",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "bagsLuggageTravel-69",
+      "name": "Samsonite Octolite Neo Cabin Size Trolley Bag",
+      "domain": "www.samsonite.in",
+      "sourceUrl": "https://www.samsonite.in/octolite-neo/spinner-55-20-exp-in/ss-159798-1388.html",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "bagsLuggageTravel-136",
@@ -1543,10 +1974,10 @@
       "error": "no JSON-LD offers.price found"
     },
     {
-      "id": "bagsLuggageTravel-138",
-      "name": "HRX Force Cabin Luggage Bag",
+      "id": "bagsLuggageTravel-140",
+      "name": "HRX Parabola Cabin Luggage Bag",
       "domain": "www.myntra.com",
-      "sourceUrl": "https://www.myntra.com/trolley-bag/hrx/hrx-force-textured-hard-sided-cabin-trolley-suitcase--44-l/46279538/buy",
+      "sourceUrl": "https://www.myntra.com/trolley-bag/hrx/hrx-parabola-textured-hard-sided-360-degree-water-resistant-cabin-trolley-bag-49l/46279585/buy",
       "error": "no JSON-LD offers.price found"
     },
     {
@@ -1564,10 +1995,150 @@
       "error": "no JSON-LD offers.price found"
     },
     {
+      "id": "bagsLuggageTravel-145",
+      "name": "Snitch Rubik Laptop Cabin Bag with Additional Laptop Compartment",
+      "domain": "www.snitch.com",
+      "sourceUrl": "https://www.snitch.com/men-luggage/rubik-laptop-grey-hard-travel-suitcase-copy/9272698929314/buy",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-146",
+      "name": "Snitch Blink Cabin Luggage Bag",
+      "domain": "www.snitch.com",
+      "sourceUrl": "https://www.snitch.com/men-luggage/snitch-blink-silver-hard-travel-suitcase/9273024282786/buy",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-155",
+      "name": "Tommy Hilfiger Grayling Toiletry Case",
+      "domain": "www.nykaa.com",
+      "sourceUrl": "https://www.nykaa.com/tommy-hilfiger-unisex-grayling-polyester-toiletry-travel-pouch-black/p/17405645",
+      "error": "got more than 100 headers"
+    },
+    {
       "id": "bagsLuggageTravel-158",
       "name": "Tommy Hilfiger Wyoming Hard Luggage",
       "domain": "www.myntra.com",
       "sourceUrl": "https://www.myntra.com/trolley-bag/tommyhilfiger/tommy-hilfiger-wyoming-hard-luggage-luggage/29981738/buy",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-159",
+      "name": "Tommy Hilfiger Marshal Hard Luggage",
+      "domain": "www.nykaafashion.com",
+      "sourceUrl": "https://www.nykaafashion.com/tommy-hilfiger-marshall-textured-hard-luggage-cabin/p/8428329",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "bagsLuggageTravel-161",
+      "name": "Tommy Hilfiger Lingon Duffle Bag",
+      "domain": "www.nykaa.com",
+      "sourceUrl": "https://www.nykaa.com/tommy-hilfiger-unisex-lingon-polyester-navy-blue-duffle-bag-with-detachable-strap/p/24483757",
+      "error": "got more than 100 headers"
+    },
+    {
+      "id": "bagsLuggageTravel-162",
+      "name": "Tommy Hilfiger Freeman Duffle Bag",
+      "domain": "www.nykaafashion.com",
+      "sourceUrl": "https://www.nykaafashion.com/tommy-hilfiger-unisex-freeman-duffle-bag-navy/p/15966316",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "bagsLuggageTravel-194",
+      "name": "Offikarft Neem Jute Bag",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=349",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-195",
+      "name": "Offikraft Nomad Multi utility",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=363",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-196",
+      "name": "Offikraft Chestnut Jute Bag",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=348",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-201",
+      "name": "Offikraft Omega Bagpack",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=290",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-202",
+      "name": "Offikraft Rumble Duffle Bag",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=233",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-203",
+      "name": "Offikraft Matrix Bagpack",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=325",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-204",
+      "name": "Offikraft Fury Duffle Bag",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=337",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-209",
+      "name": "Offikraft Nik Laptop Sleeve",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=208",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-210",
+      "name": "Offikraft Felt Bag Small",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=205",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-211",
+      "name": "Offikraft Felt Bag Big",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=188",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-212",
+      "name": "Offikraft Atlas Bagpack",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=147",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-213",
+      "name": "Offikraft Wander Passport Holder",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=99",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-214",
+      "name": "Offikraft Voyage Passport Holder",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=97",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-215",
+      "name": "Offikraft Case Card Holder",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=90",
       "error": "no JSON-LD offers.price found"
     },
     {
@@ -1578,6 +2149,41 @@
       "error": "no JSON-LD offers.price found"
     },
     {
+      "id": "bagsLuggageTravel-235",
+      "name": "Offikraft Cardy - Card Holder",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=89",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-241",
+      "name": "Goblin Matrix Pro Office Bag",
+      "domain": "www.goblinindia.com",
+      "sourceUrl": "https://www.goblinindia.com/product-page/office-bag-matrix-pro",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "bagsLuggageTravel-243",
+      "name": "Goblin Terra Office Bag",
+      "domain": "www.goblinindia.com",
+      "sourceUrl": "https://www.goblinindia.com/product-page/terra-office-bag-brown",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "bagsLuggageTravel-254",
+      "name": "Goblin Double Decker Trolley Bag",
+      "domain": "www.goblinindia.com",
+      "sourceUrl": "https://www.goblinindia.com/product-page/double-decker",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "bagsLuggageTravel-255",
+      "name": "Tommy Hilfiger Joshua Backpack",
+      "domain": "www.nykaafashion.com",
+      "sourceUrl": "https://www.nykaafashion.com/tommy-hilfiger-black-joshua-laptop-backpack/p/1527879",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "id": "bagsLuggageTravel-282",
       "name": "Tommy Hilfiger Wickford Toiletry Case",
       "domain": "www.nykaa.com",
@@ -1585,11 +2191,39 @@
       "error": "got more than 100 headers"
     },
     {
+      "id": "bagsLuggageTravel-288",
+      "name": "Tommy Hilfiger Mikhail Business Case",
+      "domain": "www.nykaafashion.com",
+      "sourceUrl": "https://www.nykaafashion.com/tommy-hilfiger-mikhail-unisex-business-case-black/p/15256529",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "bagsLuggageTravel-289",
+      "name": "Tommy Hilfiger Greenbelt Waist Pouch",
+      "domain": "www.nykaafashion.com",
+      "sourceUrl": "https://www.nykaafashion.com/tommy-hilfiger-greenbelt-waist-pouch-olive-black/p/19645449",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "id": "bagsLuggageTravel-290",
       "name": "Tommy Hilfiger Hobart Business Case",
       "domain": "www.tatacliq.com",
       "sourceUrl": "https://www.tatacliq.com/tommy-hilfiger-hobart-black-polyester-laptop-messenger-bag/p-mp000000025245264",
       "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "bagsLuggageTravel-291",
+      "name": "Tommy Hilfiger Grenada Laptop Sleeve",
+      "domain": "www.nykaa.com",
+      "sourceUrl": "https://www.nykaa.com/tommy-hilfiger-unisex-grenada-polyester-14-inch-laptop-business-case-black/p/17405635",
+      "error": "got more than 100 headers"
+    },
+    {
+      "id": "bagsLuggageTravel-293",
+      "name": "Tommy Hilfiger Grayling Toiletry Case",
+      "domain": "www.nykaa.com",
+      "sourceUrl": "https://www.nykaa.com/tommy-hilfiger-unisex-grayling-polyester-toiletry-travel-pouch-black/p/17405645",
+      "error": "got more than 100 headers"
     },
     {
       "id": "electronics-19",
@@ -1638,7 +2272,7 @@
       "name": "RICO Solar Lantern (Model-SEL1006)",
       "domain": "flipkart.com",
       "sourceUrl": "https://flipkart.com/rico-sel-1006-6-hrs-lantern-emergency-light/p/itmf6zkhpz2zjgzj",
-      "error": "The read operation timed out"
+      "error": "no JSON-LD offers.price found"
     },
     {
       "id": "electronics-214",
@@ -1673,6 +2307,27 @@
       "name": "Wayona Mag Pro Trio 3 in 1 Wireless Charger With Auto Rotation",
       "domain": "wayona.in",
       "sourceUrl": "https://wayona.in/product/wayona-qi2-super-fast-touch-rotating-3-in-1-magnetic-wireless-charger-compatible-with-magsafe-iphone-17-16-15-pro-max-iwatch-ultra-series-10-9-airpods-smart-touch-control-rotation-travel-frien/",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "electronics-378",
+      "name": "Offikraft Desky Mobile Stand 2.0",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=326",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "electronics-379",
+      "name": "Offikraft Mag Fix Phone Holder",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=335",
+      "error": "no JSON-LD offers.price found"
+    },
+    {
+      "id": "electronics-380",
+      "name": "Offikraft Desk Pro Wireless Charger with Phone & Stationary Stand",
+      "domain": "offikraft.in",
+      "sourceUrl": "https://offikraft.in/index.php?route=product/product&product_id=320",
       "error": "no JSON-LD offers.price found"
     },
     {
@@ -1904,7 +2559,161 @@
       "name": "Franke Faber Air fryer OTG, FAO 25L 15F BK, Qish",
       "domain": "www.gascare.in",
       "sourceUrl": "https://www.gascare.in/reviews/air-fryer-reviews/faber-air-fryer-oven-25l-fao-15f-bk-review/",
-      "error": "no JSON-LD offers.price found"
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "healthPersonalCare-82",
+      "name": "BT4441 Beard Trimmer MII",
+      "domain": "havells.com",
+      "sourceUrl": "https://havells.com/home-appliances/personal-grooming/bt4441-beard-trimmer-mii-ghpttacsbk00.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "kitchenAppliances-611",
+      "name": "Prolife Neo Air Fryer",
+      "domain": "havells.com",
+      "sourceUrl": "https://havells.com/home-appliances/appliances/prolife-neo-air-fryer-ghcafsck150.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "kitchenAppliances-617",
+      "name": "Prestige Delight 750 W Mixer Grinder, 3 Stainless Steel Jars (1500 ml, 1000 ml, 300 ml) (Charcoal Grey)",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-delight-750-w-mixer-grinder-3-stainless-steel-jars-1500-ml-1000-ml-300-ml-charcoal-grey.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-618",
+      "name": "Prestige Nakshatra Plus 750 Watts Mixer Grinder, with Accessories, Stainless Steel Jars 3 Unit",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-nakshatra-plus-750-w-mixer-grinder-3-jars-black-and-orange.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-619",
+      "name": "Prestige 350 Watts Express PEX 3.0 Mixer Grinder with 2 Jars | Compact Design | Multipurpose Jars | Overload Protection | Extra Lids",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-express-pex-3-0-compact-design-mixer-grinder-with-multipurpose-jars-350-w-silver.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-620",
+      "name": "Prestige PKCT 1.5 Litre Electric Kettle with Designer Cool Touch Exterior | Stainless Steel Inner Body | Dry Heat Protection | White",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-electric-kettle-pkct-1-5-white-1-5-l-with-concealed-element.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-621",
+      "name": "Prestige Digi Kettle 2.0 Litre with 4 Preset Modes | Live Temperature Display | Elegant Cool Touch Design | Auto-Cut Off and Dry Heat Protection | 360 Degree Swivel Base",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-digi-kettle-2-0-litre-with-4-preset-modes-live-temperature-display-elegant-cool-touch-design-auto-cut-off-and-dry-heat-protection-360-degree-swivel-base.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-622",
+      "name": "Prestige Atlas 1.8 Electric Kettle (1.8 L, Blue, Silver)",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-atlas-1-8-electric-kettle-1-8-l-blue-silver.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-623",
+      "name": "Prestige Magic Steam Iron PSI 10",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-magic-steam-iron-psi-10.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-624",
+      "name": "Prestige PDI 06 Dry Iron 1000 W with Greblon Coated Sole Plate (Silver)",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-pdi-06-dry-iron-1000-w-with-greblon-coated-sole-plate-silver.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-625",
+      "name": "Prestige Magic Dry Iron - Spark",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-magic-dry-iron-spark.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-626",
+      "name": "Prestige PGMFB 800 Watt Grill Sandwich Toaster (Non-Stick Grill Plates, Black)",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-sandwich-toasters-with-fixed-grill-plate-pgmfb.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-627",
+      "name": "Prestige Popup Toaster - PPTPKY",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-popup-toaster-pptpky.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-628",
+      "name": "Prestige Waffle Maker PWM 01",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-waffle-maker-pwm-01.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-629",
+      "name": "Prestige PIC 20 NEO Induction Cooktop 1600W (Indian Menu Options, Automatic Voltage Regulator, Timer)",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-induction-cook-top-pic-20-neo.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-630",
+      "name": "Prestige PIC 6.1 V3 2200 Watts Induction Cooktop (Indian Menu Options, Dual Heat Sensor)",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-pic-6-1-v3-2200-watts-indian-menu-options-induction-cooktop.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-631",
+      "name": "Prestige Select Plus Omni Tawa 25 cm + Fry Pan 20 cm (2 Pc Cookware Combo)",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-select-plus-omni-tawa-25-cm-fry-pan-20-cm.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-632",
+      "name": "Prestige Triply Splendid 4 Pc Cookware Set (Fry Pan 22cm, Kadai 22cm, Saucepan 14cm, SS Lid 24cm)",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-triply-splendid-byk-4-piece-cookware-set-fry-pan-22cm-sauce-pan-14cm-kadai-22cm-stainless-steel-lid-induction-gas-compatible.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-633",
+      "name": "Prestige Popular Svachh Hard Anodised Pressure Cooker 2.0 L",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-popular-svachh-hard-anodised-pressure-cooker-2-0-l.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-634",
+      "name": "Prestige Svachh Tri-Ply Handi Pressure Cooker 3 Litre",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-svachh-tri-ply-handi-pressure-cooker-3-litre.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-635",
+      "name": "Prestige Flip-On Tri-Ply Stainless Steel Pressure Cooker 2 L (180M with Glass Lid)",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-flip-on-tri-ply-stainless-steel-pressure-cooker-2-l-180m-with-glass-lid.html",
+      "error": "HTTP Error 405: Not allowed"
+    },
+    {
+      "id": "kitchenAppliances-636",
+      "name": "Prestige Electric Rice Cooker",
+      "domain": "shop.ttkprestige.com",
+      "sourceUrl": "https://shop.ttkprestige.com/prestige-electric-rice-cooker.html",
+      "error": "HTTP Error 405: Not allowed"
     },
     {
       "id": "electronics-817",

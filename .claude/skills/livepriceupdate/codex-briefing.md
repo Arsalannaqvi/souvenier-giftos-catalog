@@ -61,6 +61,31 @@ finish in this session's window. `in.puma.com` (4 items) still needs its
 `priceSpecification`/`StrikethroughPrice` shape added to
 `DOMAIN_MRP_PATTERNS` (confirmed 2026-12-19, not yet scripted).
 
+**Tier B background run finished after the above was written** — folded
+in before this branch's push. 425 candidates: 107 unchanged, 13 auto-
+applied (small deltas, already-known-good domains — flipkart.com/
+myntra.com's 10% marketplace markup included, nothing new to verify by
+hand), 94 flagged (real deltas on already-verified domains: decathlon.in
+x28, wayona.in x16, havells.com x14, luxury.tatacliq.com x9, powerpl.us
+x5, in.puma.com x4, skullcandy.in x4, samsonite.in x3, + a handful of
+singles — **not triaged this session**, left as the single biggest
+ready-to-go chunk for next time since the extraction itself is already
+trustworthy, just needs the same per-item "real move vs bad read" human
+call used every other week), 211 unreachable.
+
+**New finding in the unreachable bucket**: `offikraft.in` jumped to 76
+unreachable (previously a confirmed-working, hand-verified microdata
+domain) — checked by hand, it's NOT a structural change or dead product:
+a plain `urllib` fetch now gets a Cloudflare-style "One moment, please…"
+JS challenge/interstitial page instead of the real product page. Same
+"plain fetch vs browser-rendered fetch disagree" pattern already known
+for nykaa.com/nykaafashion.com — would need Apify's browser fetch to get
+through, which is the same 🟡/🔴 cost-profile decision already flagged
+for nykaa and not made yet. Not escalated to Apify this session (owner
+cost call, per policy) — flagging so a future session doesn't mistake
+this for a one-off network blip or assume offikraft.in still works
+server-side the way SKILL.md's existing notes describe.
+
 **11 Notty Nuts items resolved** (edible-58/60/61/63/64/65/66/67/68/69/79)
 — these get flagged every run as Tier A `multiVariant` ambiguity because
 nottynuts.in has no MRP/compare_at_price concept at all and several real
