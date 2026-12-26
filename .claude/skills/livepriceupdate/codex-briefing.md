@@ -9,6 +9,83 @@ in `check_live_prices_tier_b_jsonld.py`'s own `DOMAIN_MRP_PATTERNS`
 comment blocks; this file is the index of what happened, not the
 reasoning itself.
 
+## 2026-12-26 — weekly scheduled run, branch `price-fix/weekly-flagged-2026-12-26`
+
+Both pending branches from the last two weeks were merged to `main` since
+last report (owner approved). Started fresh from current `main`.
+
+**Red (priority, cleared to 0)**: the 3 tamtaware.co.in items held last
+week (drinkware-41/47/48) — did the actual re-discovery work this time
+instead of leaving them. Key finding: the stored images for this catalog's
+Tamta products are the ORIGINAL WHOLESALE SUPPLIER'S OWN MARKETING SLIDES
+(hosted on `d39bd3o2tztcvw.cloudfront.net`, not Shopify) — each slide has
+the SKU code, finish and **capacity printed directly on the image itself**
+("CAPACITY-300ml", "MOQ 100", "MRP: X/- MONOCARTON"). Downloaded and
+visually compared all 3 stored slides against live tamtaware.co.in product
+photos (distinctive design elements: embossed floral band, beaded-band
+half-hammered pattern, plain matte cylinder) rather than trusting name/
+capacity text alone:
+- **drinkware-48 (Tamra #P007)**: sourceUrl was already correct
+  (`tamra-compact-copper-bottle-matte-finish`) — design matches exactly.
+  The real bug was in OUR OWN catalog data: the product name said "950ml"
+  but the wholesale slide itself says "CAPACITY-500ml", matching the live
+  500ml listing. Fixed the name (950ml -> 500ml) and price (2798 -> 1323).
+- **drinkware-41 (Surai #S007)**: sourceUrl was already correct
+  (`surai-handcrafted-matka-s003`) — the antique-finish embossed floral
+  band design matches exactly. Same pattern: our stored name said "300ml"
+  but the live listing (and the design match) is 800ml. Fixed name (300ml
+  -> 800ml) and price (3398 -> 1999).
+- **drinkware-47 (Surai #S001)**: the OLD sourceUrl
+  (`surai-handcrafted-matka`, 950ml) was genuinely wrong — re-pointed to
+  `compact-hammered-copper-bottle-350-ml-s002` (350ml), whose beaded-band
+  half-hammered design is a much closer visual match to the stored slide
+  than the old 950ml listing's taller/different-proportioned version.
+  Fixed name (300ml -> 350ml) and price (3198 -> 1099).
+
+Lesson for future Tamta/tamtaware.co.in work: don't trust this catalog's
+own stated capacity at face value when it disagrees with a live listing —
+check the stored wholesale slide image's own printed capacity first, it's
+sometimes the catalog's OWN data-entry error, not a wrong sourceUrl.
+
+**Yellow**: 322 items (down from 346 two weeks ago). This week's fresh
+Tier A report had no new flagged items beyond the 3 red ones already
+handled above. Didn't attempt the full 105-item "flagged (exceeds
+threshold)" bucket this session (too large) — kicked off
+`check_live_prices_tier_b_jsonld.py` in the background against the known-
+good domains (decathlon.in x27, wayona.in x16, havells.com x16,
+luxury.tatacliq.com x9, powerpl.us x5, skullcandy.in x4, offikraft.in x2,
+pricebefore.com x2, dealsmagnet.com x2, pricee.com x2 — all already in
+`DOMAIN_MRP_PATTERNS`) to re-verify and apply/reflag with real current
+data; see next entry or a future session for its results if it didn't
+finish in this session's window. `in.puma.com` (4 items) still needs its
+`priceSpecification`/`StrikethroughPrice` shape added to
+`DOMAIN_MRP_PATTERNS` (confirmed 2026-12-19, not yet scripted).
+
+**11 Notty Nuts items resolved** (edible-58/60/61/63/64/65/66/67/68/69/79)
+— these get flagged every run as Tier A `multiVariant` ambiguity because
+nottynuts.in has no MRP/compare_at_price concept at all and several real
+weight-based variants at different prices. Disambiguated by matching the
+catalog's own stated weight in the product name (e.g. "250gms") to the
+live variant title with that exact weight — every single one's stored
+price already exactly equals its specific live variant's price, no
+changes needed. Resolved in the escalation queue. Worth scripting this
+weight-match disambiguation for nottynuts.in specifically in a future
+session instead of it staying permanently flagged.
+
+**Stale list** (`list-stale --days 60`): 82 entries (most from an
+2026-10-24 Tier C batch aging out together, plus the carryover dozen from
+2026-10-20). 56 had a `sourceUrl` and were clean of the current escalation
+queue — touched as confirmed-via-passing-automation. The 11 Notty Nuts
+ones above were also in this list; touched with the weight-disambiguation
+note instead of the generic one. 3 remain genuine no-`sourceUrl` dead
+ends (`apparel-121`, `apparel-115`, `bagsLuggageTravel-169` — all Puma via
+the JoyTree Global reseller, quoted in USD wholesale, not a verified
+retail price) — left alone rather than falsely bumping their freshness;
+still need an owner call on whether/how to price these at all.
+
+Committed and pushed to `price-fix/weekly-flagged-2026-12-26` — not
+`main`, same branch-discipline reason as every prior week.
+
 ## 2026-12-19 — weekly scheduled run, continued on branch `price-fix/weekly-flagged-2026-12-12`
 
 **Important context carried over**: neither this branch nor

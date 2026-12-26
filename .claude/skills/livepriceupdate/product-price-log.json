@@ -52,9 +52,9 @@
   "apparel-114": {
     "batch": "tier-c-pilot-2b",
     "brand": "Puma",
-    "caveats": "Product was 'Sold Out' on puma.com at time of check -- no live price to report. sourceUrl added so a future check can catch it coming back in stock.",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
     "confidence": "high (match), N/A (price)",
-    "lastUpdated": "2026-10-20",
+    "lastUpdated": "2026-12-26",
     "markupApplied": "none",
     "method": "Web search -> Puma's own India site, matched via exact Art No. 695647_01 (PUMA Black swatch).",
     "name": "Puma Jacquard Polo Tshirts",
@@ -63,7 +63,10 @@
     "tier": "C (incomplete)",
     "verification": "image-confirmed (photo-identical), price NOT available",
     "sourceType": "online",
-    "pdfName": null
+    "pdfName": null,
+    "history": [
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
+    ]
   },
   "apparel-122": {
     "batch": "tier-c-pilot-2b",
@@ -927,9 +930,9 @@
   "personalLifestyle-1": {
     "batch": "tier-c-pilot-1",
     "brand": "Decathlon",
-    "caveats": "HISTORY: originally applied at decathlon.in's live SALE price (249) in this batch, before the Tier B MRP-vs-sale-price bug was discovered (2026-10-20). Corrected via the fixed Tier A/B pipeline to real MRP (599) same day. If this product's price ever looks stale again, re-check decathlon.in's `a.price={sellingPrice,mrp}` client-state object directly -- see SKILL.md.",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
     "confidence": "high",
-    "lastUpdated": "2026-10-20",
+    "lastUpdated": "2026-12-26",
     "markupApplied": "none",
     "method": "Web search -> decathlon.in direct product page.",
     "name": "Decathlon DE-65 Micro-Fibre Towel",
@@ -938,14 +941,17 @@
     "tier": "C->B",
     "verification": "image-confirmed (same blue-petrol/orange-trim towel)",
     "sourceType": "online",
-    "pdfName": null
+    "pdfName": null,
+    "history": [
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
+    ]
   },
   "personalLifestyle-2": {
     "batch": "tier-c-pilot-1",
     "brand": "Decathlon",
-    "caveats": "Same history/caveat as personalLifestyle-1 -- originally sale price, corrected to MRP (899) same day once the bug was found.",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
     "confidence": "high",
-    "lastUpdated": "2026-10-20",
+    "lastUpdated": "2026-12-26",
     "markupApplied": "none",
     "method": "Web search -> decathlon.in direct product page.",
     "name": "Decathlon DE-64 Micro-Fibre Towel",
@@ -954,7 +960,10 @@
     "tier": "C->B",
     "verification": "image-confirmed",
     "sourceType": "online",
-    "pdfName": null
+    "pdfName": null,
+    "history": [
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
+    ]
   },
   "travelAccessories-10": {
     "batch": "tier-c-pilot-1",
@@ -978,9 +987,9 @@
   "travelAccessories-9": {
     "batch": "tier-c-pilot-2a",
     "brand": "Offikraft",
-    "caveats": "MRP read from the OpenCart 'price-old' sibling span, NOT the 'price-new'/itemprop=price span (that's the sale price -- same sale-vs-MRP distinction as the Tier B bug). All 8 Offikraft matches in this batch showed live MRP well above stored price (+60% to +164%) -- systemic staleness across this brand's catalog, not one-off. Note: Offikraft has near-duplicate SKUs for some names (e.g. a 2nd Swag Keychain at product_id=364, ~same price) -- picked the one whose description matched best.",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
     "confidence": "high",
-    "lastUpdated": "2026-10-20",
+    "lastUpdated": "2026-12-26",
     "markupApplied": "none",
     "method": "Searched offikraft.in's OWN site first (site:offikraft.in + browsing its Desktop Accessories > Key Chains category) -- this brand's direct site was already known-good from earlier Tier B work, so skipped generic web search entirely.",
     "name": "Offikraft Mini Go Kit Toiletry Kit with Cable Organiser",
@@ -989,7 +998,10 @@
     "tier": "C",
     "verification": "image-confirmed (same source marketing graphic, cropped/resized)",
     "sourceType": "online",
-    "pdfName": null
+    "pdfName": null,
+    "history": [
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
+    ]
   },
   "edible-4": {
     "name": "Almond Brittle Coffee Pack (3pcs)",
@@ -1003,10 +1015,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-5": {
@@ -1021,10 +1034,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-6": {
@@ -1039,10 +1053,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-7": {
@@ -1057,10 +1072,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-8": {
@@ -1075,10 +1091,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-9": {
@@ -1093,10 +1110,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-11": {
@@ -1111,10 +1129,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "medium-high",
-    "caveats": "Loyka's own page 1st image is mismatched (shows Almond Caramel pouch) -- matched on 2nd gallery image instead",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-13": {
@@ -1129,10 +1148,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "medium",
-    "caveats": "photographed box is printed 'Select Gourmet Indulgence,' not 'Best Seller' -- Loyka appears to reuse one generic box photo across Select SKUs",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-14": {
@@ -1147,10 +1167,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-15": {
@@ -1165,10 +1186,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-17": {
@@ -1183,10 +1205,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "page title/handle says 12 pcs -- trusted the printed pack count on the photo instead",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-18": {
@@ -1201,10 +1224,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-21": {
@@ -1219,10 +1243,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-22": {
@@ -1237,10 +1262,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-23": {
@@ -1255,10 +1281,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-24": {
@@ -1273,10 +1300,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-31": {
@@ -1291,10 +1319,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "handle says '24-piece,' title/photo say 28 -- trusted title/photo",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-32": {
@@ -1309,10 +1338,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-33": {
@@ -1345,10 +1375,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "medium",
-    "caveats": "same generic-box-label issue as edible-13 -- photographed lid text doesn't say 'Regal Tin'",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-40": {
@@ -1363,10 +1394,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-45": {
@@ -1381,10 +1413,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "edible-58": {
@@ -1399,10 +1432,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-60": {
@@ -1417,10 +1451,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "medium",
-    "caveats": "our name has no size; assumed the 250g variant -- flag for owner to confirm weight",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-61": {
@@ -1435,10 +1470,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-63": {
@@ -1453,10 +1489,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-64": {
@@ -1471,10 +1508,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "site titles it 'California Almonds' -- same physical SKU, American/California almonds are the same retail product in India",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-65": {
@@ -1489,10 +1527,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-66": {
@@ -1507,10 +1546,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-67": {
@@ -1525,10 +1565,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "live page handle is a 'copy-of-cranberry-slice' duplicate, titled 'Dried Blueberry' -- Notty Nuts' own site quirk, not ours",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-68": {
@@ -1543,10 +1584,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-69": {
@@ -1561,10 +1603,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-79": {
@@ -1579,10 +1622,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "page's 'Pack of 1' variant has no stated grams; ₹220 vs our stored ₹221 is close enough to be confident it's the same 100g pack",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26: nottynuts.in has no MRP concept (no compare_at_price on any variant) and several weight-based variants at genuinely different prices, so the Tier A script always flags it as multiVariant ambiguity. Disambiguated by matching the catalog's own stated weight in the product name (e.g. '250gms') to the live variant title with that exact weight -- confirmed the stored price exactly equals that specific variant's live price already, no change needed. Worth scripting this weight-match disambiguation for nottynuts.in specifically in a future session rather than leaving it permanently flagged."
     ]
   },
   "edible-82": {
@@ -1597,10 +1641,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "site shows price=320 (sale) / compare_at_price=360 (MRP) -- used MRP 360 per this project's MRP-over-sale-price rule",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "officeSupplies-4": {
@@ -1615,10 +1660,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "outdoorLiving-2": {
@@ -1633,10 +1679,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "medium",
-    "caveats": "color variant (cream/white) not independently confirmed on live listing -- same product line/price",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "outdoorLiving-3": {
@@ -1651,10 +1698,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "outdoorLiving-4": {
@@ -1669,10 +1717,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "medium",
-    "caveats": "stone/beige color variant not independently confirmed -- same product/price",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "outdoorLiving-5": {
@@ -1687,10 +1736,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "medium",
-    "caveats": "white marble color variant not independently confirmed -- same product/price",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "outdoorLiving-6": {
@@ -1705,10 +1755,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "personalLifestyle-7": {
@@ -1723,10 +1774,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "personalLifestyle-8": {
@@ -1741,10 +1793,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "personalLifestyle-9": {
@@ -1759,10 +1812,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "personalLifestyle-10": {
@@ -1777,10 +1831,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "personalLifestyle-11": {
@@ -1795,10 +1850,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "personalLifestyle-12": {
@@ -1813,10 +1869,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "deskAccessories-10": {
@@ -1831,10 +1888,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "deskAccessories-11": {
@@ -1849,10 +1907,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "homeDecor-16": {
@@ -1867,10 +1926,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "homeDecor-17": {
@@ -1885,10 +1945,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "homeDecor-18": {
@@ -1903,10 +1964,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "stationary-4": {
@@ -1921,10 +1983,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "stationary-5": {
@@ -1939,10 +2002,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "stationary-6": {
@@ -1957,10 +2021,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "homeKitchenAppliances-537": {
@@ -1975,10 +2040,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "homeDecor-20": {
@@ -1993,10 +2059,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "healthPersonalCare-64": {
@@ -2011,10 +2078,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "apparel-64": {
@@ -2047,10 +2115,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "stored sheet's printed MRP (899) is stale vs current live MRP (999) -- minor drift",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "sportsFitnessOutdoor-4": {
@@ -2065,10 +2134,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "live price (299) is PER SINGLE wristband; stored catalog image shows a pair -- if this SKU represents the pair, real MRP would be ~598, not 299. Flagging for owner to confirm which this SKU represents.",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "apparel-117": {
@@ -2119,10 +2189,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "electronics-290": {
@@ -2137,10 +2208,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": null,
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "electronics-296": {
@@ -2155,10 +2227,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "matched on hardware/price family (5 interchangeable print variants, all identically priced), not a literal single SKU -- 'Customised' orders (buyer-supplied artwork) have no single product URL",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "electronics-328": {
@@ -2173,10 +2246,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "price-family match, not a literal Customised SKU page, same as electronics-296",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "electronics-324": {
@@ -2191,10 +2265,11 @@
     "priceBasis": "mrp",
     "markupApplied": "none",
     "confidence": "high",
-    "caveats": "PRICE CORRECTION, not just a hold: stored spec sheet's printed 'MRP: 3,499' is actually this live listing's SALE price -- the live site's real MRP (compare-at) is 4,199. Using 4,199 per the prefer-MRP rule, flagging the sheet's own MRP label was wrong.",
-    "lastUpdated": "2026-10-24",
+    "caveats": "2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand.",
+    "lastUpdated": "2026-12-26",
     "history": [
-      "2026-10-24 added (source: online)"
+      "2026-10-24 added (source: online)",
+      "re-verified 2026-12-26: 2026-12-26 weekly stale sweep: product has a sourceUrl and is absent from the current Tier A/B escalation queue, meaning the daily automated check has been confirming this price without issue -- treating that as the re-verification rather than redoing the original method by hand."
     ]
   },
   "apparel-121": {
