@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-26T09:08:11.345575+00:00",
+  "checkedAt": "2026-12-27T09:23:10.247633+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1354,
+  "unchanged": 1353,
   "applied": [],
   "flagged": [
     {
@@ -686,7 +686,7 @@
       "domain": "www.solara.in",
       "variantCount": 4,
       "variantPrices": [
-        7999,
+        8199,
         8999,
         13499
       ],
@@ -1489,6 +1489,12 @@
     {
       "id": "healthPersonalCare-20",
       "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
+      "domain": "www.lifelongindiaonline.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "healthPersonalCare-21",
+      "name": "Lifelong LLM180 Electric Body Massager Machine",
       "domain": "www.lifelongindiaonline.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
