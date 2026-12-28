@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-27T09:23:10.247633+00:00",
+  "checkedAt": "2026-12-28T10:18:10.836660+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1353,
+  "unchanged": 1219,
   "applied": [],
   "flagged": [
     {
@@ -769,8 +769,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1399
+        1399,
+        1599
       ],
       "variantCompareAts": [
         8999,
@@ -786,7 +786,7 @@
       "variantCount": 5,
       "variantPrices": [
         3799,
-        3899
+        4299
       ],
       "variantCompareAts": [
         5999,
@@ -801,8 +801,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 3,
       "variantPrices": [
-        6049,
-        6549
+        6549,
+        7049
       ],
       "variantCompareAts": [
         10999,
@@ -852,7 +852,6 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1799,
         2099,
         2399
       ],
@@ -869,9 +868,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1499,
         1599,
-        1699
+        1799
       ],
       "variantCompareAts": [
         6499,
@@ -886,8 +884,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        1399,
-        1599
+        1499,
+        1699
       ],
       "variantCompareAts": [
         5999,
@@ -985,8 +983,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1299,
-        1499
+        1499,
+        1699
       ],
       "variantCompareAts": [
         6999,
@@ -1019,9 +1017,8 @@
       "variantCount": 6,
       "variantPrices": [
         2999,
-        3499,
         3799,
-        3999
+        4299
       ],
       "variantCompareAts": [
         10499,
@@ -1087,8 +1084,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 4,
       "variantPrices": [
-        2999,
-        3299
+        3299,
+        3599
       ],
       "variantCompareAts": [
         8999,
@@ -1120,9 +1117,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 6,
       "variantPrices": [
-        1999,
         2199,
-        2299
+        2499
       ],
       "variantCompareAts": [
         8999,
@@ -1190,8 +1186,8 @@
       "domain": "boat-lifestyle.com",
       "variantCount": 5,
       "variantPrices": [
-        1199,
-        1349
+        1399,
+        1549
       ],
       "variantCompareAts": [
         6999,
@@ -1451,6 +1447,36 @@
   ],
   "unreachable": [
     {
+      "id": "deskAccessories-4",
+      "name": "Portronics Hold Y Magnetic Mobile Stand",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "deskAccessories-5",
+      "name": "Portronics Mobot Clip Desk Mobile Holder Clip",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "deskAccessories-6",
+      "name": "Portronics Mobot III 360*Degree Universal Mobile Holder",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "deskAccessories-8",
+      "name": "Portronics Modesk 101 Wall Hanging Mobile Holder",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "deskAccessories-9",
+      "name": "Portronics Oria Mirror Led Light With Adjustable Foldable Stand",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "id": "kitchenAppliances-3",
       "name": "RICO Mixer Grinder (Model-MG2304)",
       "domain": "www.rico.in",
@@ -1685,10 +1711,784 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "id": "electronics-43",
+      "name": "Portronics Freedom Fold 3 3-in-1 Foldable Wireless Charger",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-44",
+      "name": "Portronics Freedom Fold 15W Foldable wireless Charger",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-45",
+      "name": "Portronics Freedom 5 15W Desktop Wireless Charger",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-46",
+      "name": "Portronics Freedom 4E Wireless Charger with Alarm Clock",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-48",
+      "name": "Portronics Freedom 4A Desktop Wireless Charger with Digital Alarm Clock",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-51",
+      "name": "Portronics Hexacharge 15W 6 in 1Wireless Charger",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-52",
+      "name": "Portronics Bella 15W All in One Wireless Charging Gadget",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-53",
+      "name": "Portronics Modesk Universal Phone Holder",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-54",
+      "name": "Portronics Kinetics 8K 8000mAh Mini Ups Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-56",
+      "name": "Portronics Halley 20K 20000mAh Power Bank With 65W Output,",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-57",
+      "name": "Portronics Chyro 20W 10000 mAh Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-58",
+      "name": "Portronics Power Shutter Air 10K Wireless Magnetic Slim 10000mAh Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-60",
+      "name": "Portronics Power Shutter Home 10000mAH,3Wireless Magnetic Power Bank With Charging Station",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-61",
+      "name": "Portronics Power Shutter 20 K 22.5W Wireless Magnetic Powerbank with in Built Cable",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-62",
+      "name": "Portronics Power Shutter Pro 35W Fast Charging Type C PD Output Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-63",
+      "name": "Portronics Power Shutter 10000mAh Magnetic Wireless Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-64",
+      "name": "Portronics ZapCell 10k 10000mah Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-65",
+      "name": "Portronics Power Pebble 5000mAh Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-66",
+      "name": "Portronics Power plus II 2000mah Mini Ups Uninterrupted Power flow",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-68",
+      "name": "Portronics Luxcell UNO 10 22.5W 10000mAh Power Bank,",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-69",
+      "name": "Portronics Revvo 10000mAH Magnetic wireless Power Bank with in Built Cable",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-71",
+      "name": "Portronics Luxcell Magclick 10K 15W Magnetic 10000mAh Wireless Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-72",
+      "name": "Portronics Luxcell Wireless Mini 10000mAh 22.5W Fast Charging Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-78",
+      "name": "Portronics Luxcell B12 10000mah Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-80",
+      "name": "Portronics Luxcell C 22.5W 10000 mAH Power Bank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-81",
+      "name": "Portronics Luxcell B 22.5W 10000 mAh Power Bank With Dual Output (Type C+USB)",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-82",
+      "name": "Portronics Moji 10 10000mAH magnetic Mini Wireless Powerbank",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-83",
+      "name": "Portronics Ignis 65 20000mAh Power Bank With 65W Output",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-84",
+      "name": "Portronics Aero 65 20000mAh Power Bank With 65W Output",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-85",
+      "name": "Portronics Aqua 65 20000mAh Power Bank With 65W Output",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-87",
+      "name": "Portronics Titan 35 20000mAh Power Bank With 35W Output",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-88",
+      "name": "Portronics Pico 14 Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-89",
+      "name": "Portronics Pico 13 Rechargeable Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-90",
+      "name": "Portronics Beem 550 Smart LED Projector With Adjustable Height & Angle",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-91",
+      "name": "Portronics Beem 540 Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-92",
+      "name": "Portronics Beem 530 Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-93",
+      "name": "Portonics Beem 520 Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-94",
+      "name": "Portronics Beem 510 5300 Lumens Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-95",
+      "name": "Portronics Beem 500 Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-97",
+      "name": "Portronics Beem 480 5100 Lumens Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-98",
+      "name": "Portronics Beem 470 Mini Smart Led Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-99",
+      "name": "Portronics Beem 470 Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-100",
+      "name": "Portronics Beem 460 Smart Android Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-101",
+      "name": "Portronics Beem 450 4000 Lumens Brightness Smart LED Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-102",
+      "name": "Portronics Beem 440 Smart Android Projector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-103",
+      "name": "Portronics Conch Sigma A 3.5mm AUX Earphone with Magnetic Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-104",
+      "name": "Portronics Conch Sigma Type-C Earphone with Magnetic Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-105",
+      "name": "Portronics Conch Tune C Wired Earphone with C type Audio Jack,",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-107",
+      "name": "Potronics Conch Theta C Type C Wired Earphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-108",
+      "name": "Potronics Conch One Type-C Wired Earphone With Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-109",
+      "name": "Potronics Harmonics Twins S18 Smart TWS BT Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-110",
+      "name": "Potronics Harmonics Twins S16 Smart TWS BT Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-111",
+      "name": "Potronics Harmonics Twins S13 Smart TWS BT Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-112",
+      "name": "Portronics Harmonics Twins S3 Smart TWS BT Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-113",
+      "name": "Portronics Harmonics Twins 33 Smart TWS Earpods",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-114",
+      "name": "Portronics Harmonics Twins 32 Smart Wireless Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-115",
+      "name": "Portronics Harmonics Twins 29 Smart TWS Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-116",
+      "name": "Portronics Harmonics Twins 28 Smart TWS BT Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-117",
+      "name": "Portronics Twins One Plus Smart TWS Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-118",
+      "name": "Portronics Twins One Smart TWS Earbuds",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "id": "electronics-119",
       "name": "Portronics Ravn",
       "domain": "www.portronics.com",
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-120",
+      "name": "Portronics Muffs A3 Environmental Noise Cancellation (Enc) Wireless Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-121",
+      "name": "Portronics Muffs M8 Active Noise Cancellation (Anc) Wireless Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-122",
+      "name": "Portronics Muffs M7 Bluetooth Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-123",
+      "name": "Portronics Muffs M6 Bluetooth Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-124",
+      "name": "Portronics Muffs M5 Bluetooth Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-125",
+      "name": "Portronics Muffs M3 Bluetooth Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-126",
+      "name": "Portronics Muffs M2 Wireless Headphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-127",
+      "name": "Portronics Harmonics Z14 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-128",
+      "name": "portronics Harmonics Z13 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-129",
+      "name": "Portronics Harmonics Z12 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-130",
+      "name": "Portronics Harmonics Z11 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-131",
+      "name": "Portronics Harmonics Z10 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-132",
+      "name": "Portronics Harmonics Z9 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-133",
+      "name": "Portronics Harmonics Z7 Wireless Sports Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-134",
+      "name": "Portronics Harmonics Z5 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-135",
+      "name": "Portronics Harmonics Z12 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-136",
+      "name": "Portronics Harmonics Z11 Pro Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-137",
+      "name": "Portronics Harmonics Z11 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-138",
+      "name": "Portronics Harmonics Y5 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-139",
+      "name": "Portronics Harmonics Y4 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-140",
+      "name": "Portronics Harmonics Y3 Wireless Stereo Headset",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-141",
+      "name": "Portronics Harmonics Y2 Wireless Stereo Headset with 70 hours backup",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-142",
+      "name": "Portronics Sound Slick X1 600W Wireless Soundbar with Subwoofer",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-143",
+      "name": "Portronics Sound Slick X 250 W Wireless Soundbar with Subwoofer",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-144",
+      "name": "Portronics Sound Slick IV Car Bluetooth Smart Audio Connector",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-145",
+      "name": "Portronics Pure Sound 107 200W Bluetooth Soundbar With Wired Subwoofer",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-146",
+      "name": "Portronics Pure Sound 106 120WBluetooth Soundbar with Wired Subwoofer Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-147",
+      "name": "Portronics Decibel 24 Wireless Stereo Soundbar",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-148",
+      "name": "Portronics Radian 16W Stereo Soundbar Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-149",
+      "name": "Portronics CineArc 200W 5.1 Soundbar with Subwoofer",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-150",
+      "name": "Portronics Spatial Arc 200W 2.1 Soundbar With Subwoofer",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-151",
+      "name": "Portronics In Tune 6 (6W Portable PC Speaker)",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-152",
+      "name": "Portronics Vlog Mate 3 Dual Microphone with Charging Case ( Type-C & 8Pin Receiver)",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-154",
+      "name": "Portronics Vlog Mate One Wireless Recording Microphone",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-155",
+      "name": "Portronics Vlog Mate Wireless Microphone With Type C & 8 Pin Receiver",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-156",
+      "name": "Portronics Dash 7 Ai Wireless Microphone with Type -C Receiver",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-157",
+      "name": "Portronics Dash 7 Wireless Microphone with type C Receiver",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-159",
+      "name": "Portronics Iron Beats 5 Prime 250W Wireless Party Speaker With Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-160",
+      "name": "Portronics Iron Beats IV 250 W Party Speaker With Wireless Karaoke MiC",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-161",
+      "name": "Portronics Iron Beats II 250W Party Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-162",
+      "name": "Portronics Apollo 20 25W Bluetooth Speaker with Wireless Karaoke Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-163",
+      "name": "Portronics Apollo One 20W Bluetooth Speaker with Wireless Karaoke Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-164",
+      "name": "Portronics Dash 14 120W Party Speaker With Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-165",
+      "name": "Portronics Dash 13 150W Party Speaker With Mic,",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-166",
+      "name": "Portronics Dash 10 50W Wireless Party Speaker with Karaoke Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-167",
+      "name": "Portronics Dash 4 50W Wireless Party Speaker with Karaoke Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-168",
+      "name": "Portronics Dash 30W Party Speaker With Dual Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-169",
+      "name": "Portronics Nova 40W Portable Speaker With Dual Passive Radiator",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-170",
+      "name": "Portronics Fynix 30W Portable Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-171",
+      "name": "Portronics Resonate 14W Wireless Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-172",
+      "name": "Portronics Nadya 6W Magnetic Wireless Portable Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-173",
+      "name": "Portronics Trifusion 16W Bluetooth Speaker with Wireless Charging",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-174",
+      "name": "Portronics Nugget 3W Mini Portrable Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-175",
+      "name": "Portronics Thunder 2.0 60W Party Speaker with RGB Lights",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-176",
+      "name": "Portronics Sound Pot 20 Watts Wireless Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-177",
+      "name": "Portronics Talk Six Portable Speaker With Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-178",
+      "name": "Portonics Talk Five 3W Wearable Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-179",
+      "name": "Portronics Talk Four 2W Wearable Bluetooth Speaker with Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-180",
+      "name": "Portronics 2W Wearable Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-181",
+      "name": "Portronics Harmony Mini 25w Sound Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-183",
+      "name": "Portronics Harmony II 60W Wireless Party Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-184",
+      "name": "Portronics Breeze 7 15W Portable Wireless Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-185",
+      "name": "Portronic SOUND DRUM P 20w Portable Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-186",
+      "name": "Portronics RESOUND 2 15w Portable Bluetooth Speaker With RGB Light",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-188",
+      "name": "Portronics PICO 5w Mini Bluetooth Speaker",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-189",
+      "name": "Portronics Rumble 25w Party Speaker With Wired Karaoke Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-190",
+      "name": "Portronics Nebula X 150w Party Speaker With Wireless Karaoke Mic",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-191",
+      "name": "Portronics Strings 16w Bluetooth Speaker With wireless Charging",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "electronics-192",
+      "name": "Portronics Sound Flow 5w Bluetooth Speaker With Wireless Charging",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "electronics-211",
@@ -1709,6 +2509,12 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "id": "electronics-389",
+      "name": "Portronics Luxcell B12 Power Bank 10K MAH",
+      "domain": "www.portronics.com",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "id": "homeKitchenAppliances-486",
       "name": "Franke Faber FCM 0.6L SS BK Coffee Machine",
       "domain": "faberindia.com",
@@ -1717,12 +2523,6 @@
     {
       "id": "electronics-468",
       "name": "boAt Rockerz 103 Pro",
-      "domain": "boat-lifestyle.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "electronics-469",
-      "name": "boAt Aavante Bar Joy",
       "domain": "boat-lifestyle.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
