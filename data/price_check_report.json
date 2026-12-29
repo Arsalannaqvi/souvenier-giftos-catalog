@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-28T10:18:10.836660+00:00",
+  "checkedAt": "2026-12-29T10:03:09.722876+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1219,
+  "unchanged": 1220,
   "applied": [],
   "flagged": [
     {
@@ -37,6 +37,17 @@
       "liveMrp": 1323,
       "sourceUrl": "https://tamtaware.co.in/products/tamra-compact-copper-bottle-matte-finish",
       "deltaPct": 52.7,
+      "action": "flagged (exceeds threshold, not applied)"
+    },
+    {
+      "id": "electronics-338",
+      "name": "Xech Mini Chef Electronic Multi Cooker",
+      "domain": "xech.com",
+      "storedPrice": 1526,
+      "livePrice": 1999,
+      "liveMrp": 4299,
+      "sourceUrl": "https://xech.com/products/multipurpose-kettle-with-steamer-mini-chef",
+      "deltaPct": 181.7,
       "action": "flagged (exceeds threshold, not applied)"
     }
   ],
@@ -686,7 +697,7 @@
       "domain": "www.solara.in",
       "variantCount": 4,
       "variantPrices": [
-        8199,
+        8299,
         8999,
         13499
       ],
@@ -1511,18 +1522,6 @@
       "name": "Lifelong LLPVCHD01 PVC Hex Fixed Dumbbells",
       "domain": "www.lifelongindiaonline.com",
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "id": "healthPersonalCare-20",
-      "name": "Lifelong LLHC18 Electric Hot Water Bag with Digital Temperature Control",
-      "domain": "www.lifelongindiaonline.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "healthPersonalCare-21",
-      "name": "Lifelong LLM180 Electric Body Massager Machine",
-      "domain": "www.lifelongindiaonline.com",
-      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "edible-33",
@@ -2503,12 +2502,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "electronics-338",
-      "name": "Xech Mini Chef Electronic Multi Cooker",
-      "domain": "xech.com",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "id": "electronics-389",
       "name": "Portronics Luxcell B12 Power Bank 10K MAH",
       "domain": "www.portronics.com",
@@ -2523,6 +2516,12 @@
     {
       "id": "electronics-468",
       "name": "boAt Rockerz 103 Pro",
+      "domain": "boat-lifestyle.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-469",
+      "name": "boAt Aavante Bar Joy",
       "domain": "boat-lifestyle.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
