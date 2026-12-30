@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-29T10:03:09.722876+00:00",
+  "checkedAt": "2026-12-30T09:55:08.744760+00:00",
   "tier": "A (Shopify products.json endpoint)",
   "autoApplyThresholdPct": 25.0,
   "candidates": 1535,
-  "unchanged": 1220,
+  "unchanged": 1219,
   "applied": [],
   "flagged": [
     {
@@ -40,14 +40,14 @@
       "action": "flagged (exceeds threshold, not applied)"
     },
     {
-      "id": "electronics-338",
-      "name": "Xech Mini Chef Electronic Multi Cooker",
-      "domain": "xech.com",
-      "storedPrice": 1526,
-      "livePrice": 1999,
-      "liveMrp": 4299,
-      "sourceUrl": "https://xech.com/products/multipurpose-kettle-with-steamer-mini-chef",
-      "deltaPct": 181.7,
+      "id": "drinkware-123",
+      "name": "Tintbox Borosilicate Glass Brew Cup with Silicon Lid & Grip 350ml",
+      "domain": "tintbox.in",
+      "storedPrice": 755,
+      "livePrice": 899,
+      "liveMrp": 1599,
+      "sourceUrl": "https://tintbox.in/products/coffee-cup",
+      "deltaPct": 111.8,
       "action": "flagged (exceeds threshold, not applied)"
     }
   ],
@@ -219,22 +219,6 @@
       ],
       "reason": "no compare_at_price on any variant and selling price disagrees",
       "sourceUrl": "https://nottynuts.in/products/peri-peri-cashew"
-    },
-    {
-      "id": "drinkware-123",
-      "name": "Tintbox Borosilicate Glass Brew Cup with Silicon Lid & Grip 350ml",
-      "domain": "tintbox.in",
-      "variantCount": 7,
-      "variantPrices": [
-        899,
-        1779
-      ],
-      "variantCompareAts": [
-        1599,
-        3198
-      ],
-      "reason": "compare_at_price disagrees across variants",
-      "sourceUrl": "https://tintbox.in/products/coffee-cup"
     },
     {
       "id": "drinkware-156",
@@ -2498,6 +2482,18 @@
     {
       "id": "electronics-337",
       "name": "Xech V Gun Pro Cordless Vacuum With Blower",
+      "domain": "xech.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-338",
+      "name": "Xech Mini Chef Electronic Multi Cooker",
+      "domain": "xech.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "electronics-339",
+      "name": "Xech Hydroboil Pro Portable Electric Kettle",
       "domain": "xech.com",
       "error": "HTTP Error 429: Too Many Requests"
     },
